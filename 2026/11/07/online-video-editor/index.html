@@ -87,7 +87,7 @@
 <link rel="shortcut icon" href="/favicon.ico">
 
 
-<link rel="stylesheet" href="/css/style.css?v=1794909956862">
+<link rel="stylesheet" href="/css/style.css?v=1795869346729">
 <link rel="preload" as="image" href="/css/images/banner.jpg" fetchpriority="high">
 
 
@@ -1240,6 +1240,7 @@
         display: flex;
     }
     .veditor-modal-card {
+        position: relative;
         background: #0f172a;
         border: 1px solid #1e293b;
         border-radius: 16px;
@@ -1252,6 +1253,24 @@
         flex-direction: column;
         gap: 14px;
         box-sizing: border-box;
+    }
+    .veditor-modal-close-x {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: transparent;
+        border: none;
+        color: #94a3b8;
+        font-size: 18px;
+        cursor: pointer;
+        padding: 4px 8px;
+        border-radius: 6px;
+        transition: all 0.15s;
+        line-height: 1;
+    }
+    .veditor-modal-close-x:hover {
+        color: #ffffff;
+        background: #1e293b;
     }
     .veditor-progress-bar-bg {
         width: 100%;
@@ -1955,7 +1974,8 @@
     <!-- Export Modal -->
     <div id="vEditorExportModal" class="veditor-modal">
         <div class="veditor-modal-card">
-            <h3 id="vEditorModalTitle" style="font-size: 17px; font-weight: 700; color: #ffffff; margin: 0;">Rendering Video...</h3>
+            <button type="button" id="vEditorTopCloseModalBtn" class="veditor-modal-close-x" aria-label="Close" title="Close">✕</button>
+            <h3 id="vEditorModalTitle" style="font-size: 17px; font-weight: 700; color: #ffffff; margin: 0; padding: 0 24px;">Rendering Video...</h3>
             <p id="vEditorModalDesc" style="font-size: 12px; color: #94a3b8; margin: 0;">Encoding frames, applying effects and mixing audio tracks.</p>
 
             <div class="veditor-progress-bar-bg">
@@ -2212,6 +2232,7 @@
     const modalActions = document.getElementById('vEditorModalActions');
     const downloadBtn = document.getElementById('vEditorDownloadBtn');
     const closeModalBtn = document.getElementById('vEditorCloseModalBtn');
+    const topCloseModalBtn = document.getElementById('vEditorTopCloseModalBtn');
     const cancelExportBtn = document.getElementById('vEditorCancelExportBtn');
     const exportFastBtn = document.getElementById('vEditorExportFastBtn');
     const exportMp4Btn = document.getElementById('vEditorExportMp4Btn');
@@ -2265,6 +2286,11 @@
     let isExporting = false;
     let exportCancelled = false;
     let exportedBlobUrl = null;
+    let exportAudioCtx = null;
+    let persistentVideoSource = null;
+    let persistentBgSource = null;
+    let persistentOrigGain = null;
+    let persistentBgGain = null;
 
     // Time formatting helper
     function formatTime(seconds, detailed) {
@@ -2330,16 +2356,20 @@
             return;
         }
 
+        video.pause();
+        if (bgAudio.src) bgAudio.pause();
+        isExporting = false;
+        exportCancelled = false;
+        updatePlayIcons();
+
         videoFile = file;
         fileNameEl.textContent = file.name;
 
         if (videoUrl) URL.revokeObjectURL(videoUrl);
         videoUrl = URL.createObjectURL(file);
-        video.src = videoUrl;
-        video.load();
 
         video.onloadedmetadata = () => {
-            videoDuration = video.duration;
+            videoDuration = Number.isFinite(video.duration) ? video.duration : 0;
             trimStart = 0;
             trimEnd = videoDuration;
 
@@ -2363,7 +2393,18 @@
             updateToolBadges();
 
             video.currentTime = 0;
+            timeDisplay.textContent = `${formatTime(0)} / ${formatTime(videoDuration)}`;
+            updatePlayheadPosition();
+            updatePlayIcons();
         };
+
+        video.onerror = () => {
+            console.warn('Video element load error:', video.error);
+            updatePlayIcons();
+        };
+
+        video.src = videoUrl;
+        video.load();
     }
 
     // ==========================================
@@ -2615,18 +2656,29 @@
         if (e.key === 'Escape') {
             if (toolModal && toolModal.classList.contains('active')) {
                 closeToolModal(false);
-            } else if (exportModal && exportModal.classList.contains('active') && !isExporting) {
-                exportModal.classList.remove('active');
+            } else if (exportModal && exportModal.classList.contains('active')) {
+                cancelAndCloseExportModal();
             }
         }
     });
 
     // Playback & Controls
     function togglePlay() {
+        if (exportAudioCtx && exportAudioCtx.state === 'suspended') {
+            exportAudioCtx.resume().catch(() => {});
+        }
         if (video.paused) {
-            if (video.currentTime >= trimEnd) video.currentTime = trimStart;
+            if (Number.isFinite(trimEnd) && trimEnd > trimStart && video.currentTime >= trimEnd) {
+                video.currentTime = trimStart;
+            }
             video.playbackRate = currentSpeed;
-            video.play();
+            const playPromise = video.play();
+            if (playPromise && playPromise.catch) {
+                playPromise.catch((err) => {
+                    console.warn('Video play error:', err);
+                    updatePlayIcons();
+                });
+            }
             if (bgMusicFile && bgAudio.src) {
                 syncBgMusic();
                 bgAudio.play().catch(() => {});
@@ -2670,7 +2722,7 @@
         timeDisplay.textContent = `${formatTime(video.currentTime)} / ${formatTime(videoDuration)}`;
         updatePlayheadPosition();
 
-        if (video.currentTime >= trimEnd) {
+        if (Number.isFinite(trimEnd) && trimEnd > 0 && video.currentTime >= trimEnd) {
             if (isLooping) {
                 video.currentTime = trimStart;
                 if (bgAudio.src) syncBgMusic();
@@ -3286,17 +3338,31 @@
     // ==========================================
     if (exportBtn) exportBtn.addEventListener('click', startExport);
 
-    if (cancelExportBtn) {
-        cancelExportBtn.addEventListener('click', () => {
+    function cancelAndCloseExportModal() {
+        if (isExporting) {
             exportCancelled = true;
-            if (exportModal) exportModal.classList.remove('active');
-        });
+            isExporting = false;
+            video.pause();
+            if (bgAudio.src) bgAudio.pause();
+            if (ffmpegInstance) {
+                try { ffmpegInstance.terminate(); } catch (e) {}
+                ffmpegInstance = null;
+                ffmpegLoadingPromise = null;
+            }
+        }
+        if (exportModal) exportModal.classList.remove('active');
+    }
+
+    if (cancelExportBtn) {
+        cancelExportBtn.addEventListener('click', cancelAndCloseExportModal);
+    }
+
+    if (topCloseModalBtn) {
+        topCloseModalBtn.addEventListener('click', cancelAndCloseExportModal);
     }
 
     if (closeModalBtn) {
-        closeModalBtn.addEventListener('click', () => {
-            if (exportModal) exportModal.classList.remove('active');
-        });
+        closeModalBtn.addEventListener('click', cancelAndCloseExportModal);
     }
 
     async function startExport() {
@@ -3306,11 +3372,11 @@
         isExporting = true;
         exportModal.classList.add('active');
         modalActions.style.display = 'none';
-        cancelExportBtn.style.display = 'inline-block';
-        modalTitle.textContent = 'Rendering Edited Video...';
+        cancelExportBtn.style.display = 'flex';
+        modalTitle.textContent = isRu ? 'Рендеринг видео...' : 'Rendering Edited Video...';
         modalProgressBar.style.width = '0%';
         modalPct.textContent = '0%';
-        modalTimeLeft.textContent = 'Preparing audio & canvas...';
+        modalTimeLeft.textContent = isRu ? 'Подготовка аудио и холста...' : 'Preparing audio & canvas...';
 
         if (exportedBlobUrl) {
             URL.revokeObjectURL(exportedBlobUrl);
@@ -3326,19 +3392,26 @@
         livePreview.height = targetH;
         const liveCtx = livePreview.getContext('2d');
 
-        // Setup Web Audio Graph
-        const AudioCtxClass = window.AudioContext || window.webkitAudioContext;
-        const audioCtx = new AudioCtxClass();
-        const audioDestination = audioCtx.createMediaStreamDestination();
+        // Setup Persistent Web Audio Graph (avoids killing <video> audio on close)
+        if (!exportAudioCtx) {
+            const AudioCtxClass = window.AudioContext || window.webkitAudioContext;
+            exportAudioCtx = new AudioCtxClass();
+        }
+        if (exportAudioCtx.state === 'suspended') {
+            await exportAudioCtx.resume().catch(() => {});
+        }
+        const audioDestination = exportAudioCtx.createMediaStreamDestination();
 
         // 1. Video Audio Source
         try {
-            const videoAudioSource = audioCtx.createMediaElementSource(video);
-            const origGain = audioCtx.createGain();
-            origGain.gain.value = parseFloat(origVolRange.value);
-            videoAudioSource.connect(origGain);
-            origGain.connect(audioDestination);
-            origGain.connect(audioCtx.destination);
+            if (!persistentVideoSource) {
+                persistentVideoSource = exportAudioCtx.createMediaElementSource(video);
+                persistentOrigGain = exportAudioCtx.createGain();
+                persistentVideoSource.connect(persistentOrigGain);
+                persistentOrigGain.connect(exportAudioCtx.destination);
+            }
+            persistentOrigGain.gain.value = parseFloat(origVolRange.value);
+            persistentOrigGain.connect(audioDestination);
         } catch (e) {
             console.warn('Video audio track routing note:', e);
         }
@@ -3346,28 +3419,41 @@
         // 2. Background Music Source
         if (bgMusicFile && bgAudio.src) {
             try {
-                const bgSource = audioCtx.createMediaElementSource(bgAudio);
-                const bgGain = audioCtx.createGain();
-                bgGain.gain.value = parseFloat(musicVolRange.value);
-                bgSource.connect(bgGain);
-                bgGain.connect(audioDestination);
-                bgGain.connect(audioCtx.destination);
+                if (!persistentBgSource) {
+                    persistentBgSource = exportAudioCtx.createMediaElementSource(bgAudio);
+                    persistentBgGain = exportAudioCtx.createGain();
+                    persistentBgSource.connect(persistentBgGain);
+                    persistentBgGain.connect(exportAudioCtx.destination);
+                }
+                persistentBgGain.gain.value = parseFloat(musicVolRange.value);
+                persistentBgGain.connect(audioDestination);
             } catch (bgErr) {
                 console.warn('Background music track routing note:', bgErr);
             }
         }
 
         // 3. Microphone Source
+        let micGain = null;
+        let micSource = null;
         if (isMicEnabled && micStream) {
             try {
-                const micSource = audioCtx.createMediaStreamSource(micStream);
-                const micGain = audioCtx.createGain();
+                micSource = exportAudioCtx.createMediaStreamSource(micStream);
+                micGain = exportAudioCtx.createGain();
                 micGain.gain.value = parseFloat(micVolRange.value);
                 micSource.connect(micGain);
                 micGain.connect(audioDestination);
             } catch (micErr) {
                 console.warn('Microphone audio note:', micErr);
             }
+        }
+
+        function cleanupExportAudioRouting() {
+            try { if (persistentOrigGain) persistentOrigGain.disconnect(audioDestination); } catch {}
+            try { if (persistentBgGain) persistentBgGain.disconnect(audioDestination); } catch {}
+            try { if (micGain) micGain.disconnect(audioDestination); } catch {}
+            try { if (micSource) micSource.disconnect(); } catch {}
+            if (persistentOrigGain) persistentOrigGain.gain.value = 1;
+            if (persistentBgGain) persistentBgGain.gain.value = 1;
         }
 
         const canvasStream = exportCanvas.captureStream(30);
@@ -3417,7 +3503,7 @@
                 try { mediaRecorder.stop(); } catch {}
                 video.pause();
                 if (bgAudio.src) bgAudio.pause();
-                try { audioCtx.close(); } catch {}
+                cleanupExportAudioRouting();
                 return;
             }
 
@@ -3448,10 +3534,10 @@
 
         function finishExport() {
             mediaRecorder.onstop = async () => {
+                cleanupExportAudioRouting();
+                if (exportCancelled) return;
                 const recordedBlob = new Blob(recordedChunks, { type: selectedMime || 'video/webm' });
                 lastRecordedWebmBlob = recordedBlob;
-
-                try { audioCtx.close(); } catch {}
 
                 if (exportFormat === 'mp4') {
                     await convertBlobToMp4(recordedBlob, finalDuration);
@@ -3524,8 +3610,10 @@
     }
 
     async function convertBlobToMp4(blob, dur) {
+        exportCancelled = false;
+        isExporting = true;
         modalActions.style.display = 'none';
-        cancelExportBtn.style.display = 'none';
+        cancelExportBtn.style.display = 'flex';
         modalTitle.textContent = isRu ? 'Конвертация в MP4 (локальный FFmpeg)...' : 'Packaging to MP4 (local FFmpeg)...';
         modalDesc.textContent = isRu ? 'Сжатие H.264 + AAC для 100% совместимости с iPhone, Android и ПК' : 'Encoding with H.264 + AAC for 100% universal playback across all devices';
         modalProgressBar.style.width = '20%';
@@ -3534,12 +3622,14 @@
 
         try {
             const ffmpeg = await getFFmpeg();
+            if (exportCancelled) return;
             const { fetchFile } = window.FFmpegUtil;
 
             modalProgressBar.style.width = '45%';
             modalPct.textContent = isRu ? 'Кодирование видео...' : 'Encoding MP4...';
 
             ffmpeg.on('progress', ({ progress }) => {
+                if (exportCancelled) return;
                 if (progress > 0 && progress <= 1) {
                     const pct = Math.floor(45 + progress * 50);
                     modalProgressBar.style.width = `${pct}%`;
@@ -3551,6 +3641,7 @@
             const outName = `output_${Date.now()}.mp4`;
 
             await ffmpeg.writeFile(inName, await fetchFile(blob));
+            if (exportCancelled) return;
 
             await ffmpeg.exec([
                 '-i', inName,
@@ -3563,8 +3654,10 @@
                 '-movflags', '+faststart',
                 outName
             ]);
+            if (exportCancelled) return;
 
             const mp4Data = await ffmpeg.readFile(outName);
+            if (exportCancelled) return;
             const mp4Blob = new Blob([mp4Data.buffer], { type: 'video/mp4' });
             const mp4Url = URL.createObjectURL(mp4Blob);
 
@@ -3585,9 +3678,14 @@
             if (downloadLabel) downloadLabel.textContent = isRu ? 'Скачать MP4 видео' : 'Download MP4 Video';
 
             if (convertMp4Btn) convertMp4Btn.style.display = 'none';
+            cancelExportBtn.style.display = 'none';
             modalActions.style.display = 'flex';
             isExporting = false;
         } catch (err) {
+            if (exportCancelled) {
+                isExporting = false;
+                return;
+            }
             console.error('MP4 conversion error:', err);
             modalTitle.textContent = isRu ? 'Ошибка конвертации в MP4' : 'MP4 Conversion Notice';
             modalDesc.textContent = (err.message || err) + (isRu ? '. Вы можете скачать видео в формате WebM.' : '. You can still download the WebM version.');
@@ -3598,6 +3696,7 @@
             if (downloadLabel) downloadLabel.textContent = isRu ? 'Скачать WebM видео' : 'Download WebM Video';
             
             if (convertMp4Btn) convertMp4Btn.style.display = 'none';
+            cancelExportBtn.style.display = 'none';
             modalActions.style.display = 'flex';
             isExporting = false;
         }
@@ -3729,6 +3828,10 @@
         if (convertMp4Label) convertMp4Label.textContent = isRu ? 'Конвертировать в MP4 (FFmpeg)' : 'Convert WebM to MP4 (FFmpeg)';
         const closeModalText = document.getElementById('vEditorCloseModalText');
         if (closeModalText) closeModalText.textContent = isRu ? 'Вернуться в редактор' : 'Back to Editor';
+        if (topCloseModalBtn) {
+            topCloseModalBtn.title = isRu ? 'Закрыть' : 'Close';
+            topCloseModalBtn.setAttribute('aria-label', isRu ? 'Закрыть' : 'Close');
+        }
         const cancelExportText = document.getElementById('vEditorCancelExportText');
         if (cancelExportText) cancelExportText.textContent = isRu ? 'Отменить экспорт' : 'Cancel Export';
 
@@ -3915,7 +4018,7 @@
     
 
       <script
-        src="/js/script.js?v=1794909956862"></script>
+        src="/js/script.js?v=1795869346729"></script>
 
       
   </div>
