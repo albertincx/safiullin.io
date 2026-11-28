@@ -86,7 +86,7 @@
 <link rel="shortcut icon" href="/favicon.ico">
 
 
-<link rel="stylesheet" href="/css/style.css?v=1795870227030">
+<link rel="stylesheet" href="/css/style.css?v=1795871213991">
 <link rel="preload" as="image" href="/css/images/banner.jpg" fetchpriority="high">
 
 
@@ -661,7 +661,13 @@
         cursor: pointer;
     }
 
-    /* Action Button */
+    /* Action Buttons */
+    .vmerge-action-group {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
     .vmerge-action-btn {
         width: 100%;
         background: #10b981;
@@ -695,6 +701,16 @@
         background: #94a3b8;
         cursor: not-allowed;
         box-shadow: none;
+    }
+
+    .vmerge-action-btn-mp4 {
+        background: linear-gradient(135deg, #2563eb, #0284c7);
+        box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+    }
+
+    .vmerge-action-btn-mp4:hover:not(:disabled) {
+        background: linear-gradient(135deg, #1d4ed8, #0369a1);
+        box-shadow: 0 6px 18px rgba(37, 99, 235, 0.45);
     }
 
     /* Progress bar */
@@ -816,18 +832,15 @@
             <video id="vmergePreviewVideo" class="vmerge-video" playsinline webkit-playsinline controls preload="metadata"></video>
         </div>
 
-        <!-- Options -->
-        <div class="vmerge-options">
-            <label class="vmerge-checkbox-label">
-                <input type="checkbox" id="vmergeCopyMode" checked>
-                <span><strong>Fast Stream Copy Mode (Recommended)</strong> &mdash; Instant joining with zero quality loss</span>
-            </label>
+        <!-- Action Buttons -->
+        <div class="vmerge-action-group">
+            <button type="button" id="vmergeActionBtn" class="vmerge-action-btn">
+                <span>⚡ Fast Merge (No Re-encode)</span>
+            </button>
+            <button type="button" id="vmergeActionMp4Btn" class="vmerge-action-btn vmerge-action-btn-mp4">
+                <span>🎬 Merge &amp; Re-encode to MP4 (Universal)</span>
+            </button>
         </div>
-
-        <!-- Action Button -->
-        <button type="button" id="vmergeActionBtn" class="vmerge-action-btn">
-            <span>🔗 Merge Videos Now</span>
-        </button>
 
         <!-- Progress -->
         <div id="vmergeProgressWrap" class="vmerge-progress-wrap">
@@ -872,8 +885,8 @@
     const playerWrap = document.getElementById('vmergePlayerWrap');
     const previewVideo = document.getElementById('vmergePreviewVideo');
 
-    const copyModeCheckbox = document.getElementById('vmergeCopyMode');
     const actionBtn = document.getElementById('vmergeActionBtn');
+    const actionMp4Btn = document.getElementById('vmergeActionMp4Btn');
     const progressWrap = document.getElementById('vmergeProgressWrap');
     const progressFill = document.getElementById('vmergeProgressFill');
     const progressText = document.getElementById('vmergeProgressText');
@@ -1017,24 +1030,34 @@
             const f = files[i];
             if (f.type.startsWith('video/') || f.name.match(/\.(mp4|mov|webm|mkv|avi|m4v)$/i)) {
                 const url = URL.createObjectURL(f);
-                const dur = await getVideoDuration(url);
-                videoFiles.push({ file: f, duration: dur, url: url });
+                const meta = await getVideoMeta(url);
+                videoFiles.push({
+                    file: f,
+                    duration: meta.duration,
+                    width: meta.width,
+                    height: meta.height,
+                    url: url
+                });
             }
         }
 
         renderQueue();
     }
 
-    function getVideoDuration(url) {
+    function getVideoMeta(url) {
         return new Promise((resolve) => {
             const tempVid = document.createElement('video');
             tempVid.preload = 'metadata';
             tempVid.src = url;
             tempVid.onloadedmetadata = () => {
-                resolve(tempVid.duration || 0);
+                resolve({
+                    duration: tempVid.duration || 0,
+                    width: tempVid.videoWidth || 0,
+                    height: tempVid.videoHeight || 0
+                });
             };
             tempVid.onerror = () => {
-                resolve(0);
+                resolve({ duration: 0, width: 0, height: 0 });
             };
         });
     }
@@ -1118,13 +1141,14 @@
     }
 
     // Merge Action
-    actionBtn.addEventListener('click', async () => {
+    async function runMerge(reencodeMp4) {
         if (videoFiles.length < 2) {
             alert('Please add at least 2 video files to merge.');
             return;
         }
 
         actionBtn.disabled = true;
+        if (actionMp4Btn) actionMp4Btn.disabled = true;
         progressWrap.style.display = 'block';
 
         if (!ffmpeg || !ffmpeg.loaded) {
@@ -1135,6 +1159,7 @@
             } catch (initErr) {
                 progressText.textContent = '❌ Failed to load FFmpeg engine: ' + (initErr.message || initErr);
                 actionBtn.disabled = false;
+                if (actionMp4Btn) actionMp4Btn.disabled = false;
                 return;
             }
         }
@@ -1142,6 +1167,7 @@
         if (!ffmpeg || !ffmpeg.loaded) {
             progressText.textContent = '❌ FFmpeg engine is not ready. Please refresh the page.';
             actionBtn.disabled = false;
+            if (actionMp4Btn) actionMp4Btn.disabled = false;
             return;
         }
 
@@ -1155,36 +1181,34 @@
         }
 
         const { fetchFile } = FFmpegUtil;
+        const cleanupFiles = [];
+        const outputName = 'merged_video.mp4';
 
         try {
-            const inputNames = [];
-            let concatListContent = '';
+            if (!reencodeMp4) {
+                // Fast Stream Copy Mode
+                let concatListContent = '';
+                for (let i = 0; i < videoFiles.length; i++) {
+                    const item = videoFiles[i];
+                    const pct = Math.round(15 + ((i + 1) / videoFiles.length) * 45);
+                    progressFill.style.width = `${pct}%`;
+                    progressText.textContent = `Loading clip ${i + 1} of ${videoFiles.length}...`;
 
-            for (let i = 0; i < videoFiles.length; i++) {
-                const item = videoFiles[i];
-                const pct = Math.round(15 + ((i + 1) / videoFiles.length) * 45);
-                progressFill.style.width = `${pct}%`;
-                progressText.textContent = `Loading clip ${i + 1} of ${videoFiles.length}...`;
+                    const ext = item.file.name.substring(item.file.name.lastIndexOf('.')) || '.mp4';
+                    const vfsName = `in_${i}${ext}`;
+                    cleanupFiles.push(vfsName);
 
-                const ext = item.file.name.substring(item.file.name.lastIndexOf('.')) || '.mp4';
-                const vfsName = `in_${i}${ext}`;
-                inputNames.push(vfsName);
+                    await ffmpeg.writeFile(vfsName, await fetchFile(item.file));
+                    concatListContent += `file '${vfsName}'\n`;
+                }
 
-                await ffmpeg.writeFile(vfsName, await fetchFile(item.file));
-                concatListContent += `file '${vfsName}'\n`;
-            }
+                cleanupFiles.push('concat_list.txt');
+                await ffmpeg.writeFile('concat_list.txt', new TextEncoder().encode(concatListContent));
 
-            await ffmpeg.writeFile('concat_list.txt', new TextEncoder().encode(concatListContent));
+                progressFill.style.width = '70%';
+                progressText.textContent = 'Merging video streams (fast copy)...';
 
-            progressFill.style.width = '65%';
-            progressText.textContent = 'Merging video streams...';
-
-            const outputName = 'merged_video.mp4';
-            const isCopy = copyModeCheckbox.checked;
-
-            if (isCopy) {
-                // Instant concat demuxer
-                await ffmpeg.exec([
+                const exitCode = await ffmpeg.exec([
                     '-f', 'concat',
                     '-safe', '0',
                     '-i', 'concat_list.txt',
@@ -1192,36 +1216,110 @@
                     '-movflags', '+faststart',
                     outputName
                 ]);
-            } else {
-                // Re-encode fallback
-                const filterParts = [];
-                const args = [];
-                for (let i = 0; i < inputNames.length; i++) {
-                    args.push('-i', inputNames[i]);
-                    filterParts.push(`[${i}:v][${i}:a]`);
+                if (exitCode !== 0) {
+                    throw new Error('Fast stream copy failed (clips likely have different codecs, resolutions, or formats).');
                 }
-                const filterComplex = `${filterParts.join('')}concat=n=${inputNames.length}:v=1:a=1[v][a]`;
-                args.push('-filter_complex', filterComplex, '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'ultrafast', '-c:a', 'aac', outputName);
-                await ffmpeg.exec(args);
+            } else {
+                // Universal MP4 Re-encode Mode: normalize each clip sequentially to uniform H.264/AAC MP4
+                const firstWithDims = videoFiles.find(v => v.width > 0 && v.height > 0);
+                let targetW = firstWithDims ? firstWithDims.width : 1280;
+                let targetH = firstWithDims ? firstWithDims.height : 720;
+                targetW = Math.max(2, Math.floor(targetW / 2) * 2);
+                targetH = Math.max(2, Math.floor(targetH / 2) * 2);
+
+                const vfFilter = `scale=${targetW}:${targetH}:force_original_aspect_ratio=decrease,pad=${targetW}:${targetH}:(ow-iw)/2:(oh-ih)/2:black,setsar=1,fps=30,format=yuv420p`;
+                let concatListContent = '';
+
+                for (let i = 0; i < videoFiles.length; i++) {
+                    const item = videoFiles[i];
+                    const basePct = 15 + (i / videoFiles.length) * 65;
+                    const stepPct = 65 / videoFiles.length;
+                    progressFill.style.width = `${Math.round(basePct)}%`;
+                    progressText.textContent = `Re-encoding clip ${i + 1} of ${videoFiles.length} to MP4 (${targetW}x${targetH})...`;
+
+                    const ext = item.file.name.substring(item.file.name.lastIndexOf('.')) || '.mp4';
+                    const vfsName = `in_${i}${ext}`;
+                    const normName = `norm_${i}.mp4`;
+
+                    await ffmpeg.writeFile(vfsName, await fetchFile(item.file));
+
+                    // First try with original audio stream
+                    let code = await ffmpeg.exec([
+                        '-i', vfsName,
+                        '-vf', vfFilter,
+                        '-map', '0:v:0',
+                        '-map', '0:a:0',
+                        '-c:v', 'libx264',
+                        '-preset', 'ultrafast',
+                        '-crf', '23',
+                        '-c:a', 'aac',
+                        '-ar', '44100',
+                        '-ac', '2',
+                        '-b:a', '128k',
+                        normName
+                    ]);
+
+                    // Fallback if the clip has no audio track
+                    if (code !== 0) {
+                        code = await ffmpeg.exec([
+                            '-f', 'lavfi',
+                            '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100',
+                            '-i', vfsName,
+                            '-vf', vfFilter,
+                            '-map', '1:v:0',
+                            '-map', '0:a:0',
+                            '-shortest',
+                            '-c:v', 'libx264',
+                            '-preset', 'ultrafast',
+                            '-crf', '23',
+                            '-c:a', 'aac',
+                            '-ar', '44100',
+                            '-ac', '2',
+                            '-b:a', '128k',
+                            normName
+                        ]);
+                    }
+
+                    try { await ffmpeg.deleteFile(vfsName); } catch {}
+                    if (code !== 0) {
+                        try { await ffmpeg.deleteFile(normName); } catch {}
+                        throw new Error(`Failed to re-encode clip ${i + 1} (${item.file.name}).`);
+                    }
+
+                    cleanupFiles.push(normName);
+                    concatListContent += `file '${normName}'\n`;
+                    progressFill.style.width = `${Math.round(basePct + stepPct)}%`;
+                }
+
+                cleanupFiles.push('concat_list.txt');
+                await ffmpeg.writeFile('concat_list.txt', new TextEncoder().encode(concatListContent));
+
+                progressFill.style.width = '85%';
+                progressText.textContent = 'Joining re-encoded MP4 clips...';
+
+                const concatCode = await ffmpeg.exec([
+                    '-f', 'concat',
+                    '-safe', '0',
+                    '-i', 'concat_list.txt',
+                    '-c', 'copy',
+                    '-movflags', '+faststart',
+                    outputName
+                ]);
+                if (concatCode !== 0) {
+                    throw new Error('Failed to join normalized MP4 clips.');
+                }
             }
 
-            progressFill.style.width = '90%';
+            cleanupFiles.push(outputName);
+            progressFill.style.width = '92%';
             progressText.textContent = 'Finalizing combined file...';
 
             const data = await ffmpeg.readFile(outputName);
+            if (!data || data.length === 0) {
+                throw new Error('Output file is empty.');
+            }
             const blob = new Blob([data.buffer], { type: 'video/mp4' });
             mergedBlobUrl = URL.createObjectURL(blob);
-
-            // Cleanup MEMFS
-            try {
-                await ffmpeg.deleteFile('concat_list.txt');
-                await ffmpeg.deleteFile(outputName);
-                for (const name of inputNames) {
-                    await ffmpeg.deleteFile(name);
-                }
-            } catch (cleanErr) {
-                console.warn('Cleanup error:', cleanErr);
-            }
 
             progressFill.style.width = '100%';
             progressText.textContent = '✨ Done! Videos merged successfully.';
@@ -1237,11 +1335,21 @@
         } catch (err) {
             console.error(err);
             progressText.textContent = '❌ Error merging videos: ' + (err.message || err);
-            alert('Merge error: ' + (err.message || err) + '\n\nTip: If the videos have different resolutions or codecs, uncheck "Fast Stream Copy Mode" to re-encode them.');
+            const tip = reencodeMp4
+                ? ''
+                : '\n\nTip: Try "Merge & Re-encode to MP4 (Universal)" to re-encode all clips to a compatible MP4 format.';
+            alert('Merge error: ' + (err.message || err) + tip);
         } finally {
+            for (const name of cleanupFiles) {
+                try { await ffmpeg.deleteFile(name); } catch {}
+            }
             actionBtn.disabled = false;
+            if (actionMp4Btn) actionMp4Btn.disabled = false;
         }
-    });
+    }
+
+    actionBtn.addEventListener('click', () => runMerge(false));
+    if (actionMp4Btn) actionMp4Btn.addEventListener('click', () => runMerge(true));
 
 })();
 </script>
@@ -1365,7 +1473,7 @@
     
 
       <script
-        src="/js/script.js?v=1795870227030"></script>
+        src="/js/script.js?v=1795871213991"></script>
 
       
   </div>
