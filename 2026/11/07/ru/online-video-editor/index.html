@@ -88,7 +88,7 @@
 <link rel="shortcut icon" href="/favicon.ico">
 
 
-<link rel="stylesheet" href="/css/style.css?v=1795869346729">
+<link rel="stylesheet" href="/css/style.css?v=1795870227030">
 <link rel="preload" as="image" href="/css/images/banner.jpg" fetchpriority="high">
 
 
@@ -3562,49 +3562,90 @@
         }
     }
 
+    const ffmpegBlobCache = {};
+    const FFMPEG_CACHE_NAME = 'ffmpeg-core-v0.12.6';
+
+    async function getCachedBlobURL(url, mimeType) {
+        if (ffmpegBlobCache[url]) return ffmpegBlobCache[url];
+
+        if ('caches' in window) {
+            try {
+                const cache = await caches.open(FFMPEG_CACHE_NAME);
+                let resp = await cache.match(url);
+                if (!resp) {
+                    resp = await fetch(url);
+                    if (!resp.ok) throw new Error(`Failed to fetch ${url}: ${resp.status}`);
+                    try {
+                        await cache.put(url, resp.clone());
+                    } catch (putErr) {
+                        console.warn('FFmpeg cache put note:', putErr);
+                    }
+                }
+                const buf = await resp.arrayBuffer();
+                const blobUrl = URL.createObjectURL(new Blob([buf], { type: mimeType }));
+                ffmpegBlobCache[url] = blobUrl;
+                return blobUrl;
+            } catch (cacheErr) {
+                console.warn('FFmpeg Cache API fallback:', cacheErr);
+            }
+        }
+
+        const { toBlobURL } = window.FFmpegUtil;
+        const blobUrl = await toBlobURL(url, mimeType);
+        ffmpegBlobCache[url] = blobUrl;
+        return blobUrl;
+    }
+
     async function getFFmpeg() {
         if (ffmpegInstance && ffmpegInstance.loaded) return ffmpegInstance;
         if (ffmpegLoadingPromise) return ffmpegLoadingPromise;
 
         ffmpegLoadingPromise = (async () => {
-            if (typeof FFmpegWASM === 'undefined' || typeof FFmpegUtil === 'undefined') {
-                await new Promise((resolve, reject) => {
-                    const s = document.createElement('script');
-                    s.src = '/ffmpeg.js';
-                    s.onload = resolve;
-                    s.onerror = () => reject(new Error('Failed to load /ffmpeg.js'));
-                    document.head.appendChild(s);
-                });
-            }
-
-            const { FFmpeg } = window.FFmpegWASM;
-            const { toBlobURL } = window.FFmpegUtil;
-
-            const ffmpeg = new FFmpeg();
-            ffmpeg.on('log', ({ message }) => {
-                console.log('[FFmpeg Editor]', message);
-            });
-
-            let loaded = false;
             try {
-                const coreURL = await toBlobURL('/ffmpeg-core.js', 'text/javascript');
-                const wasmURL = await toBlobURL('/ffmpeg-core.wasm', 'application/wasm');
-                await ffmpeg.load({ coreURL, wasmURL });
-                loaded = true;
-            } catch (localErr) {
-                console.warn('Local FFmpeg load note, falling back to CDN...', localErr);
-            }
+                if (typeof FFmpegWASM === 'undefined' || typeof FFmpegUtil === 'undefined') {
+                    await new Promise((resolve, reject) => {
+                        const s = document.createElement('script');
+                        s.src = '/ffmpeg.js';
+                        s.onload = resolve;
+                        s.onerror = () => reject(new Error('Failed to load /ffmpeg.js'));
+                        document.head.appendChild(s);
+                    });
+                }
 
-            if (!loaded) {
-                const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.6/dist/umd';
-                await ffmpeg.load({
-                    coreURL: await toBlobURL(`${baseURL}/ffmpeg-core.js`, 'text/javascript'),
-                    wasmURL: await toBlobURL(`${baseURL}/ffmpeg-core.wasm`, 'application/wasm'),
+                const { FFmpeg } = window.FFmpegWASM;
+
+                const ffmpeg = new FFmpeg();
+                ffmpeg.on('log', ({ message }) => {
+                    console.log('[FFmpeg Editor]', message);
                 });
-            }
 
-            ffmpegInstance = ffmpeg;
-            return ffmpeg;
+                let loaded = false;
+                try {
+                    const [coreURL, wasmURL] = await Promise.all([
+                        getCachedBlobURL('/ffmpeg-core.js', 'text/javascript'),
+                        getCachedBlobURL('/ffmpeg-core.wasm', 'application/wasm')
+                    ]);
+                    await ffmpeg.load({ coreURL, wasmURL });
+                    loaded = true;
+                } catch (localErr) {
+                    console.warn('Local FFmpeg load note, falling back to CDN...', localErr);
+                }
+
+                if (!loaded) {
+                    const baseURL = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.6/dist/umd';
+                    const [coreURL, wasmURL] = await Promise.all([
+                        getCachedBlobURL(`${baseURL}/ffmpeg-core.js`, 'text/javascript'),
+                        getCachedBlobURL(`${baseURL}/ffmpeg-core.wasm`, 'application/wasm')
+                    ]);
+                    await ffmpeg.load({ coreURL, wasmURL });
+                }
+
+                ffmpegInstance = ffmpeg;
+                return ffmpeg;
+            } catch (err) {
+                ffmpegLoadingPromise = null;
+                throw err;
+            }
         })();
 
         return ffmpegLoadingPromise;
@@ -4023,7 +4064,7 @@
     
 
       <script
-        src="/js/script.js?v=1795869346729"></script>
+        src="/js/script.js?v=1795870227030"></script>
 
       
   </div>
