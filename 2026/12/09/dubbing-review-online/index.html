@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+
+  <!-- Google Analytics & Google Ads (Disabled on localhost / 127.0.0.1 for local dev) -->
+  <script>
+    (function () {
+      var host = window.location.hostname;
+      var isLocal = host === 'localhost' ||
+        host === '127.0.0.1' ||
+        host === '0.0.0.0' ||
+        host === '[::1]' ||
+        host.endsWith('.local') ||
+        window.location.protocol === 'file:';
+
+      if (isLocal) {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        return;
+      }
+
+      // 1. Google Analytics (gtag.js)
+      var gaScript = document.createElement('script');
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-9DPEJ5T23C";
+      document.head.appendChild(gaScript);
+
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-9DPEJ5T23C');
+
+    })();
+  </script>
+  <!-- End Google Analytics -->
+  
+
+    <title>Online Dubbing &amp; Voiceover Review Tool — Compare Original...</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="description" content="Review and QA voiceover or AI dubbing tracks 100% locally in your browser — no server uploads, complete privacy, and instant A&#x2F;B playback. Load...">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Online Dubbing &amp; Voiceover Review Tool — Compare Original and Translation">
+<meta property="og:url" content="https://safiullin.dev/2026/12/09/dubbing-review-online/">
+<meta property="og:site_name" content="Safiullin.dev Videcode. Ai. Life. Tools">
+<meta property="og:description" content="Review and QA voiceover or AI dubbing tracks 100% locally in your browser — no server uploads, complete privacy, and instant A&#x2F;B playback. Load...">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-09T11:16:17.867Z">
+<meta property="article:modified_time" content="2026-12-09T11:16:17.867Z">
+<meta property="article:author" content="Albert Safiullin">
+<meta property="article:tag" content="audio">
+<meta property="article:tag" content="dubbing">
+<meta property="article:tag" content="srt">
+<meta property="article:tag" content="subtitles">
+<meta property="article:tag" content="tools">
+<meta property="article:tag" content="useful">
+<meta property="article:tag" content="voiceover">
+<meta property="article:tag" content="vtt">
+<meta name="twitter:card" content="summary">
+
+<link rel="alternate" href="/atom.xml" title="Safiullin.dev. Developer projects and stories of life" type="application/atom+xml">
+
+
+<link rel="shortcut icon" href="/favicon.ico">
+
+
+<link rel="stylesheet" href="/css/style.css?v=1796815023213">
+<link rel="preload" as="image" href="/css/images/banner.jpg" fetchpriority="high">
+
+
+    <link rel="canonical" href="https://safiullin.dev/2026/12/09/dubbing-review-online/" />
+
+
+    <link rel="alternate" hreflang="en" href="https://safiullin.dev/" />
+
+    <link rel="alternate" hreflang="ru" href="https://safiullin.dev/ru/" />
+
+    <link rel="alternate" hreflang="es" href="https://safiullin.dev/es/" />
+
+    <link rel="alternate" hreflang="zh-cn" href="https://safiullin.dev/zh-cn/" />
+
+    <link rel="alternate" hreflang="hi" href="https://safiullin.dev/hi/" />
+
+    <link rel="alternate" hreflang="th" href="https://safiullin.dev/th/" />
+
+    <link rel="alternate" hreflang="fr" href="https://safiullin.dev/fr/" />
+
+    <link rel="alternate" hreflang="pt" href="https://safiullin.dev/pt/" />
+
+    <link rel="alternate" hreflang="ar" href="https://safiullin.dev/ar/" />
+
+    <link rel="alternate" hreflang="x-default" href="https://safiullin.dev/" />
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Online Dubbing &amp; Voiceover Review Tool — Compare Original and Translation",
+  "datePublished": "2026-12-09T11:16:17.867Z",
+  "dateModified": "2026-12-09T11:16:17.867Z",
+  "author": {
+    "@type": "Person",
+    "name": "Albert Safiullin"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Safiullin.dev Videcode. Ai. Life. Tools",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://safiullin.dev/logo.png"
+    }
+  },
+  "description": "Review and QA voiceover or AI dubbing tracks 100% locally in your browser — no server uploads, complete privacy, and instant A&amp;#x2F;B playback. Load..."
+}
+</script>
+
+    
+
+    <meta property="og:image" content="https://safiullin.dev/images/covers/dubbing-review-online.jpg">
+    <meta name="twitter:image" content="https://safiullin.dev/images/covers/dubbing-review-online.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+
+<body>
+  <div id="container">
+    <div id="wrap">
+      
+<header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      
+          <h2 id="logo-wrap">
+            <a href="/en/" id="logo">Safiullin.dev</a>
+          </h2>
+      
+
+      
+        <h2 id="subtitle-wrap">
+          <a href="/en/" id="subtitle">Albert Safiullin`s Blog Apps, Games, Bots</a>
+        </h2>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <button id="main-nav-toggle" class="nav-icon" type="button" aria-label="Toggle Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        
+          <a class="main-nav-link" href="/en/">Home</a>
+        
+          <a class="main-nav-link" href="/en/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+        <div id="lang-dropdown-wrap" class="lang-dropdown-wrap">
+          <button id="lang-dropdown-btn" class="lang-dropdown-btn" type="button" aria-expanded="false" aria-haspopup="true" aria-label="Select language">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke lang-globe-icon"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <span class="lang-current-code">EN</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke lang-arrow-icon"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div id="lang-dropdown-menu" class="lang-dropdown-menu">
+            
+              <a href="/" class="lang-dropdown-item active" aria-label="English">
+                <span class="lang-item-code">EN</span>
+                <span class="lang-item-name">English</span>
+                
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke lang-check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                
+              </a>
+            
+              <a href="/ru/" class="lang-dropdown-item" aria-label="Русский">
+                <span class="lang-item-code">RU</span>
+                <span class="lang-item-name">Русский</span>
+                
+              </a>
+            
+              <a href="/es/" class="lang-dropdown-item" aria-label="Español">
+                <span class="lang-item-code">ES</span>
+                <span class="lang-item-name">Español</span>
+                
+              </a>
+            
+              <a href="/zh-cn/" class="lang-dropdown-item" aria-label="中文">
+                <span class="lang-item-code">ZH-CN</span>
+                <span class="lang-item-name">中文</span>
+                
+              </a>
+            
+              <a href="/hi/" class="lang-dropdown-item" aria-label="हिन्दी">
+                <span class="lang-item-code">HI</span>
+                <span class="lang-item-name">हिन्दी</span>
+                
+              </a>
+            
+              <a href="/th/" class="lang-dropdown-item" aria-label="ไทย">
+                <span class="lang-item-code">TH</span>
+                <span class="lang-item-name">ไทย</span>
+                
+              </a>
+            
+              <a href="/fr/" class="lang-dropdown-item" aria-label="Français">
+                <span class="lang-item-code">FR</span>
+                <span class="lang-item-name">Français</span>
+                
+              </a>
+            
+              <a href="/pt/" class="lang-dropdown-item" aria-label="Português">
+                <span class="lang-item-code">PT</span>
+                <span class="lang-item-name">Português</span>
+                
+              </a>
+            
+              <a href="/ar/" class="lang-dropdown-item" aria-label="العربية">
+                <span class="lang-item-code">AR</span>
+                <span class="lang-item-name">العربية</span>
+                
+              </a>
+            
+          </div>
+        </div>
+        
+        
+          <a class="nav-icon" href="/atom.xml" title="RSS Feed" aria-label="RSS Feed">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle></svg>
+          </a>
+        
+        <button class="nav-icon nav-search-btn" type="button" title="Search" aria-label="Search">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form">
+          <input type="search" name="q" class="search-form-input" placeholder="Search" aria-label="Search">
+          <button type="submit" class="search-form-submit" aria-label="Search">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke" style="width: 13px; height: 13px; color: #bbb;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+          <input type="hidden" name="sitesearch" value="https://safiullin.dev">
+        </form>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <div class="outer">
+        <section id="main" class="no-sidebar w-full"><article id="post-dubbing-review-online" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/2026/12/09/dubbing-review-online/" class="article-date">
+  <time class="dt-published" datetime="2026-12-09T11:16:17.867Z" itemprop="datePublished">2026-12-09</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      Online Dubbing &amp; Voiceover Review Tool — Compare Original and Translation
+    </h1>
+  
+
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <p>Review and QA voiceover or AI dubbing tracks 100% locally in your browser — no server uploads, complete privacy, and instant A&#x2F;B playback. Load the original and translated audio tracks along with <code>.srt</code> or <code>.vtt</code> subtitles to compare every cue side by side.</p>
+<span id="more"></span>
+
+<h3 id="Key-Features"><a href="#Key-Features" class="headerlink" title="Key Features"></a>Key Features</h3><ul>
+<li><strong>100% Client-Side &amp; Private</strong>: Your audio files and subtitle scripts never leave your device.</li>
+<li><strong>Side-by-Side Alignment</strong>: Automatically aligns original and translated <code>.srt</code> &#x2F; <code>.vtt</code> cues by index or nearest timestamp.</li>
+<li><strong>Instant A&#x2F;B Playback</strong>: Play the original phrase, the dubbed phrase, or chain them back-to-back (<code>Orig → Dub</code>) with adjustable playback speed (<code>0.75x</code>–<code>1.5x</code>) and tail padding.</li>
+<li><strong>QA Marking &amp; Filtering</strong>: Mark each cue as <strong>OK</strong> or <strong>Fix</strong>, search across both languages, and filter by status — all saved automatically in <code>localStorage</code>.</li>
+<li><strong>Keyboard Shortcuts</strong>: Use <code>← / →</code> to flip through pages (10 cues per page) and <code>Esc</code> to stop playback immediately.</li>
+</ul>
+<blockquote>
+<p>💡 Need to extract audio from a video first? Try our <a href="/2026/09/05/extract-audio-from-video-file-online/">Extract Audio from Video Online</a> tool, or combine your finished dub with video using <a href="/2026/09/16/merge-audio-and-video-file-online/">Merge Audio and Video Online</a>.</p>
+</blockquote>
+
+<style>
+  #dubReviewApp {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface-2: #273549;
+    --border: #334155;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent-hover: #0ea5e9;
+    --orig: #818cf8;
+    --orig-bg: rgba(129, 140, 248, 0.14);
+    --dub: #34d399;
+    --dub-bg: rgba(52, 211, 153, 0.14);
+    --warn: #f59e0b;
+    --ok: #22c55e;
+    --danger: #ef4444;
+    --radius: 12px;
+
+    color-scheme: dark;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    margin: 1.5rem 0;
+    overflow: hidden;
+  }
+
+  #dubReviewApp *,
+  #dubReviewApp *::before,
+  #dubReviewApp *::after {
+    box-sizing: border-box;
+  }
+
+  .article-entry #dubReviewApp h1,
+  .article-entry #dubReviewApp h2,
+  .article-entry #dubReviewApp p {
+    margin: 0;
+    padding: 0;
+  }
+
+  #dubReviewApp .dr-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 20px 16px 40px;
+  }
+
+  @media (max-width: 480px) {
+    #dubReviewApp {
+      border-radius: 0;
+      border-left: none;
+      border-right: none;
+      width: 100%;
+    }
+    #dubReviewApp .dr-container {
+      padding: 16px 12px 32px;
+    }
+  }
+
+  #dubReviewApp .dr-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  #dubReviewApp .dr-title {
+    margin: 0;
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--text);
+    line-height: 1.25;
+  }
+
+  #dubReviewApp .dr-subtitle {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 4px;
+  }
+
+  #dubReviewApp .dr-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #dubReviewApp .dr-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+
+  #dubReviewApp .dr-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 14px;
+  }
+
+  #dubReviewApp .dr-field {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #dubReviewApp .dr-field label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    color: var(--text);
+  }
+
+  #dubReviewApp .dr-badge {
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.16);
+    color: var(--muted);
+    max-width: 240px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  #dubReviewApp .dr-badge.loaded {
+    background: rgba(52, 211, 153, 0.18);
+    color: #6ee7b7;
+  }
+
+  #dubReviewApp input[type="file"] {
+    font-size: 0.84rem;
+    color: var(--muted);
+    width: 100%;
+  }
+
+  #dubReviewApp audio {
+    width: 100%;
+    height: 36px;
+    border-radius: 8px;
+  }
+
+  #dubReviewApp textarea {
+    width: 100%;
+    min-height: 82px;
+    resize: vertical;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.78rem;
+  }
+
+  #dubReviewApp details summary {
+    cursor: pointer;
+    font-size: 0.8rem;
+    color: var(--muted);
+    user-select: none;
+  }
+
+  #dubReviewApp .dr-controls-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+
+  #dubReviewApp .dr-btn {
+    appearance: none;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    border-radius: 9px;
+    padding: 8px 14px;
+    min-height: 38px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    touch-action: manipulation;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.15s, border-color 0.15s, transform 0.08s;
+  }
+
+  #dubReviewApp .dr-btn:hover { background: #334155; border-color: #475569; }
+  #dubReviewApp .dr-btn:active { transform: translateY(1px); }
+  #dubReviewApp .dr-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+  #dubReviewApp .dr-btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #082f49;
+    padding: 9px 20px;
+    min-height: 44px;
+    font-size: 0.95rem;
+  }
+  #dubReviewApp .dr-btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+  #dubReviewApp .dr-btn-orig {
+    background: var(--orig-bg);
+    border-color: rgba(129, 140, 248, 0.45);
+    color: #c7d2fe;
+  }
+  #dubReviewApp .dr-btn-orig:hover { background: rgba(129, 140, 248, 0.28); }
+  #dubReviewApp .dr-btn-orig.playing {
+    background: var(--orig);
+    color: #0f172a;
+    border-color: var(--orig);
+  }
+
+  #dubReviewApp .dr-btn-dub {
+    background: var(--dub-bg);
+    border-color: rgba(52, 211, 153, 0.45);
+    color: #a7f3d0;
+  }
+  #dubReviewApp .dr-btn-dub:hover { background: rgba(52, 211, 153, 0.28); }
+  #dubReviewApp .dr-btn-dub.playing {
+    background: var(--dub);
+    color: #052e16;
+    border-color: var(--dub);
+  }
+
+  #dubReviewApp .dr-btn-ab {
+    background: rgba(56, 189, 248, 0.14);
+    border-color: rgba(56, 189, 248, 0.4);
+    color: #bae6fd;
+  }
+  #dubReviewApp .dr-btn-ab:hover { background: rgba(56, 189, 248, 0.25); }
+
+  #dubReviewApp .dr-btn-sm {
+    padding: 5px 10px;
+    min-height: 34px;
+    font-size: 0.8rem;
+  }
+
+  #dubReviewApp select,
+  #dubReviewApp input[type="search"],
+  #dubReviewApp input[type="number"] {
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 10px;
+    min-height: 38px;
+    font-size: 0.85rem;
+  }
+
+  #dubReviewApp input[type="search"] {
+    min-width: 210px;
+    flex: 1 1 210px;
+  }
+
+  #dubReviewApp .dr-toolbar-label {
+    font-size: 0.82rem;
+    color: var(--muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  #dubReviewApp .dr-pagination {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 14px 0;
+  }
+
+  #dubReviewApp .dr-page-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  #dubReviewApp .dr-page-btn {
+    min-width: 34px;
+    height: 34px;
+    padding: 0 9px;
+    justify-content: center;
+  }
+
+  #dubReviewApp .dr-page-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #082f49;
+  }
+
+  #dubReviewApp .dr-stats {
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+
+  #dubReviewApp .dr-phrase-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  #dubReviewApp .dr-phrase-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+
+  #dubReviewApp .dr-phrase-card.active-card {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
+  }
+
+  #dubReviewApp .dr-phrase-card.status-ok {
+    border-left: 4px solid var(--ok);
+  }
+
+  #dubReviewApp .dr-phrase-card.status-fix {
+    border-left: 4px solid var(--warn);
+  }
+
+  #dubReviewApp .dr-card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(51, 65, 85, 0.7);
+  }
+
+  #dubReviewApp .dr-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #dubReviewApp .dr-cue-num {
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 0.92rem;
+  }
+
+  #dubReviewApp .dr-time-chip {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.8rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 2px 8px;
+    border-radius: 6px;
+    color: #cbd5e1;
+  }
+
+  #dubReviewApp .dr-dur-chip {
+    font-size: 0.76rem;
+    color: var(--muted);
+  }
+
+  #dubReviewApp .dr-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  #dubReviewApp .dr-card-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  @media (max-width: 720px) {
+    #dubReviewApp .dr-card-body { grid-template-columns: 1fr; }
+  }
+
+  #dubReviewApp .dr-lang-box {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  #dubReviewApp .dr-lang-box.orig-box { border-top: 2px solid var(--orig); }
+  #dubReviewApp .dr-lang-box.dub-box { border-top: 2px solid var(--dub); }
+
+  #dubReviewApp .dr-lang-label {
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  #dubReviewApp .dr-lang-text {
+    font-size: 0.98rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+    color: var(--text);
+  }
+
+  #dubReviewApp .dr-lang-empty {
+    color: var(--muted);
+    font-style: italic;
+    font-size: 0.88rem;
+  }
+
+  #dubReviewApp .dr-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius);
+  }
+
+  #dubReviewApp .dr-status-pill {
+    cursor: pointer;
+    touch-action: manipulation;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--muted);
+    border-radius: 7px;
+    padding: 4px 8px;
+    min-height: 34px;
+    font-size: 0.78rem;
+  }
+
+  #dubReviewApp .dr-status-pill.is-ok {
+    background: rgba(34, 197, 94, 0.16);
+    border-color: var(--ok);
+    color: #86efac;
+  }
+
+  #dubReviewApp .dr-status-pill.is-fix {
+    background: rgba(245, 158, 11, 0.16);
+    border-color: var(--warn);
+    color: #fcd34d;
+  }
+
+  #dubReviewApp .dr-notice {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+</style>
+
+<div id="dubReviewApp">
+  <div class="dr-container">
+    <div class="dr-header">
+      <div>
+        <h2 class="dr-title" data-dr-i18n="title">🔍 Ревью озвучки — Оригинал и Перевод</h2>
+        <div class="dr-subtitle" data-dr-i18n="subtitle">Загрузите аудио и субтитры на 2 языках (или вставьте текст SRT/VTT) и нажмите «Показать»</div>
+      </div>
+      <div class="dr-header-actions">
+        <button id="drLangToggleBtn" class="dr-btn dr-btn-sm" type="button" title="Switch language / Переключить язык">🌐 <span id="drLangCode">EN</span></button>
+        <button id="drStopAllBtn" class="dr-btn dr-btn-sm" type="button" data-dr-i18n="stopBtn" title="Остановить воспроизведение (Esc)">⏹ Стоп</button>
+      </div>
+    </div>
+
+    <section class="dr-panel" aria-label="File uploads">
+      <div class="dr-grid-2">
+        <div class="dr-field">
+          <label for="drOrigAudioInput">
+            <span data-dr-i18n="origAudioLabel">🎙️ Аудиофайл оригинала</span>
+            <span id="drOrigAudioBadge" class="dr-badge">Не выбран</span>
+          </label>
+          <input id="drOrigAudioInput" type="file" accept="audio/*,video/*">
+          <audio id="drOrigAudioPlayer" controls preload="metadata"></audio>
+        </div>
+
+        <div class="dr-field">
+          <label for="drDubAudioInput">
+            <span data-dr-i18n="dubAudioLabel">🗣️ Аудиофайл перевода (озвучка)</span>
+            <span id="drDubAudioBadge" class="dr-badge">Не выбран</span>
+          </label>
+          <input id="drDubAudioInput" type="file" accept="audio/*,video/*">
+          <audio id="drDubAudioPlayer" controls preload="metadata"></audio>
+        </div>
+
+        <div class="dr-field">
+          <label for="drOrigSrtInput">
+            <span data-dr-i18n="origSrtLabel">📝 Субтитры оригинала (.srt / .vtt)</span>
+            <span id="drOrigSrtBadge" class="dr-badge">Пусто</span>
+          </label>
+          <input id="drOrigSrtInput" type="file" accept=".srt,.vtt,.txt">
+          <details>
+            <summary data-dr-i18n="origSrtSummary">Показать / вставить текст субтитров оригинала</summary>
+            <textarea id="drOrigSrtText" placeholder="Вставьте SRT/VTT оригинала или загрузите файл выше..."></textarea>
+          </details>
+        </div>
+
+        <div class="dr-field">
+          <label for="drDubSrtInput">
+            <span data-dr-i18n="dubSrtLabel">🌐 Субтитры перевода (.srt / .vtt)</span>
+            <span id="drDubSrtBadge" class="dr-badge">Пусто</span>
+          </label>
+          <input id="drDubSrtInput" type="file" accept=".srt,.vtt,.txt">
+          <details>
+            <summary data-dr-i18n="dubSrtSummary">Показать / вставить текст субтитров перевода</summary>
+            <textarea id="drDubSrtText" placeholder="Вставьте SRT/VTT перевода или загрузите файл выше..."></textarea>
+          </details>
+        </div>
+      </div>
+
+      <div class="dr-controls-bar">
+        <button id="drShowBtn" class="dr-btn dr-btn-primary" type="button" data-dr-i18n="showBtn">👁️ Показать</button>
+        <input id="drSearchInput" type="search" placeholder="🔎 Поиск по фразам (оригинал или перевод)...">
+        <label class="dr-toolbar-label">
+          <span data-dr-i18n="filterLabel">Фильтр:</span>
+          <select id="drFilterSelect">
+            <option value="all" data-dr-i18n="filterAll">Все фразы</option>
+            <option value="fix" data-dr-i18n="filterFix">⚠️ Помечены «Поправить»</option>
+            <option value="ok" data-dr-i18n="filterOk">✅ Помечены «ОК»</option>
+            <option value="unmarked" data-dr-i18n="filterUnmarked">⬜ Непроверенные</option>
+          </select>
+        </label>
+        <label class="dr-toolbar-label">
+          <span data-dr-i18n="speedLabel">Скорость:</span>
+          <select id="drSpeedSelect">
+            <option value="0.75">0.75x</option>
+            <option value="1" selected>1.0x</option>
+            <option value="1.25">1.25x</option>
+            <option value="1.5">1.5x</option>
+          </select>
+        </label>
+        <label class="dr-toolbar-label" id="drTailPadLabel" title="Небольшой запас в конце каждой реплики, чтобы не обрезалось последнее слово">
+          <span data-dr-i18n="tailPadLabel">Запас (сек):</span>
+          <input id="drTailPadInput" type="number" min="0" max="2" step="0.05" value="0.15" style="width:68px;">
+        </label>
+      </div>
+      <div class="dr-notice" data-dr-i18n-html="notice">Горячие клавиши: <b>← / →</b> — листать страницы по 10 фраз, <b>Esc</b> — остановить звук.</div>
+    </section>
+
+    <div id="drTopPagination" class="dr-pagination" hidden></div>
+    <div id="drPhraseList" class="dr-phrase-list">
+      <div class="dr-empty-state" data-dr-i18n-html="emptyInitial">Нажмите <b>«👁️ Показать»</b>, чтобы отобразить фразы по 10 на страницу.</div>
+    </div>
+    <div id="drBottomPagination" class="dr-pagination" hidden></div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const appRoot = document.getElementById("dubReviewApp");
+  if (!appRoot) return;
+
+  const PAGE_SIZE = 10;
+  const REVIEW_STORAGE_KEY = "dub_review_online_marks_v1";
+  const LANG_STORAGE_KEY = "dub_review_online_lang_v1";
+
+  const i18n = {
+    ru: {
+      title: "🔍 Ревью озвучки — Оригинал и Перевод",
+      subtitle: "Загрузите аудио и субтитры на 2 языках (или вставьте текст SRT/VTT) и нажмите «Показать»",
+      stopBtn: "⏹ Стоп",
+      stopTitle: "Остановить воспроизведение (Esc)",
+      origAudioLabel: "🎙️ Аудиофайл оригинала",
+      dubAudioLabel: "🗣️ Аудиофайл перевода (озвучка)",
+      origSrtLabel: "📝 Субтитры оригинала (.srt / .vtt)",
+      dubSrtLabel: "🌐 Субтитры перевода (.srt / .vtt)",
+      origSrtSummary: "Показать / вставить текст субтитров оригинала",
+      dubSrtSummary: "Показать / вставить текст субтитров перевода",
+      origSrtPlaceholder: "Вставьте SRT/VTT оригинала или загрузите файл выше...",
+      dubSrtPlaceholder: "Вставьте SRT/VTT перевода или загрузите файл выше...",
+      notSelected: "Не выбран",
+      empty: "Пусто",
+      showBtn: "👁️ Показать",
+      searchPlaceholder: "🔎 Поиск по фразам (оригинал или перевод)...",
+      filterLabel: "Фильтр:",
+      filterAll: "Все фразы",
+      filterFix: "⚠️ Помечены «Поправить»",
+      filterOk: "✅ Помечены «ОК»",
+      filterUnmarked: "⬜ Непроверенные",
+      speedLabel: "Скорость:",
+      tailPadLabel: "Запас (сек):",
+      tailPadTitle: "Небольшой запас в конце каждой реплики, чтобы не обрезалось последнее слово",
+      notice: "Горячие клавиши: <b>← / →</b> — листать страницы по 10 фраз, <b>Esc</b> — остановить звук.",
+      emptyInitial: "Нажмите <b>«👁️ Показать»</b>, чтобы отобразить фразы по 10 на страницу.",
+      emptyFiltered: "По вашему фильтру фраз не найдено.",
+      emptyNoSrt: "Субтитры пусты. Загрузите файлы .srt / .vtt выше и нажмите «👁️ Показать».",
+      alertNoAudio: "Сначала загрузите соответствующий аудиофайл сверху.",
+      prevBtn: "« Назад",
+      nextBtn: "Вперёд »",
+      playOrig: "▶ Оригинал",
+      playDub: "▶ Перевод",
+      playAb: "🔁 Ориг → Перевод",
+      playAbTitle: "Сначала проиграть оригинал, затем сразу перевод",
+      markOk: "✅ ОК",
+      markFix: "⚠️ Поправить",
+      boxOrig: "🎙️ Оригинал",
+      boxDub: "🌐 Перевод",
+      noOrigText: "(нет текста оригинала для этой реплики)",
+      noDubText: "(нет текста перевода для этой реплики)",
+      secSuffix: "с",
+      cuesCount: (n) => `${n} фраз`,
+      stats: (s, e, t, p, tp, ok, fix) => `Показано ${s}–${e} из ${t} фраз (Стр. ${p} / ${tp}) · ✅ ${ok} · ⚠️ ${fix}`
+    },
+    en: {
+      title: "🔍 Dubbing Review — Original & Translation",
+      subtitle: "Load audio and subtitles in 2 languages (or paste SRT/VTT text) and click \"Show\"",
+      stopBtn: "⏹ Stop",
+      stopTitle: "Stop playback (Esc)",
+      origAudioLabel: "🎙️ Original Audio File",
+      dubAudioLabel: "🗣️ Dubbed / Translated Audio File",
+      origSrtLabel: "📝 Original Subtitles (.srt / .vtt)",
+      dubSrtLabel: "🌐 Translated Subtitles (.srt / .vtt)",
+      origSrtSummary: "Show / paste original subtitle text",
+      dubSrtSummary: "Show / paste translated subtitle text",
+      origSrtPlaceholder: "Paste original SRT/VTT or upload a file above...",
+      dubSrtPlaceholder: "Paste translated SRT/VTT or upload a file above...",
+      notSelected: "Not selected",
+      empty: "Empty",
+      showBtn: "👁️ Show",
+      searchPlaceholder: "🔎 Search phrases (original or translation)...",
+      filterLabel: "Filter:",
+      filterAll: "All phrases",
+      filterFix: "⚠️ Marked \"Fix\"",
+      filterOk: "✅ Marked \"OK\"",
+      filterUnmarked: "⬜ Unmarked",
+      speedLabel: "Speed:",
+      tailPadLabel: "Tail pad (s):",
+      tailPadTitle: "Small buffer at the end of each cue so the last word is not cut off",
+      notice: "Shortcuts: <b>← / →</b> — navigate pages (10 cues/page), <b>Esc</b> — stop playback.",
+      emptyInitial: "Click <b>\"👁️ Show\"</b> to display phrases (10 per page).",
+      emptyFiltered: "No phrases match your current filter.",
+      emptyNoSrt: "Subtitles are empty. Upload .srt / .vtt files above and click \"👁️ Show\".",
+      alertNoAudio: "Please load the corresponding audio file above first.",
+      prevBtn: "« Prev",
+      nextBtn: "Next »",
+      playOrig: "▶ Original",
+      playDub: "▶ Dub",
+      playAb: "🔁 Orig → Dub",
+      playAbTitle: "Play original first, then immediately play the dub",
+      markOk: "✅ OK",
+      markFix: "⚠️ Fix",
+      boxOrig: "🎙️ Original",
+      boxDub: "🌐 Translation",
+      noOrigText: "(no original text for this cue)",
+      noDubText: "(no translated text for this cue)",
+      secSuffix: "s",
+      cuesCount: (n) => `${n} cues`,
+      stats: (s, e, t, p, tp, ok, fix) => `Showing ${s}–${e} of ${t} cues (Page ${p} / ${tp}) · ✅ ${ok} · ⚠️ ${fix}`
+    }
+  };
+
+  const pageDefaultLang = (document.documentElement.lang || "").toLowerCase().startsWith("ru") ? "ru" : "en";
+  const savedLang = localStorage.getItem(LANG_STORAGE_KEY);
+  let currentLang = (savedLang === "ru" || savedLang === "en") ? savedLang : pageDefaultLang;
+
+  const t = () => i18n[currentLang];
+
+  const origAudioInput = document.getElementById("drOrigAudioInput");
+  const dubAudioInput = document.getElementById("drDubAudioInput");
+  const origAudioPlayer = document.getElementById("drOrigAudioPlayer");
+  const dubAudioPlayer = document.getElementById("drDubAudioPlayer");
+  const origAudioBadge = document.getElementById("drOrigAudioBadge");
+  const dubAudioBadge = document.getElementById("drDubAudioBadge");
+
+  const origSrtInput = document.getElementById("drOrigSrtInput");
+  const dubSrtInput = document.getElementById("drDubSrtInput");
+  const origSrtText = document.getElementById("drOrigSrtText");
+  const dubSrtText = document.getElementById("drDubSrtText");
+  const origSrtBadge = document.getElementById("drOrigSrtBadge");
+  const dubSrtBadge = document.getElementById("drDubSrtBadge");
+
+  const showBtn = document.getElementById("drShowBtn");
+  const stopAllBtn = document.getElementById("drStopAllBtn");
+  const langToggleBtn = document.getElementById("drLangToggleBtn");
+  const langCodeEl = document.getElementById("drLangCode");
+  const searchInput = document.getElementById("drSearchInput");
+  const filterSelect = document.getElementById("drFilterSelect");
+  const speedSelect = document.getElementById("drSpeedSelect");
+  const tailPadInput = document.getElementById("drTailPadInput");
+  const tailPadLabel = document.getElementById("drTailPadLabel");
+  const phraseList = document.getElementById("drPhraseList");
+  const topPagination = document.getElementById("drTopPagination");
+  const bottomPagination = document.getElementById("drBottomPagination");
+
+  let allItems = [];
+  let filteredItems = [];
+  let currentPage = 1;
+  let activePlay = null;
+  let marks = {};
+  let origBlobUrl = null;
+  let dubBlobUrl = null;
+  let hasRendered = false;
+
+  try {
+    marks = JSON.parse(localStorage.getItem(REVIEW_STORAGE_KEY) || "{}") || {};
+  } catch (_) {
+    marks = {};
+  }
+
+  function saveMarks() {
+    try {
+      localStorage.setItem(REVIEW_STORAGE_KEY, JSON.stringify(marks));
+    } catch (_) {}
+  }
+
+  function applyLanguage() {
+    const dict = t();
+    appRoot.querySelectorAll("[data-dr-i18n]").forEach((el) => {
+      const k = el.getAttribute("data-dr-i18n");
+      if (dict[k] !== undefined) el.textContent = dict[k];
+    });
+    appRoot.querySelectorAll("[data-dr-i18n-html]").forEach((el) => {
+      const k = el.getAttribute("data-dr-i18n-html");
+      if (dict[k] !== undefined) el.innerHTML = dict[k];
+    });
+    origSrtText.placeholder = dict.origSrtPlaceholder;
+    dubSrtText.placeholder = dict.dubSrtPlaceholder;
+    searchInput.placeholder = dict.searchPlaceholder;
+    stopAllBtn.title = dict.stopTitle;
+    tailPadLabel.title = dict.tailPadTitle;
+    langCodeEl.textContent = currentLang === "ru" ? "EN" : "RU";
+
+    if (!origAudioBadge.classList.contains("loaded")) origAudioBadge.textContent = dict.notSelected;
+    if (!dubAudioBadge.classList.contains("loaded")) dubAudioBadge.textContent = dict.notSelected;
+    if (!origSrtBadge.classList.contains("loaded")) origSrtBadge.textContent = dict.empty;
+    if (!dubSrtBadge.classList.contains("loaded")) dubSrtBadge.textContent = dict.empty;
+
+    if (hasRendered) renderPage();
+  }
+
+  function parseTimestamp(str) {
+    const m = str.trim().match(/(?:(\d+):)?(\d{2}):(\d{2})[,.](\d{3})/);
+    if (!m) return 0;
+    const h = m[1] ? parseInt(m[1], 10) : 0;
+    const min = parseInt(m[2], 10);
+    const sec = parseInt(m[3], 10);
+    const ms = parseInt(m[4], 10);
+    return h * 3600 + min * 60 + sec + ms / 1000;
+  }
+
+  function formatTime(sec) {
+    if (!isFinite(sec) || sec < 0) sec = 0;
+    const totalMs = Math.round(sec * 1000);
+    const ms = totalMs % 1000;
+    const totalS = Math.floor(totalMs / 1000);
+    const s = totalS % 60;
+    const totalM = Math.floor(totalS / 60);
+    const m = totalM % 60;
+    const h = Math.floor(totalM / 60);
+    const pad = (n, w = 2) => String(n).padStart(w, "0");
+    return `${pad(h)}:${pad(m)}:${pad(s)},${pad(ms, 3)}`;
+  }
+
+  function parseSrtOrVtt(raw) {
+    if (!raw || !raw.trim()) return [];
+    const cleaned = raw.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n").replace(/^WEBVTT[^\n]*\n+/i, "");
+    const blocks = cleaned.split(/\n\s*\n/);
+    const cues = [];
+    const tsRe = /((?:\d+:)?\d{2}:\d{2}[,.]\d{3})\s*-->\s*((?:\d+:)?\d{2}:\d{2}[,.]\d{3})/;
+    for (const blk of blocks) {
+      const lines = blk.split("\n").map(l => l.trim()).filter(Boolean);
+      if (!lines.length) continue;
+      let tsIdx = -1;
+      let m = null;
+      for (let i = 0; i < lines.length; i++) {
+        m = lines[i].match(tsRe);
+        if (m) { tsIdx = i; break; }
+      }
+      if (tsIdx === -1 || !m) continue;
+      const text = lines.slice(tsIdx + 1).join("\n").trim();
+      if (!text) continue;
+      const start = parseTimestamp(m[1]);
+      let end = parseTimestamp(m[2]);
+      if (end <= start) end = start + 1.0;
+      cues.push({ index: cues.length + 1, start, end, text });
+    }
+    return cues;
+  }
+
+  function alignCues(origCues, dubCues) {
+    if (!origCues.length && !dubCues.length) return [];
+    if (!origCues.length) {
+      return dubCues.map((d, i) => ({
+        num: i + 1,
+        origStart: d.start,
+        origEnd: d.end,
+        origText: "",
+        dubStart: d.start,
+        dubEnd: d.end,
+        dubText: d.text,
+      }));
+    }
+    if (!dubCues.length) {
+      return origCues.map((o, i) => ({
+        num: i + 1,
+        origStart: o.start,
+        origEnd: o.end,
+        origText: o.text,
+        dubStart: o.start,
+        dubEnd: o.end,
+        dubText: "",
+      }));
+    }
+    if (origCues.length === dubCues.length) {
+      return origCues.map((o, i) => {
+        const d = dubCues[i];
+        return {
+          num: i + 1,
+          origStart: o.start,
+          origEnd: o.end,
+          origText: o.text,
+          dubStart: d.start,
+          dubEnd: d.end,
+          dubText: d.text,
+        };
+      });
+    }
+    const baseIsDub = dubCues.length >= origCues.length;
+    const primary = baseIsDub ? dubCues : origCues;
+    const secondary = baseIsDub ? origCues : dubCues;
+    return primary.map((p, i) => {
+      let best = null;
+      let bestDist = Infinity;
+      for (const s of secondary) {
+        const dist = Math.abs(s.start - p.start);
+        if (dist < bestDist) {
+          bestDist = dist;
+          best = s;
+        }
+      }
+      if (best && bestDist > 4.0) best = null;
+      const o = baseIsDub ? best : p;
+      const d = baseIsDub ? p : best;
+      return {
+        num: i + 1,
+        origStart: o ? o.start : p.start,
+        origEnd: o ? o.end : p.end,
+        origText: o ? o.text : "",
+        dubStart: d ? d.start : p.start,
+        dubEnd: d ? d.end : p.end,
+        dubText: d ? d.text : "",
+      };
+    });
+  }
+
+  function stopPlayback() {
+    if (activePlay) {
+      const { player, btn, card } = activePlay;
+      activePlay = null;
+      try { player.pause(); } catch (_) {}
+      if (btn) {
+        btn.classList.remove("playing");
+        if (btn.dataset.idleLabel) btn.textContent = btn.dataset.idleLabel;
+      }
+      if (card) card.classList.remove("active-card");
+    }
+    try { origAudioPlayer.pause(); } catch (_) {}
+    try { dubAudioPlayer.pause(); } catch (_) {}
+  }
+
+  function playSegment(player, startSec, endSec, btn, card, onDone = null) {
+    const wasSame = activePlay && activePlay.btn === btn;
+    stopPlayback();
+    if (wasSame) return;
+
+    if (!player.src) {
+      alert(t().alertNoAudio);
+      return;
+    }
+    const speed = parseFloat(speedSelect.value || "1") || 1;
+    const tailPad = Math.max(0, parseFloat(tailPadInput.value || "0") || 0);
+    const stopAt = endSec + tailPad;
+
+    player.playbackRate = speed;
+    if (btn && !btn.dataset.idleLabel) btn.dataset.idleLabel = btn.textContent;
+    if (btn) {
+      btn.classList.add("playing");
+      btn.textContent = t().stopBtn;
+    }
+    if (card) card.classList.add("active-card");
+
+    activePlay = { player, endSec: stopAt, btn, card, onDone };
+
+    const startPlay = () => {
+      try {
+        player.currentTime = Math.max(0, startSec);
+        const p = player.play();
+        if (p && typeof p.catch === "function") {
+          p.catch(err => {
+            console.warn("Play error:", err);
+            stopPlayback();
+          });
+        }
+      } catch (err) {
+        console.warn("Seek/play error:", err);
+        stopPlayback();
+      }
+    };
+
+    if (player.readyState >= 1) {
+      startPlay();
+    } else {
+      player.addEventListener("loadedmetadata", startPlay, { once: true });
+      player.load();
+    }
+  }
+
+  function handleTimeUpdate(ev) {
+    if (!activePlay || ev.target !== activePlay.player) return;
+    if (ev.target.currentTime >= activePlay.endSec) {
+      const cb = activePlay.onDone;
+      stopPlayback();
+      if (typeof cb === "function") cb();
+    }
+  }
+
+  origAudioPlayer.addEventListener("timeupdate", handleTimeUpdate);
+  dubAudioPlayer.addEventListener("timeupdate", handleTimeUpdate);
+  origAudioPlayer.addEventListener("ended", () => {
+    if (activePlay && activePlay.player === origAudioPlayer) {
+      const cb = activePlay.onDone;
+      stopPlayback();
+      if (typeof cb === "function") cb();
+    }
+  });
+  dubAudioPlayer.addEventListener("ended", () => {
+    if (activePlay && activePlay.player === dubAudioPlayer) stopPlayback();
+  });
+
+  function applyFilterAndRender(resetPage = false) {
+    const q = (searchInput.value || "").trim().toLowerCase();
+    const flt = filterSelect.value || "all";
+    filteredItems = allItems.filter(item => {
+      const st = marks[item.num] || "";
+      if (flt === "fix" && st !== "fix") return false;
+      if (flt === "ok" && st !== "ok") return false;
+      if (flt === "unmarked" && st !== "") return false;
+      if (q) {
+        const hay = (item.origText + "\n" + item.dubText + " #" + item.num).toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    if (resetPage) currentPage = 1;
+    const totalPages = Math.max(1, Math.ceil(filteredItems.length / PAGE_SIZE));
+    if (currentPage > totalPages) currentPage = totalPages;
+    hasRendered = true;
+    renderPage();
+  }
+
+  function scrollToAppTop() {
+    appRoot.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function buildPaginationEl(container) {
+    container.innerHTML = "";
+    if (!filteredItems.length) {
+      container.hidden = true;
+      return;
+    }
+    const dict = t();
+    container.hidden = false;
+    const total = filteredItems.length;
+    const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+    const startIdx = (currentPage - 1) * PAGE_SIZE + 1;
+    const endIdx = Math.min(total, currentPage * PAGE_SIZE);
+
+    const stats = document.createElement("div");
+    stats.className = "dr-stats";
+    const fixCount = Object.values(marks).filter(v => v === "fix").length;
+    const okCount = Object.values(marks).filter(v => v === "ok").length;
+    stats.textContent = dict.stats(startIdx, endIdx, total, currentPage, totalPages, okCount, fixCount);
+    container.appendChild(stats);
+
+    const nav = document.createElement("div");
+    nav.className = "dr-page-buttons";
+
+    const prevBtn = document.createElement("button");
+    prevBtn.type = "button";
+    prevBtn.className = "dr-btn dr-btn-sm";
+    prevBtn.textContent = dict.prevBtn;
+    prevBtn.disabled = currentPage <= 1;
+    prevBtn.onclick = () => { stopPlayback(); currentPage--; renderPage(); scrollToAppTop(); };
+    nav.appendChild(prevBtn);
+
+    const pagesToShow = [];
+    for (let p = 1; p <= totalPages; p++) {
+      if (p === 1 || p === totalPages || Math.abs(p - currentPage) <= 2) {
+        pagesToShow.push(p);
+      } else if (pagesToShow[pagesToShow.length - 1] !== "...") {
+        pagesToShow.push("...");
+      }
+    }
+    for (const p of pagesToShow) {
+      if (p === "...") {
+        const ell = document.createElement("span");
+        ell.textContent = "…";
+        ell.style.color = "var(--muted)";
+        ell.style.padding = "0 4px";
+        nav.appendChild(ell);
+      } else {
+        const pb = document.createElement("button");
+        pb.type = "button";
+        pb.className = "dr-btn dr-btn-sm dr-page-btn" + (p === currentPage ? " active" : "");
+        pb.textContent = String(p);
+        pb.onclick = () => { stopPlayback(); currentPage = p; renderPage(); scrollToAppTop(); };
+        nav.appendChild(pb);
+      }
+    }
+
+    const nextBtn = document.createElement("button");
+    nextBtn.type = "button";
+    nextBtn.className = "dr-btn dr-btn-sm";
+    nextBtn.textContent = dict.nextBtn;
+    nextBtn.disabled = currentPage >= totalPages;
+    nextBtn.onclick = () => { stopPlayback(); currentPage++; renderPage(); scrollToAppTop(); };
+    nav.appendChild(nextBtn);
+
+    container.appendChild(nav);
+  }
+
+  function renderPage() {
+    stopPlayback();
+    buildPaginationEl(topPagination);
+    buildPaginationEl(bottomPagination);
+    phraseList.innerHTML = "";
+    const dict = t();
+
+    if (!filteredItems.length) {
+      const empty = document.createElement("div");
+      empty.className = "dr-empty-state";
+      empty.textContent = allItems.length ? dict.emptyFiltered : dict.emptyNoSrt;
+      phraseList.appendChild(empty);
+      return;
+    }
+
+    const slice = filteredItems.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+    for (const item of slice) {
+      const card = document.createElement("article");
+      const st = marks[item.num] || "";
+      card.className = "dr-phrase-card" + (st === "ok" ? " status-ok" : st === "fix" ? " status-fix" : "");
+
+      const head = document.createElement("div");
+      head.className = "dr-card-head";
+
+      const meta = document.createElement("div");
+      meta.className = "dr-card-meta";
+      const numEl = document.createElement("span");
+      numEl.className = "dr-cue-num";
+      numEl.textContent = `#${item.num}`;
+      const timeEl = document.createElement("span");
+      timeEl.className = "dr-time-chip";
+      timeEl.textContent = `${formatTime(item.dubStart)} → ${formatTime(item.dubEnd)}`;
+      const durEl = document.createElement("span");
+      durEl.className = "dr-dur-chip";
+      durEl.textContent = `(${(item.dubEnd - item.dubStart).toFixed(1)}${dict.secSuffix})`;
+      meta.append(numEl, timeEl, durEl);
+
+      const actions = document.createElement("div");
+      actions.className = "dr-card-actions";
+
+      const origBtn = document.createElement("button");
+      origBtn.type = "button";
+      origBtn.className = "dr-btn dr-btn-sm dr-btn-orig";
+      origBtn.textContent = dict.playOrig;
+      origBtn.onclick = () => playSegment(origAudioPlayer, item.origStart, item.origEnd, origBtn, card);
+
+      const dubBtn = document.createElement("button");
+      dubBtn.type = "button";
+      dubBtn.className = "dr-btn dr-btn-sm dr-btn-dub";
+      dubBtn.textContent = dict.playDub;
+      dubBtn.onclick = () => playSegment(dubAudioPlayer, item.dubStart, item.dubEnd, dubBtn, card);
+
+      const abBtn = document.createElement("button");
+      abBtn.type = "button";
+      abBtn.className = "dr-btn dr-btn-sm dr-btn-ab";
+      abBtn.textContent = dict.playAb;
+      abBtn.title = dict.playAbTitle;
+      abBtn.onclick = () => {
+        playSegment(origAudioPlayer, item.origStart, item.origEnd, origBtn, card, () => {
+          playSegment(dubAudioPlayer, item.dubStart, item.dubEnd, dubBtn, card);
+        });
+      };
+
+      const okPill = document.createElement("button");
+      okPill.type = "button";
+      okPill.className = "dr-status-pill" + (st === "ok" ? " is-ok" : "");
+      okPill.textContent = dict.markOk;
+      okPill.onclick = () => {
+        marks[item.num] = marks[item.num] === "ok" ? "" : "ok";
+        saveMarks();
+        applyFilterAndRender(false);
+      };
+
+      const fixPill = document.createElement("button");
+      fixPill.type = "button";
+      fixPill.className = "dr-status-pill" + (st === "fix" ? " is-fix" : "");
+      fixPill.textContent = dict.markFix;
+      fixPill.onclick = () => {
+        marks[item.num] = marks[item.num] === "fix" ? "" : "fix";
+        saveMarks();
+        applyFilterAndRender(false);
+      };
+
+      actions.append(origBtn, dubBtn, abBtn, okPill, fixPill);
+      head.append(meta, actions);
+
+      const body = document.createElement("div");
+      body.className = "dr-card-body";
+
+      const origBox = document.createElement("div");
+      origBox.className = "dr-lang-box orig-box";
+      const origLbl = document.createElement("div");
+      origLbl.className = "dr-lang-label";
+      origLbl.innerHTML = `<span>${dict.boxOrig}</span><span>${formatTime(item.origStart)}</span>`;
+      const origTxt = document.createElement("div");
+      origTxt.className = item.origText ? "dr-lang-text" : "dr-lang-empty";
+      origTxt.textContent = item.origText || dict.noOrigText;
+      origBox.append(origLbl, origTxt);
+
+      const dubBox = document.createElement("div");
+      dubBox.className = "dr-lang-box dub-box";
+      const dubLbl = document.createElement("div");
+      dubLbl.className = "dr-lang-label";
+      dubLbl.innerHTML = `<span>${dict.boxDub}</span><span>${formatTime(item.dubStart)}</span>`;
+      const dubTxt = document.createElement("div");
+      dubTxt.className = item.dubText ? "dr-lang-text" : "dr-lang-empty";
+      dubTxt.textContent = item.dubText || dict.noDubText;
+      dubBox.append(dubLbl, dubTxt);
+
+      body.append(origBox, dubBox);
+      card.append(head, body);
+      phraseList.appendChild(card);
+    }
+  }
+
+  function setBadge(el, text, loaded) {
+    el.textContent = text;
+    el.classList.toggle("loaded", Boolean(loaded));
+  }
+
+  function loadAndShow() {
+    const dict = t();
+    const origCues = parseSrtOrVtt(origSrtText.value);
+    const dubCues = parseSrtOrVtt(dubSrtText.value);
+    setBadge(origSrtBadge, origCues.length ? dict.cuesCount(origCues.length) : dict.empty, origCues.length > 0);
+    setBadge(dubSrtBadge, dubCues.length ? dict.cuesCount(dubCues.length) : dict.empty, dubCues.length > 0);
+    allItems = alignCues(origCues, dubCues);
+    applyFilterAndRender(true);
+  }
+
+  origAudioInput.addEventListener("change", () => {
+    const f = origAudioInput.files && origAudioInput.files[0];
+    if (!f) return;
+    stopPlayback();
+    if (origBlobUrl) URL.revokeObjectURL(origBlobUrl);
+    origBlobUrl = URL.createObjectURL(f);
+    origAudioPlayer.src = origBlobUrl;
+    setBadge(origAudioBadge, f.name, true);
+  });
+
+  dubAudioInput.addEventListener("change", () => {
+    const f = dubAudioInput.files && dubAudioInput.files[0];
+    if (!f) return;
+    stopPlayback();
+    if (dubBlobUrl) URL.revokeObjectURL(dubBlobUrl);
+    dubBlobUrl = URL.createObjectURL(f);
+    dubAudioPlayer.src = dubBlobUrl;
+    setBadge(dubAudioBadge, f.name, true);
+  });
+
+  origSrtInput.addEventListener("change", async () => {
+    const f = origSrtInput.files && origSrtInput.files[0];
+    if (!f) return;
+    origSrtText.value = await f.text();
+    const n = parseSrtOrVtt(origSrtText.value).length;
+    setBadge(origSrtBadge, `${f.name} (${n})`, n > 0);
+  });
+
+  dubSrtInput.addEventListener("change", async () => {
+    const f = dubSrtInput.files && dubSrtInput.files[0];
+    if (!f) return;
+    dubSrtText.value = await f.text();
+    const n = parseSrtOrVtt(dubSrtText.value).length;
+    setBadge(dubSrtBadge, `${f.name} (${n})`, n > 0);
+  });
+
+  showBtn.addEventListener("click", loadAndShow);
+  stopAllBtn.addEventListener("click", stopPlayback);
+  searchInput.addEventListener("input", () => applyFilterAndRender(true));
+  filterSelect.addEventListener("change", () => applyFilterAndRender(true));
+
+  langToggleBtn.addEventListener("click", () => {
+    currentLang = currentLang === "ru" ? "en" : "ru";
+    localStorage.setItem(LANG_STORAGE_KEY, currentLang);
+    applyLanguage();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    const tag = (e.target && e.target.tagName || "").toLowerCase();
+    if (e.key === "Escape") {
+      stopPlayback();
+      return;
+    }
+    if (tag === "input" || tag === "textarea" || tag === "select") return;
+    const totalPages = Math.max(1, Math.ceil(filteredItems.length / PAGE_SIZE));
+    if (e.key === "ArrowRight" && currentPage < totalPages) {
+      currentPage++;
+      renderPage();
+      scrollToAppTop();
+    } else if (e.key === "ArrowLeft" && currentPage > 1) {
+      currentPage--;
+      renderPage();
+      scrollToAppTop();
+    }
+  });
+
+  applyLanguage();
+})();
+</script>
+
+      
+    </div>
+    <footer class="article-footer" data-c="falsedubbing-review.html">
+      <a data-url="https://safiullin.dev/2026/12/09/dubbing-review-online/" data-id="cuid_JRJj1loWwS_uMiPrypc9" data-title="Online Dubbing &amp; Voiceover Review Tool — Compare Original and Translation" class="article-share-link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke" style="margin-right: 5px;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><polyline points="16 6 12 2 8 6"></polyline><line x1="12" y1="2" x2="12" y2="15"></line></svg>Share</a>
+      
+      
+  
+  <ul class="article-tag-list" itemprop="keywords">
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/en/tags/tools/" rel="tag">tools</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/en/tags/audio/" rel="tag">audio</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/en/tags/useful/" rel="tag">useful</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/en/tags/voiceover/" rel="tag">voiceover</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/en/tags/subtitles/" rel="tag">subtitles</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/en/tags/dubbing/" rel="tag">dubbing</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/en/tags/srt/" rel="tag">srt</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/en/tags/vtt/" rel="tag">vtt</a>
+      </li>
+    
+  </ul>
+
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/2026/12/09/ru/dubbing-review-online/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">Newer</strong>
+      <div class="article-nav-title">
+        
+          Ревью озвучки онлайн — сравнение оригинала и перевода по субтитрам
+        
+      </div>
+    </a>
+  
+  
+    <a href="/2026/12/09/ru/state-of-ai-2026/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">Older</strong>
+      <div class="article-nav-title">State of AI 2026: Интерактивный аналитический дашборд OpenRouter</div>
+    </a>
+  
+</nav>
+
+
+  
+</article>
+</section>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+        &copy; 2026 <a href="https://safiullin.com" rel="external nofollow noreferrer" target="_blank">Albert Safiullin</a><br>
+        Telegram Channel: <a href="https://telegram.me/safiullin_ai_dev" rel="external nofollow noreferrer" target="_blank">@safiullin_ai_dev</a><br>
+      Powered by <a href="https://hexo.io/" rel="external nofollow noreferrer" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    
+<nav id="mobile-nav">
+  
+    <a href="/en/" class="mobile-nav-link">Home</a>
+  
+    <a href="/en/archives" class="mobile-nav-link">Archives</a>
+  
+  
+    <div style="border-top: 1px solid rgba(255,255,255,0.1); margin: 15px 0 10px; padding: 15px 20px 5px; color: #888; font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Languages</div>
+    <div style="display: flex; flex-wrap: wrap; gap: 6px; padding: 0 20px 20px;">
+      
+        <a href="/" class="mobile-lang-btn active" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #fff; background: rgba(255,255,255,0.22); border-radius: 4px; text-decoration: none;">EN</a>
+      
+        <a href="/ru/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">RU</a>
+      
+        <a href="/es/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">ES</a>
+      
+        <a href="/zh-cn/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">ZH-CN</a>
+      
+        <a href="/hi/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">HI</a>
+      
+        <a href="/th/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">TH</a>
+      
+        <a href="/fr/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">FR</a>
+      
+        <a href="/pt/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">PT</a>
+      
+        <a href="/ar/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">AR</a>
+      
+    </div>
+  
+</nav>
+    <button id="scroll-to-top" class="scroll-to-top-btn" type="button" aria-label="Scroll to top">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke" style="width: 20px; height: 20px;"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    
+  
+<script src="/js/lightbox.js"></script>
+
+    
+
+      <script
+        src="/js/script.js?v=1796815023213"></script>
+
+      
+  </div>
+</body>
+</html>

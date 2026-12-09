@@ -10,7 +10,59 @@
   <rights>All rights reserved 2026, Albert Safiullin</rights>
   <subtitle>Albert Safiullin`s Blog Apps, Games, Bots</subtitle>
   <title>Safiullin.dev Videcode. Ai. Life. Tools</title>
-  <updated>2026-12-09T10:16:40.195Z</updated>
+  <updated>2026-12-09T11:16:17.874Z</updated>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="audio" scheme="https://safiullin.dev/tags/audio/"/>
+    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
+    <category term="voiceover" scheme="https://safiullin.dev/tags/voiceover/"/>
+    <category term="subtitles" scheme="https://safiullin.dev/tags/subtitles/"/>
+    <category term="dubbing" scheme="https://safiullin.dev/tags/dubbing/"/>
+    <category term="srt" scheme="https://safiullin.dev/tags/srt/"/>
+    <category term="vtt" scheme="https://safiullin.dev/tags/vtt/"/>
+    <content>
+      <![CDATA[<p>Проверяйте качество озвучки и дубляжа прямо в браузере без загрузки файлов на сервер. Загрузите аудио оригинала и перевода вместе с субтитрами <code>.srt</code> или <code>.vtt</code>, чтобы сравнивать каждую реплику бок о бок и мгновенно переключаться между дорожками.</p><span id="more"></span><h3 id="Основные-возможности"><a href="#Основные-возможности" class="headerlink" title="Основные возможности"></a>Основные возможности</h3><ul><li><strong>100% локально и приватно</strong>: Аудиодорожки и субтитры обрабатываются только на вашем устройстве.</li><li><strong>Автовыравнивание реплик</strong>: Сопоставление субтитров <code>.srt</code> &#x2F; <code>.vtt</code> на двух языках по индексу или ближайшему таймкоду.</li><li><strong>Мгновенное A&#x2F;B-сравнение</strong>: Прослушивайте оригинал, перевод или обе дорожки подряд (<code>Ориг → Перевод</code>) с настройкой скорости (<code>0.75x</code>–<code>1.5x</code>) и запаса в конце реплики.</li><li><strong>Отметки и фильтрация</strong>: Помечайте фразы как <strong>«ОК»</strong> или <strong>«Поправить»</strong>, ищите по тексту и фильтруйте непроверенные реплики — прогресс сохраняется в <code>localStorage</code>.</li><li><strong>Горячие клавиши</strong>: <code>← / →</code> для перелистывания страниц по 10 фраз и <code>Esc</code> для мгновенной остановки звука.</li></ul><blockquote><p>💡 Нужно сначала извлечь аудио из видео? Попробуйте <a href="/2026/09/05/extract-audio-from-video-file-online/">Извлечь аудио из видео онлайн</a>, а для склейки готовой озвучки с видео — <a href="/2026/09/16/merge-audio-and-video-file-online/">Объединить аудио и видео онлайн</a>.</p></blockquote>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/09/ru/dubbing-review-online/</id>
+    <link href="https://safiullin.dev/2026/12/09/ru/dubbing-review-online/"/>
+    <link href="https://safiullin.dev/images/covers/dubbing-review-online.jpg" rel="enclosure"/>
+    <published>2026-12-09T11:16:17.874Z</published>
+    <summary>
+      <![CDATA[<p>Проверяйте качество озвучки и дубляжа прямо в браузере без загрузки файлов на сервер. Загрузите аудио оригинала и перевода вместе с субтитрами <code>.srt</code> или <code>.vtt</code>, чтобы сравнивать каждую реплику бок о бок и мгновенно переключаться между дорожками.</p>]]>
+    </summary>
+    <title>Ревью озвучки онлайн — сравнение оригинала и перевода по субтитрам</title>
+    <updated>2026-12-09T11:16:17.874Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="audio" scheme="https://safiullin.dev/tags/audio/"/>
+    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
+    <category term="voiceover" scheme="https://safiullin.dev/tags/voiceover/"/>
+    <category term="subtitles" scheme="https://safiullin.dev/tags/subtitles/"/>
+    <category term="dubbing" scheme="https://safiullin.dev/tags/dubbing/"/>
+    <category term="srt" scheme="https://safiullin.dev/tags/srt/"/>
+    <category term="vtt" scheme="https://safiullin.dev/tags/vtt/"/>
+    <content>
+      <![CDATA[<p>Review and QA voiceover or AI dubbing tracks 100% locally in your browser — no server uploads, complete privacy, and instant A&#x2F;B playback. Load the original and translated audio tracks along with <code>.srt</code> or <code>.vtt</code> subtitles to compare every cue side by side.</p><span id="more"></span><h3 id="Key-Features"><a href="#Key-Features" class="headerlink" title="Key Features"></a>Key Features</h3><ul><li><strong>100% Client-Side &amp; Private</strong>: Your audio files and subtitle scripts never leave your device.</li><li><strong>Side-by-Side Alignment</strong>: Automatically aligns original and translated <code>.srt</code> &#x2F; <code>.vtt</code> cues by index or nearest timestamp.</li><li><strong>Instant A&#x2F;B Playback</strong>: Play the original phrase, the dubbed phrase, or chain them back-to-back (<code>Orig → Dub</code>) with adjustable playback speed (<code>0.75x</code>–<code>1.5x</code>) and tail padding.</li><li><strong>QA Marking &amp; Filtering</strong>: Mark each cue as <strong>OK</strong> or <strong>Fix</strong>, search across both languages, and filter by status — all saved automatically in <code>localStorage</code>.</li><li><strong>Keyboard Shortcuts</strong>: Use <code>← / →</code> to flip through pages (10 cues per page) and <code>Esc</code> to stop playback immediately.</li></ul><blockquote><p>💡 Need to extract audio from a video first? Try our <a href="/2026/09/05/extract-audio-from-video-file-online/">Extract Audio from Video Online</a> tool, or combine your finished dub with video using <a href="/2026/09/16/merge-audio-and-video-file-online/">Merge Audio and Video Online</a>.</p></blockquote>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/09/dubbing-review-online/</id>
+    <link href="https://safiullin.dev/2026/12/09/dubbing-review-online/"/>
+    <link href="https://safiullin.dev/images/covers/dubbing-review-online.jpg" rel="enclosure"/>
+    <published>2026-12-09T11:16:17.867Z</published>
+    <summary>
+      <![CDATA[<p>Review and QA voiceover or AI dubbing tracks 100% locally in your browser — no server uploads, complete privacy, and instant A&#x2F;B playback. Load the original and translated audio tracks along with <code>.srt</code> or <code>.vtt</code> subtitles to compare every cue side by side.</p>]]>
+    </summary>
+    <title>
+      <![CDATA[Online Dubbing & Voiceover Review Tool — Compare Original and Translation]]>
+    </title>
+    <updated>2026-12-09T11:16:17.867Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Albert Safiullin</name>
@@ -453,51 +505,5 @@
     </summary>
     <title>Merge Audio and Video Online to MP4 – Fast Client-Side Muxer</title>
     <updated>2026-10-31T11:50:57.937Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="audio" scheme="https://safiullin.dev/tags/audio/"/>
-    <category term="extract" scheme="https://safiullin.dev/tags/extract/"/>
-    <category term="video" scheme="https://safiullin.dev/tags/video/"/>
-    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
-    <content>
-      <![CDATA[<p>Extract audio from your videos instantly, right inside your browser — completely client-side with <strong>no backend or server uploads required</strong>.</p><span id="more"></span><p>Powered by WebAssembly and FFmpeg, it processes files locally on your device in mere seconds. It supports a wide variety of video formats (MP4, WebM, MOV, and more) and lets you extract the pure audio track without any quality loss or transcoding delays. Safe, private, and lightning-fast!</p>]]>
-    </content>
-    <id>https://safiullin.dev/2026/09/05/extract-audio-from-video-file-online/</id>
-    <link href="https://safiullin.dev/2026/09/05/extract-audio-from-video-file-online/"/>
-    <link href="https://safiullin.dev/images/covers/extract-audio-from-video-file-online.jpg" rel="enclosure"/>
-    <published>2026-09-05T04:34:56.123Z</published>
-    <summary>
-      <![CDATA[<p>Extract audio from your videos instantly, right inside your browser — completely client-side with <strong>no backend or server uploads required</strong>.</p>]]>
-    </summary>
-    <title>Extract Audio from video online</title>
-    <updated>2026-10-26T11:53:04.736Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="images" scheme="https://safiullin.dev/tags/images/"/>
-    <category term="optimization" scheme="https://safiullin.dev/tags/optimization/"/>
-    <category term="javascript" scheme="https://safiullin.dev/tags/javascript/"/>
-    <category term="web-performance" scheme="https://safiullin.dev/tags/web-performance/"/>
-    <content>
-      <![CDATA[<p>Compress your images instantly without uploading them anywhere<br>Hello everyone! Have you ever needed to quickly compress a heavy photo or screenshot before sending it somewhere or uploading it to a blog, but didn’t want to use sketchy online converters or install heavy software?</p><p>I wanted a simple, private, and instant solution. Here is a lightweight image optimization widget that runs entirely inside your browser using client-side JavaScript. No third-party servers, no waiting for uploads—everything happens locally on your device.</p><p>Try it out right now!</p><span id="more"></span><p>Just click the button below, select any image from your computer, and the tool will instantly compress and convert it for you.</p><p>Why use client-side compression?<br>Complete Privacy: Your photos and screenshots never leave your device.</p><p>Lightning Fast: No network upload or download queues—processing happens right inside your browser using Web Workers.</p><p>Modern Formats: Automatically converts images to efficient WebP format for optimal size reduction.</p><p>Enjoy your fast and lightweight workflow!</p><div id="my-compressor-container"></div><script>    function initImageOptimizer(containerElement) {        const container = typeof containerElement === 'string'            ? document.getElementById(containerElement)            : containerElement;        if (!container) {            console.error("Div not found");            return;        }        container.innerHTML = `            <div class="image-compressor-box" id="drop-zone" style="background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); border: 2px dashed #cbd5e1; padding: 32px 24px; text-align: center; border-radius: 16px; font-family: system-ui, -apple-system, sans-serif; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); transition: all 0.3s ease;">                <input type="file" id="optimizer-file-input" accept="image/*" multiple style="display: none;">                <div style="margin-bottom: 16px;">                    <svg style="width: 48px; height: 48px; color: #3b82f6;" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 16.5V9.75m0 0l3 3m-3-3l-3 3M6.75 19.5a4.5 4.5 0 01-1.41-8.775 5.25 5.25 0 0110.233-2.33 3 3 0 013.758 3.848A3.75 3.75 0 0118 19.5H6.75z"></path>                    </svg>                </div>                <h3 style="margin: 0 0 8px 0; color: #1e293b; font-size: 18px; font-weight: 600;">Optimize Your Images</h3>                <p style="margin: 0 0 20px 0; color: #64748b; font-size: 14px;">Select or drag & drop images to compress them instantly right in your browser</p>                <button class="image-compressor-btn" id="optimizer-trigger-btn" style="background: #2563eb; color: white; padding: 12px 24px; border: none; border-radius: 10px; cursor: pointer; font-size: 15px; font-weight: 600; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2); transition: background 0.2s, transform 0.1s;">Upload Images</button>                <div class="status" id="optimizer-status" style="margin-top: 16px; font-size: 14px; color: #475569; font-weight: 500;"></div>                <div class="preview-area" id="optimizer-preview" style="margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;"></div>                <div id="optimizer-actions" style="margin-top: 20px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;"></div>            </div>`;        const dropZone = container.querySelector('#drop-zone');        const fileInput = container.querySelector('#optimizer-file-input');        const triggerBtn = container.querySelector('#optimizer-trigger-btn');        const statusDiv = container.querySelector('#optimizer-status');        const previewDiv = container.querySelector('#optimizer-preview');        const actionsDiv = container.querySelector('#optimizer-actions');        triggerBtn.addEventListener('click', () => fileInput.click());        // Drag and Drop Events        ['dragenter', 'dragover'].forEach(eventName => {            dropZone.addEventListener(eventName, (e) => {                e.preventDefault();                e.stopPropagation();                dropZone.style.borderColor = '#2563eb';                dropZone.style.background = '#eff6ff';            }, false);        });        ['dragleave', 'drop'].forEach(eventName => {            dropZone.addEventListener(eventName, (e) => {                e.preventDefault();                e.stopPropagation();                dropZone.style.borderColor = '#cbd5e1';                dropZone.style.background = 'linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%)';            }, false);        });        dropZone.addEventListener('drop', (e) => {            const files = Array.from(e.dataTransfer.files).filter(file => file.type.startsWith('image/'));            if (files.length > 0) processFiles(files);        });        fileInput.addEventListener('change', (event) => {            const files = Array.from(event.target.files);            if (files.length > 0) processFiles(files);        });        async function processFiles(files) {            statusDiv.textContent = `Processing ${files.length} file(s)...`;            previewDiv.innerHTML = '';            actionsDiv.innerHTML = '';            const zipOriginalExt = new JSZip();            const zipWebP = new JSZip();            let processedCount = 0;            for (const file of files) {                try {                    // Keep original format extension                    const originalExtOptions = {                        maxSizeMB: 1,                        maxWidthOrHeight: 1920,                        useWebWorker: true,                        fileType: file.type                    };                    // Convert to WebP format                    const webpOptions = {                        maxSizeMB: 1,                        maxWidthOrHeight: 1920,                        useWebWorker: true,                        fileType: 'image/webp'                    };                    const compressedOriginal = await imageCompression(file, originalExtOptions);                    const compressedWebP = await imageCompression(file, webpOptions);                    processedCount++;                    const nameWithoutExt = file.name.substring(0, file.name.lastIndexOf('.')) || file.name;                    const originalName = file.name;                    const webpName = `${nameWithoutExt}.webp`;                    const urlOriginal = URL.createObjectURL(compressedOriginal);                    const urlWebP = URL.createObjectURL(compressedWebP);                    zipOriginalExt.file(`optimized-${originalName}`, compressedOriginal);                    zipWebP.file(`optimized-${webpName}`, compressedWebP);                    const card = document.createElement('div');                    card.style.cssText = 'background: white; padding: 12px; border-radius: 8px; border: 1px solid #e2e8f0; text-align: center;';                    card.innerHTML = `                        <img src="${urlOriginal}" style="max-width: 100%; max-height: 120px; object-fit: contain; border-radius: 4px; margin-bottom: 8px;">                        <div style="font-size: 12px; color: #64748b; margin-bottom: 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">${originalName}</div>                        <div style="display: flex; gap: 6px; justify-content: center; flex-wrap: wrap;">                            <a href="${urlOriginal}" download="optimized-${originalName}" style="background: #3b82f6; color: white; padding: 6px 10px; border-radius: 6px; text-decoration: none; font-size: 11px; font-weight: 600;">Save</a>                            <a href="${urlWebP}" download="optimized-${webpName}" style="background: #0284c7; color: white; padding: 6px 10px; border-radius: 6px; text-decoration: none; font-size: 11px; font-weight: 600;">Save WebP</a>                        </div>                    `;                    previewDiv.appendChild(card);                } catch (error) {                    console.error('Error compressing file:', file.name, error);                }            }            statusDiv.textContent = `Done! Processed ${processedCount} of ${files.length} file(s).`;            if (files.length > 1 && processedCount > 0) {                const [zipOrigBlob, zipWebpBlob] = await Promise.all([                    zipOriginalExt.generateAsync({ type: 'blob' }),                    zipWebP.generateAsync({ type: 'blob' })                ]);                const urlZipOrig = URL.createObjectURL(zipOrigBlob);                const urlZipWebP = URL.createObjectURL(zipWebpBlob);                actionsDiv.innerHTML = `                    <a href="${urlZipOrig}" download="optimized-images.zip" style="background: #16a34a; color: white; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-size: 14px; font-weight: 600; box-shadow: 0 4px 12px rgba(22, 163, 74, 0.2);">Save ZIP</a>                    <a href="${urlZipWebP}" download="optimized-images-webp.zip" style="background: #0d9488; color: white; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-size: 14px; font-weight: 600; box-shadow: 0 4px 12px rgba(13, 148, 136, 0.2);">Save WebP ZIP</a>                `;            }        }    }    initImageOptimizer('my-compressor-container');</script><h5 id=""><a href="#" class="headerlink" title=""></a></h5><button id="bookmark-btn" style="background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; padding: 10px 20px; border-radius: 10px; cursor: pointer; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: all 0.2s;">    <svg style="width: 18px; height: 18px; color: #eab308;" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">        <path d="M5 5C5 3.89543 5.89543 3 7 3H17C18.1046 3 19 3.89543 19 5V21L12 17.5L5 21V5Z"/>    </svg>    Add to Bookmark</button><script>    document.getElementById('bookmark-btn').addEventListener('click', function() {        const title = document.title;        const url = window.location.href;        if (window.sidebar && window.sidebar.addPanel) {            window.sidebar.addPanel(title, url, '');        } else if (window.external && ('AddFavorite' in window.external)) {            window.external.AddFavorite(url, title);        } else {            alert('PRESS Ctrl+D (or Cmd+D on Mac), to add To Bookmarks.');        }    });</script>]]>
-    </content>
-    <id>https://safiullin.dev/2026/07/24/Fast-Client-Side-Image-Optimization-Right-in-Your-Browser/</id>
-    <link href="https://safiullin.dev/2026/07/24/Fast-Client-Side-Image-Optimization-Right-in-Your-Browser/"/>
-    <link href="https://safiullin.dev/images/covers/Fast-Client-Side-Image-Optimization-Right-in-Your-Browser.jpg" rel="enclosure"/>
-    <published>2026-07-24T09:01:18.140Z</published>
-    <summary>
-      <![CDATA[<p>Compress your images instantly without uploading them anywhere<br>Hello everyone! Have you ever needed to quickly compress a heavy photo or screenshot before sending it somewhere or uploading it to a blog, but didn’t want to use sketchy online converters or install heavy software?</p>
-<p>I wanted a simple, private, and instant solution. Here is a lightweight image optimization widget that runs entirely inside your browser using client-side JavaScript. No third-party servers, no waiting for uploads—everything happens locally on your device.</p>
-<p>Try it out right now!</p>]]>
-    </summary>
-    <title>Fast Client-Side Image Optimization Right in Your Browser</title>
-    <updated>2026-10-26T11:53:04.733Z</updated>
   </entry>
 </feed>

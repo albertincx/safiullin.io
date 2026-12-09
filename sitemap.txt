@@ -1,3 +1,5 @@
+https://safiullin.dev/2026/12/09/ru/dubbing-review-online/
+https://safiullin.dev/2026/12/09/dubbing-review-online/
 https://safiullin.dev/2026/12/09/ru/state-of-ai-2026/
 https://safiullin.dev/2026/12/09/state-of-ai-2026/
 https://safiullin.dev/2026/11/17/ru/english-grammar-test-online/
@@ -328,6 +330,7 @@ https://safiullin.dev/tags/react/
 https://safiullin.dev/tags/webstorm/
 https://safiullin.dev/tags/performance/
 https://safiullin.dev/tags/monaco-editor/
+https://safiullin.dev/tags/voiceover/
 https://safiullin.dev/tags/speed/
 https://safiullin.dev/tags/rotate/
 https://safiullin.dev/tags/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B5/
@@ -338,3 +341,7 @@ https://safiullin.dev/tags/analytics/
 https://safiullin.dev/tags/openrouter/
 https://safiullin.dev/tags/charts/
 https://safiullin.dev/tags/data/
+https://safiullin.dev/tags/subtitles/
+https://safiullin.dev/tags/dubbing/
+https://safiullin.dev/tags/srt/
+https://safiullin.dev/tags/vtt/

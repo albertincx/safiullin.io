@@ -3,62 +3,39 @@
 <head>
     <meta charset="utf-8">
 
-<!-- Google Analytics & Google Ads (Disabled on localhost / 127.0.0.1 for local dev) -->
-<script>
-  (function() {
-    var host = window.location.hostname;
-    var isLocal = host === 'localhost' || 
-                  host === '127.0.0.1' || 
-                  host === '0.0.0.0' || 
-                  host === '[::1]' || 
-                  host.endsWith('.local') || 
-                  window.location.protocol === 'file:';
+  <!-- Google Analytics & Google Ads (Disabled on localhost / 127.0.0.1 for local dev) -->
+  <script>
+    (function () {
+      var host = window.location.hostname;
+      var isLocal = host === 'localhost' ||
+        host === '127.0.0.1' ||
+        host === '0.0.0.0' ||
+        host === '[::1]' ||
+        host.endsWith('.local') ||
+        window.location.protocol === 'file:';
 
-    if (isLocal) {
+      if (isLocal) {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        return;
+      }
+
+      // 1. Google Analytics (gtag.js)
+      var gaScript = document.createElement('script');
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-9DPEJ5T23C";
+      document.head.appendChild(gaScript);
+
       window.dataLayer = window.dataLayer || [];
-      window.gtag = function() { window.dataLayer.push(arguments); };
-      return;
-    }
+      function gtag() { dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-9DPEJ5T23C');
 
-    // 1. Google Analytics (gtag.js)
-    var gaScript = document.createElement('script');
-    gaScript.async = true;
-    gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-9DPEJ5T23C";
-    document.head.appendChild(gaScript);
-
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){ dataLayer.push(arguments); }
-    window.gtag = gtag;
-    gtag('js', new Date());
-    gtag('config', 'G-9DPEJ5T23C');
-
-    // 2. Google Ads (AdSense)
-    var adsLoaded = false;
-    function loadAds() {
-      if (adsLoaded) return;
-      adsLoaded = true;
-      window.removeEventListener('scroll', loadAds);
-      window.removeEventListener('mousemove', loadAds);
-      window.removeEventListener('touchstart', loadAds);
-      window.removeEventListener('keydown', loadAds);
-      
-      var adScript = document.createElement('script');
-      adScript.async = true;
-      adScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9147007155868784";
-      adScript.crossOrigin = "anonymous";
-      document.head.appendChild(adScript);
-    }
-    
-    window.addEventListener('scroll', loadAds, { passive: true });
-    window.addEventListener('mousemove', loadAds, { passive: true });
-    window.addEventListener('touchstart', loadAds, { passive: true });
-    window.addEventListener('keydown', loadAds, { passive: true });
-    setTimeout(loadAds, 3000);
-  })();
-</script>
-<!-- End Google Analytics -->
-
-
+    })();
+  </script>
+  <!-- End Google Analytics -->
+  
 
     <title>Arquivos: 2026/03 | Safiullin.dev Videcode. Ai. Life. Tools</title>
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -83,7 +60,7 @@
 <link rel="shortcut icon" href="/favicon.ico">
 
 
-<link rel="stylesheet" href="/css/style.css?v=1796811537896">
+<link rel="stylesheet" href="/css/style.css?v=1796815023213">
 <link rel="preload" as="image" href="/css/images/banner.jpg" fetchpriority="high">
 
 
@@ -512,7 +489,7 @@
     
 
       <script
-        src="/js/script.js?v=1796811537896"></script>
+        src="/js/script.js?v=1796815023213"></script>
 
       
   </div>

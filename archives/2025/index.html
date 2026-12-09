@@ -3,62 +3,39 @@
 <head>
     <meta charset="utf-8">
 
-<!-- Google Analytics & Google Ads (Disabled on localhost / 127.0.0.1 for local dev) -->
-<script>
-  (function() {
-    var host = window.location.hostname;
-    var isLocal = host === 'localhost' || 
-                  host === '127.0.0.1' || 
-                  host === '0.0.0.0' || 
-                  host === '[::1]' || 
-                  host.endsWith('.local') || 
-                  window.location.protocol === 'file:';
+  <!-- Google Analytics & Google Ads (Disabled on localhost / 127.0.0.1 for local dev) -->
+  <script>
+    (function () {
+      var host = window.location.hostname;
+      var isLocal = host === 'localhost' ||
+        host === '127.0.0.1' ||
+        host === '0.0.0.0' ||
+        host === '[::1]' ||
+        host.endsWith('.local') ||
+        window.location.protocol === 'file:';
 
-    if (isLocal) {
+      if (isLocal) {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        return;
+      }
+
+      // 1. Google Analytics (gtag.js)
+      var gaScript = document.createElement('script');
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-9DPEJ5T23C";
+      document.head.appendChild(gaScript);
+
       window.dataLayer = window.dataLayer || [];
-      window.gtag = function() { window.dataLayer.push(arguments); };
-      return;
-    }
+      function gtag() { dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-9DPEJ5T23C');
 
-    // 1. Google Analytics (gtag.js)
-    var gaScript = document.createElement('script');
-    gaScript.async = true;
-    gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-9DPEJ5T23C";
-    document.head.appendChild(gaScript);
-
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){ dataLayer.push(arguments); }
-    window.gtag = gtag;
-    gtag('js', new Date());
-    gtag('config', 'G-9DPEJ5T23C');
-
-    // 2. Google Ads (AdSense)
-    var adsLoaded = false;
-    function loadAds() {
-      if (adsLoaded) return;
-      adsLoaded = true;
-      window.removeEventListener('scroll', loadAds);
-      window.removeEventListener('mousemove', loadAds);
-      window.removeEventListener('touchstart', loadAds);
-      window.removeEventListener('keydown', loadAds);
-      
-      var adScript = document.createElement('script');
-      adScript.async = true;
-      adScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9147007155868784";
-      adScript.crossOrigin = "anonymous";
-      document.head.appendChild(adScript);
-    }
-    
-    window.addEventListener('scroll', loadAds, { passive: true });
-    window.addEventListener('mousemove', loadAds, { passive: true });
-    window.addEventListener('touchstart', loadAds, { passive: true });
-    window.addEventListener('keydown', loadAds, { passive: true });
-    setTimeout(loadAds, 3000);
-  })();
-</script>
-<!-- End Google Analytics -->
-
-
+    })();
+  </script>
+  <!-- End Google Analytics -->
+  
 
     <title>Archives: 2025 | Safiullin.dev Videcode. Ai. Life. Tools</title>
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -83,7 +60,7 @@
 <link rel="shortcut icon" href="/favicon.ico">
 
 
-<link rel="stylesheet" href="/css/style.css?v=1796811537896">
+<link rel="stylesheet" href="/css/style.css?v=1796815023213">
 <link rel="preload" as="image" href="/css/images/banner.jpg" fetchpriority="high">
 
 
@@ -491,25 +468,25 @@
       
         <a href="/en/tags/tools/" style="font-size: 20.00px;">tools</a>
       
-        <a href="/en/tags/images/" style="font-size: 10.83px;">images</a>
+        <a href="/en/tags/images/" style="font-size: 10.77px;">images</a>
       
-        <a href="/en/tags/optimization/" style="font-size: 10.83px;">optimization</a>
+        <a href="/en/tags/optimization/" style="font-size: 10.77px;">optimization</a>
       
-        <a href="/en/tags/javascript/" style="font-size: 10.83px;">javascript</a>
+        <a href="/en/tags/javascript/" style="font-size: 10.77px;">javascript</a>
       
-        <a href="/en/tags/web-performance/" style="font-size: 10.83px;">web-performance</a>
+        <a href="/en/tags/web-performance/" style="font-size: 10.77px;">web-performance</a>
       
         <a href="/en/tags/games/" style="font-size: 10.00px;">games</a>
       
-        <a href="/en/tags/web-app/" style="font-size: 14.17px;">web app</a>
+        <a href="/en/tags/web-app/" style="font-size: 13.85px;">web app</a>
       
         <a href="/en/tags/meme/" style="font-size: 10.00px;">meme</a>
       
         <a href="/en/tags/fun/" style="font-size: 10.00px;">fun</a>
       
-        <a href="/en/tags/editor/" style="font-size: 10.83px;">editor</a>
+        <a href="/en/tags/editor/" style="font-size: 10.77px;">editor</a>
       
-        <a href="/en/tags/bot/" style="font-size: 12.50px;">bot</a>
+        <a href="/en/tags/bot/" style="font-size: 12.31px;">bot</a>
       
         <a href="/en/tags/routes/" style="font-size: 10.00px;">routes</a>
       
@@ -521,9 +498,9 @@
       
         <a href="/en/tags/browser-extension/" style="font-size: 10.00px;">browser extension</a>
       
-        <a href="/en/tags/useful/" style="font-size: 15.83px;">useful</a>
+        <a href="/en/tags/useful/" style="font-size: 16.15px;">useful</a>
       
-        <a href="/en/tags/productivity/" style="font-size: 11.67px;">productivity</a>
+        <a href="/en/tags/productivity/" style="font-size: 11.54px;">productivity</a>
       
         <a href="/en/tags/notes/" style="font-size: 10.00px;">notes</a>
       
@@ -531,33 +508,33 @@
       
         <a href="/en/tags/localstorage/" style="font-size: 10.00px;">localstorage</a>
       
-        <a href="/en/tags/audio/" style="font-size: 11.67px;">audio</a>
+        <a href="/en/tags/audio/" style="font-size: 12.31px;">audio</a>
       
         <a href="/en/tags/extract/" style="font-size: 10.00px;">extract</a>
       
-        <a href="/en/tags/video/" style="font-size: 13.33px;">video</a>
+        <a href="/en/tags/video/" style="font-size: 13.08px;">video</a>
       
         <a href="/en/tags/pdf/" style="font-size: 10.00px;">pdf</a>
       
-        <a href="/en/tags/education/" style="font-size: 10.83px;">education</a>
+        <a href="/en/tags/education/" style="font-size: 10.77px;">education</a>
       
-        <a href="/en/tags/open-source/" style="font-size: 11.67px;">open-source</a>
+        <a href="/en/tags/open-source/" style="font-size: 11.54px;">open-source</a>
       
         <a href="/en/tags/python/" style="font-size: 10.00px;">python</a>
       
         <a href="/en/tags/resume/" style="font-size: 10.00px;">resume</a>
       
-        <a href="/en/tags/ai/" style="font-size: 11.67px;">ai</a>
+        <a href="/en/tags/ai/" style="font-size: 11.54px;">ai</a>
       
-        <a href="/en/tags/project/" style="font-size: 10.83px;">project</a>
+        <a href="/en/tags/project/" style="font-size: 10.77px;">project</a>
       
         <a href="/en/tags/game/" style="font-size: 10.00px;">game</a>
       
-        <a href="/en/tags/telegram-bot/" style="font-size: 10.83px;">telegram-bot</a>
+        <a href="/en/tags/telegram-bot/" style="font-size: 10.77px;">telegram-bot</a>
       
-        <a href="/en/tags/reading/" style="font-size: 11.67px;">reading</a>
+        <a href="/en/tags/reading/" style="font-size: 11.54px;">reading</a>
       
-        <a href="/en/tags/merge/" style="font-size: 10.83px;">merge</a>
+        <a href="/en/tags/merge/" style="font-size: 10.77px;">merge</a>
       
         <a href="/en/tags/learning/" style="font-size: 10.00px;">learning</a>
       
@@ -573,7 +550,7 @@
       
         <a href="/en/tags/cut/" style="font-size: 10.00px;">cut</a>
       
-        <a href="/en/tags/trim/" style="font-size: 10.83px;">trim</a>
+        <a href="/en/tags/trim/" style="font-size: 10.77px;">trim</a>
       
         <a href="/en/tags/api/" style="font-size: 10.00px;">api</a>
       
@@ -626,6 +603,16 @@
         <a href="/en/tags/charts/" style="font-size: 10.00px;">charts</a>
       
         <a href="/en/tags/data/" style="font-size: 10.00px;">data</a>
+      
+        <a href="/en/tags/voiceover/" style="font-size: 10.00px;">voiceover</a>
+      
+        <a href="/en/tags/subtitles/" style="font-size: 10.00px;">subtitles</a>
+      
+        <a href="/en/tags/dubbing/" style="font-size: 10.00px;">dubbing</a>
+      
+        <a href="/en/tags/srt/" style="font-size: 10.00px;">srt</a>
+      
+        <a href="/en/tags/vtt/" style="font-size: 10.00px;">vtt</a>
       
     </div>
   </div>
@@ -794,7 +781,7 @@
     
 
       <script
-        src="/js/script.js?v=1796811537896"></script>
+        src="/js/script.js?v=1796815023213"></script>
 
       
   </div>
