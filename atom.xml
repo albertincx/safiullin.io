@@ -10,7 +10,55 @@
   <rights>All rights reserved 2026, Albert Safiullin</rights>
   <subtitle>Albert Safiullin`s Blog Apps, Games, Bots</subtitle>
   <title>Safiullin.dev Videcode. Ai. Life. Tools</title>
-  <updated>2026-11-17T09:59:46.259Z</updated>
+  <updated>2026-12-09T10:16:40.195Z</updated>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
+    <category term="ai" scheme="https://safiullin.dev/tags/ai/"/>
+    <category term="analytics" scheme="https://safiullin.dev/tags/analytics/"/>
+    <category term="openrouter" scheme="https://safiullin.dev/tags/openrouter/"/>
+    <category term="charts" scheme="https://safiullin.dev/tags/charts/"/>
+    <category term="data" scheme="https://safiullin.dev/tags/data/"/>
+    <content>
+      <![CDATA[<p>Изучите интерактивный аналитический дашборд <strong>State of AI 2026</strong> по годовому отчёту платформы OpenRouter (<strong>3,13 квадриллиона токенов</strong> и <strong>209,3 миллиарда запросов</strong> через 832 модели и 131 провайдера) — с 8 интерактивными графиками Chart.js, переключением языка RU&#x2F;EN, светлой и тёмной темой и встроенным Google Translate.</p><span id="more"></span><p>Наглядная статистика главных трендов 2026 года: взрывной переход к автономным AI-агентам (79% всех токенов), бум open-weight моделей (78% объёма), гонка закрытых фронтир-лабораторий (Anthropic, OpenAI, Google, xAI), падение средней цены токена на 84% благодаря кэшированию промптов и ускорение смены релизов моделей.</p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/09/ru/state-of-ai-2026/</id>
+    <link href="https://safiullin.dev/2026/12/09/ru/state-of-ai-2026/"/>
+    <link href="https://safiullin.dev/images/covers/state-of-ai-2026.jpg" rel="enclosure"/>
+    <published>2026-12-09T10:16:40.195Z</published>
+    <summary>
+      <![CDATA[<p>Изучите интерактивный аналитический дашборд <strong>State of AI 2026</strong> по годовому отчёту платформы OpenRouter (<strong>3,13 квадриллиона токенов</strong> и <strong>209,3 миллиарда запросов</strong> через 832 модели и 131 провайдера) — с 8 интерактивными графиками Chart.js, переключением языка RU&#x2F;EN, светлой и тёмной темой и встроенным Google Translate.</p>]]>
+    </summary>
+    <title>State of AI 2026: Интерактивный аналитический дашборд OpenRouter</title>
+    <updated>2026-12-09T10:16:40.195Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
+    <category term="ai" scheme="https://safiullin.dev/tags/ai/"/>
+    <category term="analytics" scheme="https://safiullin.dev/tags/analytics/"/>
+    <category term="openrouter" scheme="https://safiullin.dev/tags/openrouter/"/>
+    <category term="charts" scheme="https://safiullin.dev/tags/charts/"/>
+    <category term="data" scheme="https://safiullin.dev/tags/data/"/>
+    <content>
+      <![CDATA[<p>Explore the <strong>State of AI 2026</strong> interactive analytics dashboard based on OpenRouter’s annual report (<strong>3.13 quadrillion tokens</strong> and <strong>209.3 billion requests</strong> across 832 models and 131 providers) — featuring 8 interactive Chart.js visualizations, RU&#x2F;EN switching, light&#x2F;dark themes, and built-in Google Translate.</p><span id="more"></span><p>Dive into the key shifts that defined AI in 2026: the explosive rise of autonomous agents (79% of all tokens), open-weight models capturing 78% of weekly volume, the frontier lab spend race (Anthropic, OpenAI, Google, xAI), an 84% drop in average token pricing driven by prompt caching, and rapidly accelerating model turnover.</p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/09/state-of-ai-2026/</id>
+    <link href="https://safiullin.dev/2026/12/09/state-of-ai-2026/"/>
+    <link href="https://safiullin.dev/images/covers/state-of-ai-2026.jpg" rel="enclosure"/>
+    <published>2026-12-09T10:16:40.189Z</published>
+    <summary>
+      <![CDATA[<p>Explore the <strong>State of AI 2026</strong> interactive analytics dashboard based on OpenRouter’s annual report (<strong>3.13 quadrillion tokens</strong> and <strong>209.3 billion requests</strong> across 832 models and 131 providers) — featuring 8 interactive Chart.js visualizations, RU&#x2F;EN switching, light&#x2F;dark themes, and built-in Google Translate.</p>]]>
+    </summary>
+    <title>State of AI 2026: Interactive OpenRouter Analytics Dashboard</title>
+    <updated>2026-12-09T10:16:40.189Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Albert Safiullin</name>
@@ -451,48 +499,5 @@
     </summary>
     <title>Fast Client-Side Image Optimization Right in Your Browser</title>
     <updated>2026-10-26T11:53:04.733Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="meme" scheme="https://safiullin.dev/tags/meme/"/>
-    <category term="fun" scheme="https://safiullin.dev/tags/fun/"/>
-    <category term="editor" scheme="https://safiullin.dev/tags/editor/"/>
-    <content>
-      <![CDATA[<h5 id="Everyone-loves-a-good-meme-but-sometimes-making-one-takes-too-much-hassle"><a href="#Everyone-loves-a-good-meme-but-sometimes-making-one-takes-too-much-hassle" class="headerlink" title="Everyone loves a good meme, but sometimes making one takes too much hassle."></a>Everyone loves a good meme, but sometimes making one takes too much hassle.</h5><p>We decided to change that and bring the fun right to your screen.<br>Remember scrolling through feeds, seeing a blank template, and wishing you could drop a witty punchline right then and there without opening heavy software?</p><span id="more"></span><p>I thought, why not make meme-making instant, interactive, and right where you look at pictures? No extra apps, no complicated editors—just pure creativity on the spot.</p><p>And the idea came to mind to build a built-in meme editor directly into the gallery view.</p><p>Thus, instead of downloading an image, opening Photoshop or a web tool, you can just type, drag, and save instantly.</p><p>An example is shown in the tool interface. You pick any picture, add top and bottom text, drag it to the exact spot you want, and hit save!</p><img src="/2026/07/23/Here-You-Can-Create-a-Cool-Meme/meme1.jpeg" class="" title="pablo waiting meme editor preview" alt="pablo waiting meme preview"><p>Create, edit, and drag text right on the image</p><p>I thought about how to make this seamless, experimented with Canvas API, and as a result, put together a clean, lightweight script that plugs right into any image container.</p><p>In the end, it turned out this simple tool [Meme Editor Script]</p><p>Short Description</p><ul><li>Add text instantly</li><li>Drag and drop text freely</li><li>Save directly to PNG</li></ul><h5 id="Why-is-this-a-cool-solution"><a href="#Why-is-this-a-cool-solution" class="headerlink" title="Why is this a cool solution?"></a>Why is this a cool solution?</h5><p>Well, first of all, it’s fast! No waiting around for page reloads or switching between apps. You see a picture, you make a joke.</p><p>Secondly, by making it interactive and visual, creating memes becomes a fun micro-activity rather than a chore.</p><p>Thirdly, it’s completely customizable and integrates smoothly into any web page or gallery layout.</p><h5 id="How-to-use-this-solution-effectively"><a href="#How-to-use-this-solution-effectively" class="headerlink" title="How to use this solution effectively?"></a>How to use this solution effectively?</h5><p>By far the best way is to plug it into your image galleries, photo feeds, or meme blogs. Let your visitors instantly interact with the visual content they like. It’s more fun together!</p><p>In the next posts! I will write how I implemented the drag-and-drop mechanics on HTML5 Canvas. Stay in touch!</p>]]>
-    </content>
-    <id>https://safiullin.dev/2026/07/23/Here-You-Can-Create-a-Cool-Meme/</id>
-    <link href="https://safiullin.dev/2026/07/23/Here-You-Can-Create-a-Cool-Meme/"/>
-    <link href="https://safiullin.dev/images/covers/Here-You-Can-Create-a-Cool-Meme.jpg" rel="enclosure"/>
-    <published>2026-07-23T12:00:00.000Z</published>
-    <summary>
-      <![CDATA[<h5 id="Everyone-loves-a-good-meme-but-sometimes-making-one-takes-too-much-hassle"><a href="#Everyone-loves-a-good-meme-but-sometimes-making-one-takes-too-much-hassle" class="headerlink" title="Everyone loves a good meme, but sometimes making one takes too much hassle."></a>Everyone loves a good meme, but sometimes making one takes too much hassle.</h5><p>We decided to change that and bring the fun right to your screen.<br>Remember scrolling through feeds, seeing a blank template, and wishing you could drop a witty punchline right then and there without opening heavy software?</p>]]>
-    </summary>
-    <title>Here You Can Create a Cool Meme</title>
-    <updated>2026-10-26T11:53:04.733Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="web-app" scheme="https://safiullin.dev/tags/web-app/"/>
-    <category term="pdf" scheme="https://safiullin.dev/tags/pdf/"/>
-    <category term="education" scheme="https://safiullin.dev/tags/education/"/>
-    <category term="open-source" scheme="https://safiullin.dev/tags/open-source/"/>
-    <content>
-      <![CDATA[<h2 id="Зачем-читать-PDF-если-на-них-нельзя-писать"><a href="#Зачем-читать-PDF-если-на-них-нельзя-писать" class="headerlink" title="Зачем читать PDF, если на них нельзя писать?"></a>Зачем читать PDF, если на них нельзя писать?</h2><p>Всем привет! Я Альберт, и я люблю делать инструменты более удобными для работы.</p><p>Если вы когда-либо пробовали заниматься самообразованием, изучать учебники по программированию или читать сложные технические документы из PDF на своем ноутбуке или планшете, вы знакомы с этой проблемой. Вы открываете книгу, хотите выделить ключевой фрагмент кода, нарисовать стрелку-схему рядом с объяснением или оставить заметку на полях — и понимаете, что стандартные просмотрщики PDF либо перегружены функциями, либо платные, либо полностью теряют ваши рисунки при случайном обновлении вкладки.</p><p>Я хотел исправить это и создать <strong>PDF Ink</strong> — легкое и быстрое веб-приложение для чтения и интерактивного аннотирования PDF-книг прямо в браузере.</p><span id="more"></span><hr><h2 id="Идея-и-технологический-стек"><a href="#Идея-и-технологический-стек" class="headerlink" title="Идея и технологический стек"></a>Идея и технологический стек</h2><p>Главная цель состояла в том, чтобы построить инструмент, который:</p><ol><li>Запускается в один клик в любом современном браузере.</li><li>Позволяет загружать любой локальный PDF-учебник.</li><li>Позволяет рисовать на страницах с помощью мыши, стилуса или касания, а также вводить текстовые заметки.</li><li><strong>Самое главное:</strong> надежно сохраняет текущую страницу, уровень масштабирования, список библиотек и все заметки с рисунками локально, чтобы вы могли продолжить обучение в любой момент.</li></ol><p>Для реализации я выбрал современный стек: <strong>React + TypeScript + Vite + TailwindCSS</strong>.<br>Для рендеринга PDF интегрировал надежную библиотеку <code>pdfjs-dist</code> (PDF.js) от Mozilla.</p><hr><h2 id="Двухслойная-архитектура-Canvas"><a href="#Двухслойная-архитектура-Canvas" class="headerlink" title="Двухслойная архитектура Canvas"></a>Двухслойная архитектура Canvas</h2><p>Чтобы приложение оставалось быстрым во время рисования, я разделил рабочую область на два независимых слоя:</p><ol><li><strong>Слой PDF</strong>: Статический фоновый <code>&lt;canvas&gt;</code>, который рендерит изображение страницы PDF с учетом масштаба.</li><li><strong>Слой аннотаций</strong>: Прозрачный верхний <code>&lt;canvas&gt;</code>, который перехватывает события указателя, рисует векторные штрихи и накладывает текст.</li></ol><p>Благодаря этому рисование происходит мгновенно: когда вы рисуете линию, приложение обновляет только легкий слой векторных штрихов, не затрагивая тяжелый холст PDF.</p><hr><h2 id="Эволюция-базы-данных-Переход-на-IndexedDB-v2"><a href="#Эволюция-базы-данных-Переход-на-IndexedDB-v2" class="headerlink" title="Эволюция базы данных: Переход на IndexedDB v2"></a>Эволюция базы данных: Переход на IndexedDB v2</h2><p>Первая версия сохраняла PDF-файл и все рисунки как один объект в IndexedDB. С большими книгами запись файла размером 20 МБ каждые 250 мс вызывала лаги интерфейса.</p><p>Я переписал менеджер IndexedDB для разделения файлов и аннотаций:</p><ol><li><strong>Хранилище <code>pdfs</code></strong>: Хранит исходный бинарный файл (<code>ArrayBuffer</code>) и записывается <strong>только один раз</strong> при импорте.</li><li><strong>Хранилище <code>pdfs_metadata</code></strong>: Хранит легкие метаданные рисунков, страниц и текстов в JSON.</li></ol><p>Теперь при рисовании обновляется только легкий объект метаданных. Запись занимает доли миллисекунды, полностью устраняя лаги!</p><hr><h2 id="Попробуйте-сами"><a href="#Попробуйте-сами" class="headerlink" title="Попробуйте сами!"></a>Попробуйте сами!</h2><p>Вы можете протестировать живую версию приложения здесь:<br>👉 <strong><a href="https://practice-book-app.safiullin.dev/">Practice Book PDF APP Live App</a></strong></p><p>Учитесь с удовольствием и пишите код, который делает жизнь проще!</p>]]>
-    </content>
-    <id>https://safiullin.dev/2026/07/18/ru/how-i-built-pdf-ink-for-online-learning/</id>
-    <link href="https://safiullin.dev/2026/07/18/ru/how-i-built-pdf-ink-for-online-learning/"/>
-    <published>2026-07-18T12:04:49.731Z</published>
-    <summary>
-      <![CDATA[<h2 id="Зачем-читать-PDF-если-на-них-нельзя-писать"><a href="#Зачем-читать-PDF-если-на-них-нельзя-писать" class="headerlink" title="Зачем читать PDF, если на них нельзя писать?"></a>Зачем читать PDF, если на них нельзя писать?</h2><p>Всем привет! Я Альберт, и я люблю делать инструменты более удобными для работы.</p>
-<p>Если вы когда-либо пробовали заниматься самообразованием, изучать учебники по программированию или читать сложные технические документы из PDF на своем ноутбуке или планшете, вы знакомы с этой проблемой. Вы открываете книгу, хотите выделить ключевой фрагмент кода, нарисовать стрелку-схему рядом с объяснением или оставить заметку на полях — и понимаете, что стандартные просмотрщики PDF либо перегружены функциями, либо платные, либо полностью теряют ваши рисунки при случайном обновлении вкладки.</p>
-<p>Я хотел исправить это и создать <strong>PDF Ink</strong> — легкое и быстрое веб-приложение для чтения и интерактивного аннотирования PDF-книг прямо в браузере.</p>]]>
-    </summary>
-    <title>Как я создал PDF Ink для комфортного онлайн-обучения по книгам в формате PDF</title>
-    <updated>2026-07-21T12:08:26.871Z</updated>
   </entry>
 </feed>

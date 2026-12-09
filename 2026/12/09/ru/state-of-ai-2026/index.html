@@ -1,0 +1,2029 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+
+<!-- Google Analytics & Google Ads (Disabled on localhost / 127.0.0.1 for local dev) -->
+<script>
+  (function() {
+    var host = window.location.hostname;
+    var isLocal = host === 'localhost' || 
+                  host === '127.0.0.1' || 
+                  host === '0.0.0.0' || 
+                  host === '[::1]' || 
+                  host.endsWith('.local') || 
+                  window.location.protocol === 'file:';
+
+    if (isLocal) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function() { window.dataLayer.push(arguments); };
+      return;
+    }
+
+    // 1. Google Analytics (gtag.js)
+    var gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-9DPEJ5T23C";
+    document.head.appendChild(gaScript);
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-9DPEJ5T23C');
+
+    // 2. Google Ads (AdSense)
+    var adsLoaded = false;
+    function loadAds() {
+      if (adsLoaded) return;
+      adsLoaded = true;
+      window.removeEventListener('scroll', loadAds);
+      window.removeEventListener('mousemove', loadAds);
+      window.removeEventListener('touchstart', loadAds);
+      window.removeEventListener('keydown', loadAds);
+      
+      var adScript = document.createElement('script');
+      adScript.async = true;
+      adScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9147007155868784";
+      adScript.crossOrigin = "anonymous";
+      document.head.appendChild(adScript);
+    }
+    
+    window.addEventListener('scroll', loadAds, { passive: true });
+    window.addEventListener('mousemove', loadAds, { passive: true });
+    window.addEventListener('touchstart', loadAds, { passive: true });
+    window.addEventListener('keydown', loadAds, { passive: true });
+    setTimeout(loadAds, 3000);
+  })();
+</script>
+<!-- End Google Analytics -->
+
+
+
+    <title>State of AI 2026: Интерактивный аналитический дашборд Ope...</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="description" content="Изучите интерактивный аналитический дашборд State of AI 2026 по годовому отчёту платформы OpenRouter (3,13 квадриллиона токенов и 209,3 миллиарда...">
+<meta property="og:type" content="article">
+<meta property="og:title" content="State of AI 2026: Интерактивный аналитический дашборд OpenRouter">
+<meta property="og:url" content="https://safiullin.dev/2026/12/09/ru/state-of-ai-2026/">
+<meta property="og:site_name" content="Safiullin.dev Videcode. Ai. Life. Tools">
+<meta property="og:description" content="Изучите интерактивный аналитический дашборд State of AI 2026 по годовому отчёту платформы OpenRouter (3,13 квадриллиона токенов и 209,3 миллиарда...">
+<meta property="og:locale" content="ru_RU">
+<meta property="article:published_time" content="2026-12-09T10:16:40.195Z">
+<meta property="article:modified_time" content="2026-12-09T10:16:40.195Z">
+<meta property="article:author" content="Albert Safiullin">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="analytics">
+<meta property="article:tag" content="charts">
+<meta property="article:tag" content="data">
+<meta property="article:tag" content="openrouter">
+<meta property="article:tag" content="tools">
+<meta property="article:tag" content="useful">
+<meta name="twitter:card" content="summary">
+
+<link rel="alternate" href="/atom.xml" title="Safiullin.dev. Developer projects and stories of life" type="application/atom+xml">
+
+
+<link rel="shortcut icon" href="/favicon.ico">
+
+
+<link rel="stylesheet" href="/css/style.css?v=1796811537896">
+<link rel="preload" as="image" href="/css/images/banner.jpg" fetchpriority="high">
+
+
+    <link rel="canonical" href="https://safiullin.dev/2026/12/09/ru/state-of-ai-2026/" />
+
+
+    <link rel="alternate" hreflang="en" href="https://safiullin.dev/" />
+
+    <link rel="alternate" hreflang="ru" href="https://safiullin.dev/ru/" />
+
+    <link rel="alternate" hreflang="es" href="https://safiullin.dev/es/" />
+
+    <link rel="alternate" hreflang="zh-cn" href="https://safiullin.dev/zh-cn/" />
+
+    <link rel="alternate" hreflang="hi" href="https://safiullin.dev/hi/" />
+
+    <link rel="alternate" hreflang="th" href="https://safiullin.dev/th/" />
+
+    <link rel="alternate" hreflang="fr" href="https://safiullin.dev/fr/" />
+
+    <link rel="alternate" hreflang="pt" href="https://safiullin.dev/pt/" />
+
+    <link rel="alternate" hreflang="ar" href="https://safiullin.dev/ar/" />
+
+    <link rel="alternate" hreflang="x-default" href="https://safiullin.dev/" />
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "State of AI 2026: Интерактивный аналитический дашборд OpenRouter",
+  "datePublished": "2026-12-09T10:16:40.195Z",
+  "dateModified": "2026-12-09T10:16:40.195Z",
+  "author": {
+    "@type": "Person",
+    "name": "Albert Safiullin"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Safiullin.dev Videcode. Ai. Life. Tools",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://safiullin.dev/logo.png"
+    }
+  },
+  "description": "Изучите интерактивный аналитический дашборд State of AI 2026 по годовому отчёту платформы OpenRouter (3,13 квадриллиона токенов и 209,3 миллиарда..."
+}
+</script>
+
+    
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    
+
+    <meta property="og:image" content="https://safiullin.dev/images/covers/state-of-ai-2026.jpg">
+    <meta name="twitter:image" content="https://safiullin.dev/images/covers/state-of-ai-2026.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+
+<body>
+  <div id="container">
+    <div id="wrap">
+      
+<header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      
+          <h2 id="logo-wrap">
+            <a href="/ru/" id="logo">Safiullin.dev</a>
+          </h2>
+      
+
+      
+        <h2 id="subtitle-wrap">
+          <a href="/ru/" id="subtitle">Albert Safiullin`s Blog Apps, Games, Bots</a>
+        </h2>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <button id="main-nav-toggle" class="nav-icon" type="button" aria-label="Toggle Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        
+          <a class="main-nav-link" href="/ru/">Home</a>
+        
+          <a class="main-nav-link" href="/ru/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+        <div id="lang-dropdown-wrap" class="lang-dropdown-wrap">
+          <button id="lang-dropdown-btn" class="lang-dropdown-btn" type="button" aria-expanded="false" aria-haspopup="true" aria-label="Select language">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke lang-globe-icon"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <span class="lang-current-code">RU</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke lang-arrow-icon"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div id="lang-dropdown-menu" class="lang-dropdown-menu">
+            
+              <a href="/" class="lang-dropdown-item" aria-label="English">
+                <span class="lang-item-code">EN</span>
+                <span class="lang-item-name">English</span>
+                
+              </a>
+            
+              <a href="/ru/" class="lang-dropdown-item active" aria-label="Русский">
+                <span class="lang-item-code">RU</span>
+                <span class="lang-item-name">Русский</span>
+                
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke lang-check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                
+              </a>
+            
+              <a href="/es/" class="lang-dropdown-item" aria-label="Español">
+                <span class="lang-item-code">ES</span>
+                <span class="lang-item-name">Español</span>
+                
+              </a>
+            
+              <a href="/zh-cn/" class="lang-dropdown-item" aria-label="中文">
+                <span class="lang-item-code">ZH-CN</span>
+                <span class="lang-item-name">中文</span>
+                
+              </a>
+            
+              <a href="/hi/" class="lang-dropdown-item" aria-label="हिन्दी">
+                <span class="lang-item-code">HI</span>
+                <span class="lang-item-name">हिन्दी</span>
+                
+              </a>
+            
+              <a href="/th/" class="lang-dropdown-item" aria-label="ไทย">
+                <span class="lang-item-code">TH</span>
+                <span class="lang-item-name">ไทย</span>
+                
+              </a>
+            
+              <a href="/fr/" class="lang-dropdown-item" aria-label="Français">
+                <span class="lang-item-code">FR</span>
+                <span class="lang-item-name">Français</span>
+                
+              </a>
+            
+              <a href="/pt/" class="lang-dropdown-item" aria-label="Português">
+                <span class="lang-item-code">PT</span>
+                <span class="lang-item-name">Português</span>
+                
+              </a>
+            
+              <a href="/ar/" class="lang-dropdown-item" aria-label="العربية">
+                <span class="lang-item-code">AR</span>
+                <span class="lang-item-name">العربية</span>
+                
+              </a>
+            
+          </div>
+        </div>
+        
+        
+          <a class="nav-icon" href="/atom.xml" title="RSS-каналы" aria-label="RSS-каналы">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle></svg>
+          </a>
+        
+        <button class="nav-icon nav-search-btn" type="button" title="Поиск" aria-label="Поиск">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form">
+          <input type="search" name="q" class="search-form-input" placeholder="Поиск" aria-label="Поиск">
+          <button type="submit" class="search-form-submit" aria-label="Поиск">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke" style="width: 13px; height: 13px; color: #bbb;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+          <input type="hidden" name="sitesearch" value="https://safiullin.dev">
+        </form>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <div class="outer">
+        <section id="main" class="no-sidebar w-full"><article id="post-ru/state-of-ai-2026" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/2026/12/09/ru/state-of-ai-2026/" class="article-date">
+  <time class="dt-published" datetime="2026-12-09T10:16:40.195Z" itemprop="datePublished">2026-12-09</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      State of AI 2026: Интерактивный аналитический дашборд OpenRouter
+    </h1>
+  
+
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <p>Изучите интерактивный аналитический дашборд <strong>State of AI 2026</strong> по годовому отчёту платформы OpenRouter (<strong>3,13 квадриллиона токенов</strong> и <strong>209,3 миллиарда запросов</strong> через 832 модели и 131 провайдера) — с 8 интерактивными графиками Chart.js, переключением языка RU&#x2F;EN, светлой и тёмной темой и встроенным Google Translate.</p>
+<span id="more"></span>
+
+<p>Наглядная статистика главных трендов 2026 года: взрывной переход к автономным AI-агентам (79% всех токенов), бум open-weight моделей (78% объёма), гонка закрытых фронтир-лабораторий (Anthropic, OpenAI, Google, xAI), падение средней цены токена на 84% благодаря кэшированию промптов и ускорение смены релизов моделей.</p>
+
+<style type="text/tailwindcss">
+  @custom-variant dark (&:where(.dark, .dark *));
+  @theme {
+    --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  }
+</style>
+<style>
+  /* Scoped reset to prevent Hexo .article-entry styles from overriding Tailwind utilities */
+  .article-entry #stateOfAi2026App p,
+  .article-entry #stateOfAi2026App h1,
+  .article-entry #stateOfAi2026App h2,
+  .article-entry #stateOfAi2026App h3,
+  .article-entry #stateOfAi2026App h4 {
+    margin: 0;
+    padding: 0;
+  }
+
+  .article-entry #stateOfAi2026App a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .article-entry #stateOfAi2026App a:hover {
+    text-decoration: none;
+  }
+
+  #stateOfAi2026App {
+    border-radius: 1rem;
+    overflow: clip;
+    margin: 1.5rem 0;
+    border: 1px solid rgba(226, 232, 240, 0.9);
+  }
+
+  #stateOfAi2026App.dark {
+    border-color: rgba(30, 41, 59, 0.95);
+  }
+
+  @media (max-width: 480px) {
+    #stateOfAi2026App {
+      border-radius: 0;
+      border-left: none;
+      border-right: none;
+      width: 100%;
+    }
+  }
+
+  /* Touch-friendly minimum targets */
+  #stateOfAi2026App button {
+    touch-action: manipulation;
+  }
+
+  /* Google Translate widget styling for light and dark themes */
+  #google_translate_element .goog-te-gadget {
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif !important;
+    font-size: 0 !important;
+    color: transparent !important;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  #google_translate_element .goog-te-gadget>span {
+    display: none !important;
+  }
+
+  #google_translate_element .goog-te-combo {
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.25 !important;
+    padding: 4px 10px !important;
+    margin: 0 !important;
+    border-radius: 0.5rem !important;
+    border: 1px solid #cbd5e1 !important;
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.15s, background-color 0.15s;
+  }
+
+  #google_translate_element .goog-te-combo:hover,
+  #google_translate_element .goog-te-combo:focus {
+    border-color: #6366f1 !important;
+  }
+
+  .dark #google_translate_element .goog-te-combo {
+    border-color: #334155 !important;
+    background-color: #0f172a !important;
+    color: #f1f5f9 !important;
+  }
+
+  .dark #google_translate_element .goog-te-combo:hover,
+  .dark #google_translate_element .goog-te-combo:focus {
+    border-color: #818cf8 !important;
+  }
+
+  .goog-logo-link {
+    display: none !important;
+  }
+</style>
+
+<div id="stateOfAi2026App"
+  class="w-full bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-200 selection:bg-indigo-500 selection:text-white">
+
+  <!-- Top Google Auto-Translate Bar -->
+  <div class="border-b border-slate-200/80 dark:border-slate-800/80 bg-slate-100/90 dark:bg-slate-900/90">
+    <div
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2 text-slate-600 dark:text-slate-300">
+        <svg class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0" fill="none" stroke="currentColor"
+          stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M10.5 21l5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 016-.371m0 0c1.12 0 2.233.038 3.334.114M9 5.25V3m3.334 2.364C11.176 10.658 7.69 15.08 3 17.502m9.334-12.138c.896.061 1.785.147 2.666.257m-4.589 8.495a18.023 18.023 0 01-3.827-5.802" />
+        </svg>
+        <span class="font-medium" data-i18n="gtranslateLabel">Автоперевод страницы (Google Translate):</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <div id="google_translate_element"></div>
+        <button id="resetGoogleTranslate" type="button" data-i18n="gtranslateReset"
+          class="hidden notranslate px-2.5 py-1 rounded-lg text-[11px] font-medium border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 transition cursor-pointer">
+          Сбросить
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dashboard Sticky Header -->
+  <header
+    class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div
+          class="w-9 h-9 shrink-0 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-bold shadow-sm">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <span class="font-bold text-base sm:text-lg tracking-tight truncate">State of AI 2026</span>
+            <span
+              class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 dark:bg-indigo-950/80 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60">
+              OpenRouter
+            </span>
+          </div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 truncate" data-i18n="headerDateRange">Данные с дек. 2025
+            по 30 ноя. 2026</p>
+        </div>
+      </div>
+
+      <!-- Quick Navigation -->
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-slate-400">
+        <a href="#soai-growth" data-i18n="navGrowth"
+          class="!px-3 !py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-slate-900 dark:hover:text-white transition">Рост
+          и агенты</a>
+        <a href="#soai-models" data-i18n="navModels"
+          class="!px-3 !py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-slate-900 dark:hover:text-white transition">Гонка
+          моделей</a>
+        <a href="#soai-pricing" data-i18n="navPricing"
+          class="!px-3 !py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-slate-900 dark:hover:text-white transition">Цены
+          и кэш</a>
+        <a href="#soai-turnover" data-i18n="navTurnover"
+          class="!px-3 !py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-slate-900 dark:hover:text-white transition">Свежесть</a>
+      </nav>
+
+      <!-- Language & Theme Switchers -->
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- RU / EN Switcher -->
+        <div
+          class="notranslate inline-flex items-center rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-0.5 text-xs font-semibold"
+          role="group" aria-label="Language switcher">
+          <button id="langRu" type="button" aria-pressed="true"
+            class="min-h-[36px] px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-xs transition cursor-pointer">
+            RU
+          </button>
+          <button id="langEn" type="button" aria-pressed="false"
+            class="min-h-[36px] px-2.5 py-1.5 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition cursor-pointer">
+            EN
+          </button>
+        </div>
+
+        <!-- Theme Toggle Button -->
+        <button id="themeToggle" type="button" aria-label="Переключить тему" data-i18n-aria="themeAria"
+          class="min-h-[40px] inline-flex items-center gap-2 px-3 py-2 rounded-xl text-sm font-medium border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 shadow-xs transition cursor-pointer">
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="w-4 h-4 block dark:hidden text-slate-600" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+          </svg>
+          <span id="themeLabel" class="text-xs sm:text-sm hidden sm:inline">Тема</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-10">
+
+    <!-- Hero & KPI Summary -->
+    <section
+      class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-6 sm:p-8 shadow-xs">
+      <div class="max-w-3xl">
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/60 mb-4">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          <span data-i18n="heroBadge">Годовой отчёт платформы OpenRouter · Декабрь 2026</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight"
+          data-i18n="heroTitle">
+          Состояние ИИ в 2026 году: год автономных агентов и open-weight моделей
+        </h2>
+        <p class="!mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed"
+          data-i18n-html="heroDesc">
+          За год через единый API OpenRouter прошло <strong>3,13 квадриллиона токенов</strong> и <strong>209,3 миллиарда
+            запросов</strong> через 832 модели и 131 провайдера. Главные драйверы года: взрывной переход от ручных
+          чатов к автономным агентам (79% всех токенов), бум открытых моделей (78% объёма) и падение средней цены токена
+          на 84% за счёт кэширования промптов.
+        </p>
+      </div>
+
+      <!-- KPI Summary Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mt-7">
+        <!-- KPI 1 -->
+        <div
+          class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-4">
+          <div class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="kpi1Label">Общий объём токенов
+          </div>
+          <div class="mt-1.5 text-2xl font-extrabold text-indigo-600 dark:text-indigo-400" data-i18n="kpi1Val">3.13
+            квадр.</div>
+          <div class="mt-1 text-xs text-emerald-600 dark:text-emerald-400 font-semibold" data-i18n="kpi1Delta">+25× год
+            к году</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5" data-i18n="kpi1Sub">Было 127.1 трлн в 2025
+          </div>
+        </div>
+
+        <!-- KPI 2 -->
+        <div
+          class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-4">
+          <div class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="kpi2Label">Всего запросов</div>
+          <div class="mt-1.5 text-2xl font-extrabold text-slate-900 dark:text-white" data-i18n="kpi2Val">209.3 млрд
+          </div>
+          <div class="mt-1 text-xs text-emerald-600 dark:text-emerald-400 font-semibold" data-i18n="kpi2Delta">+595% год
+            к году</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5" data-i18n="kpi2Sub">Было 30.1 млрд в 2025
+          </div>
+        </div>
+
+        <!-- KPI 3 -->
+        <div
+          class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-4">
+          <div class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="kpi3Label">Доля агентов
+            (ноябрь)</div>
+          <div class="mt-1.5 text-2xl font-extrabold text-violet-600 dark:text-violet-400" data-i18n="kpi3Val">79%
+            токенов</div>
+          <div class="mt-1 text-xs text-violet-600 dark:text-violet-400 font-semibold" data-i18n="kpi3Delta">и 54% всех
+            расходов</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5" data-i18n="kpi3Sub">Рост с 19% в дек. 2025
+          </div>
+        </div>
+
+        <!-- KPI 4 -->
+        <div
+          class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-4">
+          <div class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="kpi4Label">Средняя цена за 1M
+          </div>
+          <div class="mt-1.5 text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">−84% ($0.14)</div>
+          <div class="mt-1 text-xs text-emerald-600 dark:text-emerald-400 font-semibold" data-i18n="kpi4Delta">Снижение
+            с $0.88</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5" data-i18n="kpi4Sub">Январь → ноябрь 2026
+          </div>
+        </div>
+
+        <!-- KPI 5 -->
+        <div
+          class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 p-4 sm:col-span-2 lg:col-span-1">
+          <div class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="kpi5Label">Доля Open-Weight
+          </div>
+          <div class="mt-1.5 text-2xl font-extrabold text-cyan-600 dark:text-cyan-400" data-i18n="kpi5Val">78% токенов
+          </div>
+          <div class="mt-1 text-xs text-slate-600 dark:text-slate-300 font-semibold" data-i18n="kpi5Delta">но ~29%
+            расходов</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5" data-i18n="kpi5Sub">Неделя 23 ноября 2026
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Explosive Growth & Agents -->
+    <section id="soai-growth" class="space-y-6">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold tracking-tight" data-i18n="sec1Title">1. Взрывной рост и переход к
+            автономным агентам</h2>
+          <p class="!mt-1 text-sm text-slate-500 dark:text-slate-400" data-i18n="sec1Sub">Сравнение трафика год к году и
+            переломный момент в феврале 2026</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Chart 1: 2024-2025 vs 2025-2026 -->
+        <article
+          class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-xs flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-1">
+              <h3 class="font-bold text-base sm:text-lg" data-i18n="c1Title">Рост объёма токенов: 2024–2025 vs 2025–2026
+              </h3>
+              <span
+                class="shrink-0 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
+                data-i18n="unitTrlnWk">трлн / нед.</span>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 !mb-4" data-i18n="c1Sub">Средненедельный объём токенов
+              по месяцам (в триллионах)</p>
+            <div class="relative h-72 w-full">
+              <canvas id="soaiChart1"></canvas>
+            </div>
+          </div>
+          <div
+            class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300 bg-slate-50/80 dark:bg-slate-800/40 rounded-xl p-3"
+            data-i18n-html="c1Note">
+            <strong class="text-slate-900 dark:text-white">Вывод:</strong> Начиная с конца сентября 2026 за одну неделю
+            проходило больше токенов, чем за весь предыдущий год. Пик в конце ноября достиг <strong>251,2 трлн
+              токенов/нед</strong>.
+          </div>
+        </article>
+
+        <!-- Chart 2: Agents vs Humans -->
+        <article
+          class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-xs flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-1">
+              <h3 class="font-bold text-base sm:text-lg" data-i18n="c2Title">Взлёт AI-агентов против людей</h3>
+              <span
+                class="shrink-0 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-violet-50 text-violet-700 dark:bg-violet-950 dark:text-violet-300"
+                data-i18n="unitTrlnWk">трлн / нед.</span>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 !mb-4" data-i18n="c2Sub">Объём токенов по типу поведения
+              API-ключей (Агенты, Смешанный, Люди)</p>
+            <div class="relative h-72 w-full">
+              <canvas id="soaiChart2"></canvas>
+            </div>
+          </div>
+          <div
+            class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300 bg-slate-50/80 dark:bg-slate-800/40 rounded-xl p-3"
+            data-i18n-html="c2Note">
+            <strong class="text-slate-900 dark:text-white">Вывод:</strong> В первую неделю февраля 2026 (6 февраля)
+            агенты впервые обогнали людей по токенам. К ноябрю разрыв достиг <strong>8,3×</strong>, а средний запрос
+            агента в <strong>24 раза длиннее</strong> человеческого (86.2K vs 3.5K).
+          </div>
+        </article>
+      </div>
+
+      <!-- Chart 3: Prompt Caching & Activity Profile -->
+      <article
+        class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-xs">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7">
+            <div class="flex items-start justify-between gap-2 mb-1">
+              <h3 class="font-bold text-base sm:text-lg" data-i18n="c3Title">Кэширование промптов: как агенты экономят
+                бюджет</h3>
+              <span
+                class="shrink-0 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300"
+                data-i18n="c3Badge">% из кэша</span>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 !mb-4" data-i18n="c3Sub">Доля входных токенов,
+              прочитанных из кэша: Дек 2025 vs Ноя 2026</p>
+            <div class="relative h-64 w-full">
+              <canvas id="soaiChart3"></canvas>
+            </div>
+          </div>
+
+          <!-- Behavioral Profile Cards -->
+          <div class="lg:col-span-5 space-y-3">
+            <h4 class="text-sm font-bold text-slate-800 dark:text-slate-200" data-i18n="profileTitle">Профиль активности
+              API-ключей (октябрь 2026)</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="profileSub">Агенты многократно перечитывают
+              контекст и файлы в длинных циклах.</p>
+
+            <div class="grid grid-cols-3 gap-2.5 text-center pt-1">
+              <!-- Humans -->
+              <div
+                class="rounded-xl p-3 bg-slate-50 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/60">
+                <div class="text-xs font-semibold text-slate-500 dark:text-slate-400" data-i18n="profileHuman">Люди
+                </div>
+                <div class="mt-2 space-y-2">
+                  <div>
+                    <div class="text-lg font-extrabold text-slate-800 dark:text-slate-100">6</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400" data-i18n="profileTurns">ходов / диалог
+                    </div>
+                  </div>
+                  <div class="border-t border-slate-200/70 dark:border-slate-700/60 pt-1.5">
+                    <div class="text-base font-bold text-slate-800 dark:text-slate-100">1%</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400">tool calls</div>
+                  </div>
+                  <div class="border-t border-slate-200/70 dark:border-slate-700/60 pt-1.5">
+                    <div class="text-base font-bold text-slate-800 dark:text-slate-100" data-i18n="pauseHuman">47.0с
+                    </div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400" data-i18n="profilePause">пауза</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mixed -->
+              <div
+                class="rounded-xl p-3 bg-slate-50 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/60">
+                <div class="text-xs font-semibold text-amber-600 dark:text-amber-400" data-i18n="profileMixed">Смешанный
+                </div>
+                <div class="mt-2 space-y-2">
+                  <div>
+                    <div class="text-lg font-extrabold text-slate-800 dark:text-slate-100">22</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400" data-i18n="profileTurns">ходов / диалог
+                    </div>
+                  </div>
+                  <div class="border-t border-slate-200/70 dark:border-slate-700/60 pt-1.5">
+                    <div class="text-base font-bold text-slate-800 dark:text-slate-100">23%</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400">tool calls</div>
+                  </div>
+                  <div class="border-t border-slate-200/70 dark:border-slate-700/60 pt-1.5">
+                    <div class="text-base font-bold text-slate-800 dark:text-slate-100" data-i18n="pauseMixed">10.5с
+                    </div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400" data-i18n="profilePause">пауза</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Agents -->
+              <div
+                class="rounded-xl p-3 bg-indigo-50/80 dark:bg-indigo-950/50 border border-indigo-200 dark:border-indigo-800/70">
+                <div class="text-xs font-semibold text-indigo-700 dark:text-indigo-300" data-i18n="profileAgents">Агенты
+                </div>
+                <div class="mt-2 space-y-2">
+                  <div>
+                    <div class="text-lg font-extrabold text-indigo-700 dark:text-indigo-300">112</div>
+                    <div class="text-[11px] text-indigo-600/80 dark:text-indigo-300/80" data-i18n="profileTurns">ходов /
+                      диалог</div>
+                  </div>
+                  <div class="border-t border-indigo-200/70 dark:border-indigo-800/60 pt-1.5">
+                    <div class="text-base font-bold text-indigo-700 dark:text-indigo-300">80%</div>
+                    <div class="text-[11px] text-indigo-600/80 dark:text-indigo-300/80">tool calls</div>
+                  </div>
+                  <div class="border-t border-indigo-200/70 dark:border-indigo-800/60 pt-1.5">
+                    <div class="text-base font-bold text-indigo-700 dark:text-indigo-300" data-i18n="pauseAgents">8.5с
+                    </div>
+                    <div class="text-[11px] text-indigo-600/80 dark:text-indigo-300/80" data-i18n="profilePause">пауза
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Section 2: Model Race (Open-Weight vs Closed) -->
+    <section id="soai-models" class="space-y-6">
+      <div>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight" data-i18n="sec2Title">2. Гонка моделей: Open-Weight
+          против закрытых лабораторий</h2>
+        <p class="!mt-1 text-sm text-slate-500 dark:text-slate-400" data-i18n="sec2Sub">Открытые модели забирают основной
+          объём токенов, но закрытые удерживают львиную долю выручки</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Chart 4: Open-Weight vs Closed with Toggle -->
+        <article
+          class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-xs flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+              <h3 class="font-bold text-base sm:text-lg" data-i18n="c4Title">Open-Weight vs Закрытые модели</h3>
+              <!-- Tab Switcher -->
+              <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-semibold"
+                role="tablist">
+                <button type="button" id="tabOwTokens" data-i18n="c4TabTokens"
+                  class="px-3 py-1 rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-xs transition cursor-pointer">
+                  Доля токенов %
+                </button>
+                <button type="button" id="tabOwSpend" data-i18n="c4TabSpend"
+                  class="px-3 py-1 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition cursor-pointer">
+                  Доля расходов %
+                </button>
+              </div>
+            </div>
+            <p id="chart4Sub" class="text-xs text-slate-500 dark:text-slate-400 !mb-4">Ежемесячная доля объёма токенов
+              (без учёта stealth-моделей)</p>
+            <div class="relative h-72 w-full">
+              <canvas id="soaiChart4"></canvas>
+            </div>
+          </div>
+          <div
+            class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300 bg-slate-50/80 dark:bg-slate-800/40 rounded-xl p-3"
+            data-i18n-html="c4Note">
+            <strong class="text-slate-900 dark:text-white">Вывод:</strong> Open-weight модели захватили до
+            <strong>78%</strong> недельных токенов к концу ноября, но из-за низкой цены за токен закрытые модели
+            по-прежнему забирают <strong>~71% всех денег</strong>.
+          </div>
+        </article>
+
+        <!-- Chart 5: Top Open-Weight Labs -->
+        <article
+          class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-xs flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-1">
+              <h3 class="font-bold text-base sm:text-lg" data-i18n="c5Title">Лидеры среди Open-Weight лабораторий</h3>
+              <span
+                class="shrink-0 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-cyan-50 text-cyan-700 dark:bg-cyan-950 dark:text-cyan-300"
+                data-i18n="c5Badge">доля %</span>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 !mb-4" data-i18n="c5Sub">Доля в токенах и расходах
+              Open-Weight за весь период (дек. 2025 – ноя. 2026)</p>
+            <div class="relative h-72 w-full">
+              <canvas id="soaiChart5"></canvas>
+            </div>
+          </div>
+          <div
+            class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300 bg-slate-50/80 dark:bg-slate-800/40 rounded-xl p-3"
+            data-i18n-html="c5Note">
+            <strong class="text-slate-900 dark:text-white">Вывод:</strong> 7 из 10 топ-лабораторий open-weight из Китая
+            (83% токенов). <strong>DeepSeek</strong> лидирует (46,1% токенов), а <strong>Moonshot (Kimi K3)</strong>
+            забирает 20,8% расходов при 4,1% токенов.
+          </div>
+        </article>
+      </div>
+
+      <!-- Chart 6: Closed Frontier Models Race -->
+      <article
+        class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-xs">
+        <div class="flex flex-wrap items-start justify-between gap-2 mb-1">
+          <div>
+            <h3 class="font-bold text-base sm:text-lg" data-i18n="c6Title">Гонка закрытых фронтир-моделей (доля расходов
+              по месяцам 2026)</h3>
+            <p class="!mt-1 text-xs text-slate-500 dark:text-slate-400" data-i18n="c6Sub">Распределение расходов между
+              Anthropic, OpenAI, Google и xAI в 2026 году</p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-orange-50 dark:bg-orange-950/50 text-orange-700 dark:text-orange-300 font-medium">
+              <span class="w-2.5 h-2.5 rounded-xs bg-[#e05a36]"></span>Anthropic
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 font-medium">
+              <span class="w-2.5 h-2.5 rounded-xs bg-[#10a37f]"></span>OpenAI
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 font-medium">
+              <span class="w-2.5 h-2.5 rounded-xs bg-[#3b82f6]"></span>Google
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-medium">
+              <span class="w-2.5 h-2.5 rounded-xs bg-[#64748b]"></span>xAI
+            </span>
+          </div>
+        </div>
+        <div class="relative h-72 w-full mt-4">
+          <canvas id="soaiChart6"></canvas>
+        </div>
+        <div
+          class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300 bg-slate-50/80 dark:bg-slate-800/40 rounded-xl p-3"
+          data-i18n-html="c6Note">
+          <strong class="text-slate-900 dark:text-white">Вывод:</strong> В июне <strong>Anthropic</strong> удерживал 68%
+          расходов, в сентябре <strong>OpenAI</strong> (GPT-6 Astra) почти сравнялся (39% vs 40%), а в конце ноября
+          <strong>Google</strong> совершил рывок до 34% за неделю благодаря линейке Gemini 4 (Neon, Argon, Carbon).
+        </div>
+      </article>
+    </section>
+
+    <!-- Section 3: Token Economics & Model Freshness -->
+    <section id="soai-pricing" class="space-y-6">
+      <div>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight" data-i18n="sec3Title">3. Экономика токенов и скорость
+          обновления моделей</h2>
+        <p class="!mt-1 text-sm text-slate-500 dark:text-slate-400" data-i18n="sec3Sub">Почему средняя цена упала на 84%
+          и как быстро устаревают релизы</p>
+      </div>
+
+      <!-- Chart 7: Price Drop + Factors -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- 7A: Price Trend -->
+        <article
+          class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-xs flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-1">
+              <h3 class="font-bold text-base sm:text-lg" data-i18n="c7aTitle">Падение средней цены за 1M токенов (−84%)
+              </h3>
+              <span
+                class="shrink-0 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300">USD
+                / 1M</span>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 !mb-4" data-i18n="c7aSub">Средневзвешенная цена платных
+              токенов по месяцам, янв – ноя 2026</p>
+            <div class="relative h-64 w-full">
+              <canvas id="soaiChart7a"></canvas>
+            </div>
+          </div>
+          <div
+            class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300 bg-slate-50/80 dark:bg-slate-800/40 rounded-xl p-3"
+            data-i18n-html="c7aNote">
+            <strong class="text-slate-900 dark:text-white">Вывод:</strong> Платный трафик вырос в <strong>52×</strong> с
+            января по ноябрь, а расходы — лишь в <strong>8,4×</strong>, так как средняя цена за миллион токенов
+            снизилась с $0.88 до $0.14.
+          </div>
+        </article>
+
+        <!-- 7B: Price Drop Factors -->
+        <article
+          class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-xs flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-1">
+              <h3 class="font-bold text-base sm:text-lg" data-i18n="c7bTitle">За счёт чего упала цена на 84%?</h3>
+              <span
+                class="shrink-0 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 dark:bg-amber-950 dark:text-amber-300"
+                data-i18n="c7bBadge">вклад в п.п.</span>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 !mb-4" data-i18n="c7bSub">Декомпозиция снижения цены по
+              факторам (в процентных пунктах)</p>
+            <div class="relative h-64 w-full">
+              <canvas id="soaiChart7b"></canvas>
+            </div>
+          </div>
+          <div
+            class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300 bg-slate-50/80 dark:bg-slate-800/40 rounded-xl p-3"
+            data-i18n-html="c7bNote">
+            <strong class="text-slate-900 dark:text-white">Вывод:</strong> Снижение прайс-листов дало лишь <strong>3
+              п.п.</strong> Основной эффект обеспечили кэширование промптов (<strong>33 п.п.</strong>), переход на
+            open-weight (<strong>28 п.п.</strong>) и соотношение 94:1 input к output у агентов (<strong>16
+              п.п.</strong>).
+          </div>
+        </article>
+      </div>
+
+      <!-- Chart 8: Model Freshness -->
+      <article id="soai-turnover"
+        class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-xs">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7">
+            <div class="flex items-start justify-between gap-2 mb-1">
+              <h3 class="font-bold text-base sm:text-lg" data-i18n="c8Title">Свежесть моделей: доля токенов по возрасту
+                модели</h3>
+              <span
+                class="shrink-0 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
+                data-i18n="c8Badge">Ноя 2025 vs Ноя 2026</span>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 !mb-4" data-i18n="c8Sub">Как быстро пользователи
+              переключаются на свежие релизы</p>
+            <div class="relative h-56 w-full">
+              <canvas id="soaiChart8"></canvas>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 space-y-3">
+            <div
+              class="rounded-xl p-4 bg-slate-50 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/60 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="freshMetric1">Модели
+                  моложе 3 месяцев</span>
+                <span class="text-sm font-extrabold text-indigo-600 dark:text-indigo-400">52% → 84%</span>
+              </div>
+              <div
+                class="flex items-center justify-between border-t border-slate-200/70 dark:border-slate-700/60 pt-2.5">
+                <span class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="freshMetric2">Модели
+                  моложе 1 месяца (окт.)</span>
+                <span class="text-sm font-extrabold text-violet-600 dark:text-violet-400" data-i18n="freshMetric2Val">до
+                  43%</span>
+              </div>
+              <div
+                class="flex items-center justify-between border-t border-slate-200/70 dark:border-slate-700/60 pt-2.5">
+                <span class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="freshMetric3">Модели
+                  старше 6 месяцев</span>
+                <span class="text-sm font-extrabold text-slate-700 dark:text-slate-300">19% → 6%</span>
+              </div>
+              <div
+                class="flex items-center justify-between border-t border-slate-200/70 dark:border-slate-700/60 pt-2.5">
+                <span class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="freshMetric4">Моделей на
+                  крупный аккаунт ($10K+)</span>
+                <span class="text-sm font-extrabold text-emerald-600 dark:text-emerald-400"
+                  data-i18n="freshMetric4Val">44 модели/мес</span>
+              </div>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n-html="c8Note">
+              <strong>Вывод:</strong> «Период полураспада» моделей резко сократился. Крупные компании больше не
+              привязаны к одному вендору: аккаунты с бюджетом от $10K/мес используют в среднем 44 модели параллельно
+              (против 23 в июне).
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-200/80 dark:border-slate-800 py-6 mt-8">
+    <div
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+      <div data-i18n-html="footerSource">Источник: <strong>OpenRouter — State of AI 2026</strong> (данные по 30 ноября
+        2026 г.)</div>
+      <div data-i18n="footerTech">Визуализация на базе Chart.js & Tailwind CSS</div>
+    </div>
+  </footer>
+</div>
+
+<script>
+  (() => {
+    const appRoot = document.getElementById('stateOfAi2026App');
+    if (!appRoot) return;
+
+    // Initialize theme on the scoped root container before rendering charts
+    const THEME_KEY = 'stateOfAi2026Theme';
+    const LANG_KEY = 'stateOfAi2026Lang';
+
+    const savedTheme = localStorage.getItem(THEME_KEY);
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+      appRoot.classList.add('dark');
+    }
+
+    // Localization dictionary (RU / EN)
+    const i18n = {
+      ru: {
+        gtranslateLabel: 'Автоперевод страницы (Google Translate):',
+        gtranslateReset: 'Сбросить',
+        headerDateRange: 'Данные с дек. 2025 по 30 ноя. 2026',
+        navGrowth: 'Рост и агенты',
+        navModels: 'Гонка моделей',
+        navPricing: 'Цены и кэш',
+        navTurnover: 'Свежесть',
+        themeAria: 'Переключить тему',
+        themeLight: 'Светлая',
+        themeDark: 'Тёмная',
+        heroBadge: 'Годовой отчёт платформы OpenRouter · Декабрь 2026',
+        heroTitle: 'Состояние ИИ в 2026 году: год автономных агентов и open-weight моделей',
+        heroDesc: 'За год через единый API OpenRouter прошло <strong>3,13 квадриллиона токенов</strong> и <strong>209,3 миллиарда запросов</strong> через 832 модели и 131 провайдера. Главные драйверы года: взрывной переход от ручных чатов к автономным агентам (79% всех токенов), бум открытых моделей (78% объёма) и падение средней цены токена на 84% за счёт кэширования промптов.',
+        kpi1Label: 'Общий объём токенов',
+        kpi1Val: '3.13 квадр.',
+        kpi1Delta: '+25× год к году',
+        kpi1Sub: 'Было 127.1 трлн в 2025',
+        kpi2Label: 'Всего запросов',
+        kpi2Val: '209.3 млрд',
+        kpi2Delta: '+595% год к году',
+        kpi2Sub: 'Было 30.1 млрд в 2025',
+        kpi3Label: 'Доля агентов (ноябрь)',
+        kpi3Val: '79% токенов',
+        kpi3Delta: 'и 54% всех расходов',
+        kpi3Sub: 'Рост с 19% в дек. 2025',
+        kpi4Label: 'Средняя цена за 1M',
+        kpi4Delta: 'Снижение с $0.88',
+        kpi4Sub: 'Январь → ноябрь 2026',
+        kpi5Label: 'Доля Open-Weight',
+        kpi5Val: '78% токенов',
+        kpi5Delta: 'но ~29% расходов',
+        kpi5Sub: 'Неделя 23 ноября 2026',
+        sec1Title: '1. Взрывной рост и переход к автономным агентам',
+        sec1Sub: 'Сравнение трафика год к году и переломный момент в феврале 2026',
+        unitTrlnWk: 'трлн / нед.',
+        c1Title: 'Рост объёма токенов: 2024–2025 vs 2025–2026',
+        c1Sub: 'Средненедельный объём токенов по месяцам (в триллионах)',
+        c1Note: '<strong class="text-slate-900 dark:text-white">Вывод:</strong> Начиная с конца сентября 2026 за одну неделю проходило больше токенов, чем за весь предыдущий год. Пик в конце ноября достиг <strong>251,2 трлн токенов/нед</strong>.',
+        c2Title: 'Взлёт AI-агентов против людей',
+        c2Sub: 'Объём токенов по типу поведения API-ключей (Агенты, Смешанный, Люди)',
+        c2Note: '<strong class="text-slate-900 dark:text-white">Вывод:</strong> В первую неделю февраля 2026 (6 февраля) агенты впервые обогнали людей по токенам. К ноябрю разрыв достиг <strong>8,3×</strong>, а средний запрос агента в <strong>24 раза длиннее</strong> человеческого (86.2K vs 3.5K).',
+        c3Title: 'Кэширование промптов: как агенты экономят бюджет',
+        c3Badge: '% из кэша',
+        c3Sub: 'Доля входных токенов, прочитанных из кэша: Дек 2025 vs Ноя 2026',
+        profileTitle: 'Профиль активности API-ключей (октябрь 2026)',
+        profileSub: 'Агенты многократно перечитывают контекст и файлы в длинных циклах.',
+        profileHuman: 'Люди',
+        profileMixed: 'Смешанный',
+        profileAgents: 'Агенты',
+        profileTurns: 'ходов / диалог',
+        profilePause: 'пауза',
+        pauseHuman: '47.0с',
+        pauseMixed: '10.5с',
+        pauseAgents: '8.5с',
+        sec2Title: '2. Гонка моделей: Open-Weight против закрытых лабораторий',
+        sec2Sub: 'Открытые модели забирают основной объём токенов, но закрытые удерживают львиную долю выручки',
+        c4Title: 'Open-Weight vs Закрытые модели',
+        c4TabTokens: 'Доля токенов %',
+        c4TabSpend: 'Доля расходов %',
+        c4SubTokens: 'Ежемесячная доля объёма токенов (без учёта stealth-моделей)',
+        c4SubSpend: 'Ежемесячная доля затрат пользователей (без учёта stealth-моделей)',
+        c4Note: '<strong class="text-slate-900 dark:text-white">Вывод:</strong> Open-weight модели захватили до <strong>78%</strong> недельных токенов к концу ноября, но из-за низкой цены за токен закрытые модели по-прежнему забирают <strong>~71% всех денег</strong>.',
+        c5Title: 'Лидеры среди Open-Weight лабораторий',
+        c5Badge: 'доля %',
+        c5Sub: 'Доля в токенах и расходах Open-Weight за весь период (дек. 2025 – ноя. 2026)',
+        c5Note: '<strong class="text-slate-900 dark:text-white">Вывод:</strong> 7 из 10 топ-лабораторий open-weight из Китая (83% токенов). <strong>DeepSeek</strong> лидирует (46,1% токенов), а <strong>Moonshot (Kimi K3)</strong> забирает 20,8% расходов при 4,1% токенов.',
+        c6Title: 'Гонка закрытых фронтир-моделей (доля расходов по месяцам 2026)',
+        c6Sub: 'Распределение расходов между Anthropic, OpenAI, Google и xAI в 2026 году',
+        c6Note: '<strong class="text-slate-900 dark:text-white">Вывод:</strong> В июне <strong>Anthropic</strong> удерживал 68% расходов, в сентябре <strong>OpenAI</strong> (GPT-6 Astra) почти сравнялся (39% vs 40%), а в конце ноября <strong>Google</strong> совершил рывок до 34% за неделю благодаря линейке Gemini 4 (Neon, Argon, Carbon).',
+        sec3Title: '3. Экономика токенов и скорость обновления моделей',
+        sec3Sub: 'Почему средняя цена упала на 84% и как быстро устаревают релизы',
+        c7aTitle: 'Падение средней цены за 1M токенов (−84%)',
+        c7aSub: 'Средневзвешенная цена платных токенов по месяцам, янв – ноя 2026',
+        c7aNote: '<strong class="text-slate-900 dark:text-white">Вывод:</strong> Платный трафик вырос в <strong>52×</strong> с января по ноябрь, а расходы — лишь в <strong>8,4×</strong>, так как средняя цена за миллион токенов снизилась с $0.88 до $0.14.',
+        c7bTitle: 'За счёт чего упала цена на 84%?',
+        c7bBadge: 'вклад в п.п.',
+        c7bSub: 'Декомпозиция снижения цены по факторам (в процентных пунктах)',
+        c7bNote: '<strong class="text-slate-900 dark:text-white">Вывод:</strong> Снижение прайс-листов дало лишь <strong>3 п.п.</strong> Основной эффект обеспечили кэширование промптов (<strong>33 п.п.</strong>), переход на open-weight (<strong>28 п.п.</strong>) и соотношение 94:1 input к output у агентов (<strong>16 п.п.</strong>).',
+        c8Title: 'Свежесть моделей: доля токенов по возрасту модели',
+        c8Badge: 'Ноя 2025 vs Ноя 2026',
+        c8Sub: 'Как быстро пользователи переключаются на свежие релизы',
+        freshMetric1: 'Модели моложе 3 месяцев',
+        freshMetric2: 'Модели моложе 1 месяца (окт.)',
+        freshMetric2Val: 'до 43%',
+        freshMetric3: 'Модели старше 6 месяцев',
+        freshMetric4: 'Моделей на крупный аккаунт ($10K+)',
+        freshMetric4Val: '44 модели/мес',
+        c8Note: '<strong>Вывод:</strong> «Период полураспада» моделей резко сократился. Крупные компании больше не привязаны к одному вендору: аккаунты с бюджетом от $10K/мес используют в среднем 44 модели параллельно (против 23 в июне).',
+        footerSource: 'Источник: <strong>OpenRouter — State of AI 2026</strong> (данные по 30 ноября 2026 г.)',
+        footerTech: 'Визуализация на базе Chart.js & Tailwind CSS',
+        charts: {
+          monthsShort: ['Дек', 'Янв', 'Фев', 'Мар', 'Апр', 'Май', 'Июн', 'Июл', 'Авг', 'Сен', 'Окт', 'Ноя'],
+          monthsYear: ['Дек 25', 'Янв 26', 'Фев 26', 'Мар 26', 'Апр 26', 'Май 26', 'Июн 26', 'Июл 26', 'Авг 26', 'Сен 26', 'Окт 26', 'Ноя 26'],
+          months2026: ['Янв 26', 'Фев 26', 'Мар 26', 'Апр 26', 'Май 26', 'Июн 26', 'Июл 26', 'Авг 26', 'Сен 26', 'Окт 26', 'Ноя 26'],
+          monthsJanNov: ['Янв', 'Фев', 'Мар', 'Апр', 'Май', 'Июн', 'Июл', 'Авг', 'Сен', 'Окт', 'Ноя'],
+          unitTrln: ' трлн',
+          unitPp: ' п.п.',
+          c1Ds1: 'Дек 2024 – Ноя 2025',
+          c1Ds2: 'Дек 2025 – Ноя 2026',
+          c2Ds1: 'Agentic (Агенты)',
+          c2Ds2: 'Human (Люди)',
+          c2Ds3: 'Mixed (Смешанный)',
+          c3Labels: ['Агенты (Agentic)', 'Смешанный (Mixed)', 'Люди (Human)'],
+          c3Ds1: 'Декабрь 2025',
+          c3Ds2: 'Ноябрь 2026',
+          c4Ds1: 'Open-Weight модели',
+          c4Ds2: 'Закрытые (Closed) модели',
+          c5Ds1: 'Доля токенов (%)',
+          c5Ds2: 'Доля расходов (%)',
+          c7aDs1: 'Цена за 1M токенов ($)',
+          c7aTooltip: (v) => ` Средняя цена: $${v.toFixed(2)} / 1M токенов`,
+          c7bLabels: [
+            'Prompt Caching (28% → 85%)',
+            'Миграция в Open-Weight',
+            'Input-тяжёлый трафик (94:1)',
+            'Прочее / скидки провайдеров',
+            'Снижение цен в новых релизах'
+          ],
+          c7bDs1: 'Вклад в снижение (п.п.)',
+          c8Labels: ['Ноябрь 2025', 'Ноябрь 2026'],
+          c8Ds1: 'Моложе 3 месяцев',
+          c8Ds2: '3–6 месяцев',
+          c8Ds3: 'Старше 6 месяцев'
+        }
+      },
+      en: {
+        gtranslateLabel: 'Auto-translate page (Google Translate):',
+        gtranslateReset: 'Reset',
+        headerDateRange: 'Data from Dec 2025 to Nov 30, 2026',
+        navGrowth: 'Growth & Agents',
+        navModels: 'Model Race',
+        navPricing: 'Pricing & Cache',
+        navTurnover: 'Freshness',
+        themeAria: 'Toggle theme',
+        themeLight: 'Light',
+        themeDark: 'Dark',
+        heroBadge: 'OpenRouter Annual Platform Report · December 2026',
+        heroTitle: 'State of AI 2026: The Year of Autonomous Agents and Open-Weight Models',
+        heroDesc: 'Over the past year, OpenRouter’s unified API processed <strong>3.13 quadrillion tokens</strong> and <strong>209.3 billion requests</strong> across 832 models and 131 providers. Key drivers of the year: an explosive shift from manual chats to autonomous agents (79% of all tokens), an open-weight boom (78% of volume), and an 84% drop in average token price driven by prompt caching.',
+        kpi1Label: 'Total Token Volume',
+        kpi1Val: '3.13 quad.',
+        kpi1Delta: '+25× YoY',
+        kpi1Sub: 'Up from 127.1T in 2025',
+        kpi2Label: 'Total Requests',
+        kpi2Val: '209.3B',
+        kpi2Delta: '+595% YoY',
+        kpi2Sub: 'Up from 30.1B in 2025',
+        kpi3Label: 'Agent Share (Nov)',
+        kpi3Val: '79% tokens',
+        kpi3Delta: 'and 54% of total spend',
+        kpi3Sub: 'Up from 19% in Dec 2025',
+        kpi4Label: 'Avg Price per 1M',
+        kpi4Delta: 'Down from $0.88',
+        kpi4Sub: 'Jan → Nov 2026',
+        kpi5Label: 'Open-Weight Share',
+        kpi5Val: '78% tokens',
+        kpi5Delta: 'but ~29% of spend',
+        kpi5Sub: 'Week of Nov 23, 2026',
+        sec1Title: '1. Explosive Growth & Shift to Autonomous Agents',
+        sec1Sub: 'Year-over-year traffic comparison and the February 2026 inflection point',
+        unitTrlnWk: 'T / wk',
+        c1Title: 'Token Volume Growth: 2024–2025 vs 2025–2026',
+        c1Sub: 'Average weekly token volume by month (in trillions)',
+        c1Note: '<strong class="text-slate-900 dark:text-white">Takeaway:</strong> Starting in late September 2026, more tokens flowed through in a single week than in the entire previous year. The late-November peak reached <strong>251.2T tokens/week</strong>.',
+        c2Title: 'Rise of AI Agents vs Humans',
+        c2Sub: 'Token volume by API key behavior profile (Agentic, Mixed, Human)',
+        c2Note: '<strong class="text-slate-900 dark:text-white">Takeaway:</strong> In the first week of February 2026 (Feb 6), agents surpassed humans in token volume for the first time. By November, the gap reached <strong>8.3×</strong>, with the average agent request <strong>24× longer</strong> than a human one (86.2K vs 3.5K).',
+        c3Title: 'Prompt Caching: How Agents Save Budget',
+        c3Badge: '% cached',
+        c3Sub: 'Share of input tokens read from cache: Dec 2025 vs Nov 2026',
+        profileTitle: 'API Key Activity Profile (October 2026)',
+        profileSub: 'Agents repeatedly re-read context and files across long multi-step loops.',
+        profileHuman: 'Humans',
+        profileMixed: 'Mixed',
+        profileAgents: 'Agents',
+        profileTurns: 'turns / dialog',
+        profilePause: 'pause',
+        pauseHuman: '47.0s',
+        pauseMixed: '10.5s',
+        pauseAgents: '8.5s',
+        sec2Title: '2. Model Race: Open-Weight vs Closed Frontier Labs',
+        sec2Sub: 'Open-weight models capture most of the token volume, while closed models retain the lion’s share of revenue',
+        c4Title: 'Open-Weight vs Closed Models',
+        c4TabTokens: 'Token Share %',
+        c4TabSpend: 'Spend Share %',
+        c4SubTokens: 'Monthly share of token volume (excluding stealth models)',
+        c4SubSpend: 'Monthly share of user spend (excluding stealth models)',
+        c4Note: '<strong class="text-slate-900 dark:text-white">Takeaway:</strong> Open-weight models captured up to <strong>78%</strong> of weekly tokens by late November, yet due to lower per-token pricing, closed models still command <strong>~71% of total spend</strong>.',
+        c5Title: 'Top Open-Weight Model Labs',
+        c5Badge: 'share %',
+        c5Sub: 'Share of Open-Weight tokens and spend over the full period (Dec 2025 – Nov 2026)',
+        c5Note: '<strong class="text-slate-900 dark:text-white">Takeaway:</strong> 7 of the top 10 open-weight labs are from China (83% of tokens). <strong>DeepSeek</strong> leads (46.1% of tokens), while <strong>Moonshot (Kimi K3)</strong> captures 20.8% of spend from just 4.1% of tokens.',
+        c6Title: 'Closed Frontier Model Race (Monthly Spend Share 2026)',
+        c6Sub: 'Spend distribution across Anthropic, OpenAI, Google, and xAI in 2026',
+        c6Note: '<strong class="text-slate-900 dark:text-white">Takeaway:</strong> In June, <strong>Anthropic</strong> held 68% of spend; in September, <strong>OpenAI</strong> (GPT-6 Astra) nearly tied (39% vs 40%); and in late November, <strong>Google</strong> surged to 34% in a single week powered by the Gemini 4 lineup (Neon, Argon, Carbon).',
+        sec3Title: '3. Token Economics & Model Turnover Speed',
+        sec3Sub: 'Why average prices dropped 84% and how quickly releases age out',
+        c7aTitle: 'Average Price Drop per 1M Tokens (−84%)',
+        c7aSub: 'Volume-weighted average price of paid tokens by month, Jan – Nov 2026',
+        c7aNote: '<strong class="text-slate-900 dark:text-white">Takeaway:</strong> Paid traffic grew <strong>52×</strong> from January to November while spend rose only <strong>8.4×</strong>, as the average price per million tokens fell from $0.88 to $0.14.',
+        c7bTitle: 'What Drove the 84% Price Drop?',
+        c7bBadge: 'contribution (pp)',
+        c7bSub: 'Decomposition of price decline by factor (in percentage points)',
+        c7bNote: '<strong class="text-slate-900 dark:text-white">Takeaway:</strong> List price cuts contributed only <strong>3 pp</strong>. The main drivers were prompt caching (<strong>33 pp</strong>), migration to open-weight models (<strong>28 pp</strong>), and agents’ 94:1 input-to-output ratio (<strong>16 pp</strong>).',
+        c8Title: 'Model Freshness: Token Share by Model Age',
+        c8Badge: 'Nov 2025 vs Nov 2026',
+        c8Sub: 'How quickly users switch to newer releases',
+        freshMetric1: 'Models under 3 months old',
+        freshMetric2: 'Models under 1 month old (Oct)',
+        freshMetric2Val: 'up to 43%',
+        freshMetric3: 'Models over 6 months old',
+        freshMetric4: 'Models per large account ($10K+)',
+        freshMetric4Val: '44 models/mo',
+        c8Note: '<strong>Takeaway:</strong> Model “half-life” has shrunk dramatically. Large organizations are no longer locked into a single vendor: accounts spending $10K+/mo use an average of 44 models in parallel (up from 23 in June).',
+        footerSource: 'Source: <strong>OpenRouter — State of AI 2026</strong> (data through November 30, 2026)',
+        footerTech: 'Visualization powered by Chart.js & Tailwind CSS',
+        charts: {
+          monthsShort: ['Dec', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov'],
+          monthsYear: ['Dec 25', 'Jan 26', 'Feb 26', 'Mar 26', 'Apr 26', 'May 26', 'Jun 26', 'Jul 26', 'Aug 26', 'Sep 26', 'Oct 26', 'Nov 26'],
+          months2026: ['Jan 26', 'Feb 26', 'Mar 26', 'Apr 26', 'May 26', 'Jun 26', 'Jul 26', 'Aug 26', 'Sep 26', 'Oct 26', 'Nov 26'],
+          monthsJanNov: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov'],
+          unitTrln: ' T',
+          unitPp: ' pp',
+          c1Ds1: 'Dec 2024 – Nov 2025',
+          c1Ds2: 'Dec 2025 – Nov 2026',
+          c2Ds1: 'Agentic',
+          c2Ds2: 'Human',
+          c2Ds3: 'Mixed',
+          c3Labels: ['Agentic', 'Mixed', 'Human'],
+          c3Ds1: 'December 2025',
+          c3Ds2: 'November 2026',
+          c4Ds1: 'Open-Weight Models',
+          c4Ds2: 'Closed Models',
+          c5Ds1: 'Token Share (%)',
+          c5Ds2: 'Spend Share (%)',
+          c7aDs1: 'Price per 1M tokens ($)',
+          c7aTooltip: (v) => ` Avg price: $${v.toFixed(2)} / 1M tokens`,
+          c7bLabels: [
+            'Prompt Caching (28% → 85%)',
+            'Migration to Open-Weight',
+            'Input-heavy traffic (94:1)',
+            'Other / provider discounts',
+            'New release price cuts'
+          ],
+          c7bDs1: 'Contribution (pp)',
+          c8Labels: ['November 2025', 'November 2026'],
+          c8Ds1: 'Under 3 months',
+          c8Ds2: '3–6 months',
+          c8Ds3: 'Over 6 months'
+        }
+      }
+    };
+
+    const charts = {};
+    let owMode = 'tokens'; // 'tokens' | 'spend'
+    const pageDefaultLang = (document.documentElement.lang || '').toLowerCase().startsWith('ru') ? 'ru' : 'en';
+    const savedLang = localStorage.getItem(LANG_KEY);
+    let currentLang = (savedLang === 'en' || savedLang === 'ru') ? savedLang : pageDefaultLang;
+
+    function t() {
+      return i18n[currentLang];
+    }
+
+    function isDark() {
+      return appRoot.classList.contains('dark');
+    }
+
+    function getThemeColors() {
+      const dark = isDark();
+      return {
+        text: dark ? '#cbd5e1' : '#334155',
+        muted: dark ? '#94a3b8' : '#64748b',
+        grid: dark ? 'rgba(148, 163, 184, 0.12)' : 'rgba(15, 23, 42, 0.08)',
+        tooltipBg: dark ? '#0f172a' : '#ffffff',
+        tooltipText: dark ? '#f8fafc' : '#0f172a',
+        tooltipBorder: dark ? '#334155' : '#e2e8f0'
+      };
+    }
+
+    function commonOptions(yUnit = '', extra = {}) {
+      const c = getThemeColors();
+      return {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: {
+          mode: 'index',
+          intersect: false
+        },
+        plugins: {
+          legend: {
+            position: 'top',
+            align: 'start',
+            labels: {
+              color: c.text,
+              usePointStyle: true,
+              boxWidth: 8,
+              padding: 14,
+              font: { family: 'Inter', size: 12, weight: '500' }
+            }
+          },
+          tooltip: {
+            backgroundColor: c.tooltipBg,
+            titleColor: c.tooltipText,
+            bodyColor: c.text,
+            borderColor: c.tooltipBorder,
+            borderWidth: 1,
+            padding: 10,
+            cornerRadius: 10,
+            titleFont: { family: 'Inter', size: 12, weight: '700' },
+            bodyFont: { family: 'Inter', size: 12 },
+            callbacks: {
+              label: function (ctx) {
+                const val = ctx.parsed.y !== undefined && ctx.chart.options.indexAxis !== 'y'
+                  ? ctx.parsed.y
+                  : ctx.parsed.x;
+                return ` ${ctx.dataset.label}: ${val}${yUnit}`;
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            grid: { color: c.grid, drawBorder: false },
+            ticks: { color: c.muted, font: { family: 'Inter', size: 11 } }
+          },
+          y: {
+            grid: { color: c.grid, drawBorder: false },
+            ticks: {
+              color: c.muted,
+              font: { family: 'Inter', size: 11 },
+              callback: (v) => `${v}${yUnit}`
+            }
+          }
+        },
+        ...extra
+      };
+    }
+
+    function buildAllCharts() {
+      if (typeof Chart === 'undefined') return;
+      Object.values(charts).forEach((ch) => ch && ch.destroy());
+      const c = getThemeColors();
+      const ch = t().charts;
+
+      // 1. Token Volume Growth: 2024-2025 vs 2025-2026
+      charts.c1 = new Chart(document.getElementById('soaiChart1'), {
+        type: 'line',
+        data: {
+          labels: ch.monthsShort,
+          datasets: [
+            {
+              label: ch.c1Ds1,
+              data: [0.37, 0.53, 0.89, 1.42, 1.88, 2.29, 2.23, 2.84, 3.33, 4.42, 4.03, 5.22],
+              borderColor: '#94a3b8',
+              backgroundColor: 'rgba(148, 163, 184, 0.12)',
+              borderWidth: 2,
+              borderDash: [5, 4],
+              pointRadius: 3,
+              tension: 0.35,
+              fill: true
+            },
+            {
+              label: ch.c1Ds2,
+              data: [5.30, 7.06, 11.63, 19.42, 21.01, 25.22, 36.73, 44.76, 80.19, 120.64, 158.04, 207.62],
+              borderColor: '#4f46e5',
+              backgroundColor: 'rgba(79, 70, 229, 0.14)',
+              borderWidth: 3,
+              pointRadius: 4,
+              pointHoverRadius: 6,
+              tension: 0.35,
+              fill: true
+            }
+          ]
+        },
+        options: commonOptions(ch.unitTrln)
+      });
+
+      // 2. AI Agents vs Humans
+      charts.c2 = new Chart(document.getElementById('soaiChart2'), {
+        type: 'line',
+        data: {
+          labels: ch.monthsYear,
+          datasets: [
+            {
+              label: ch.c2Ds1,
+              data: [1.01, 1.76, 5.32, 11.05, 11.53, 13.58, 23.49, 29.18, 58.56, 91.69, 118.40, 162.10],
+              borderColor: '#7c3aed',
+              backgroundColor: 'rgba(124, 58, 237, 0.14)',
+              borderWidth: 3,
+              pointRadius: 3.5,
+              tension: 0.35,
+              fill: true
+            },
+            {
+              label: ch.c2Ds2,
+              data: [2.80, 3.30, 3.96, 5.09, 5.57, 6.54, 7.26, 8.37, 10.41, 14.31, 18.84, 22.34],
+              borderColor: '#0ea5e9',
+              backgroundColor: 'transparent',
+              borderWidth: 2.2,
+              pointRadius: 3,
+              tension: 0.35
+            },
+            {
+              label: ch.c2Ds3,
+              data: [1.42, 1.92, 2.23, 3.12, 3.69, 4.84, 5.62, 6.61, 10.63, 13.28, 19.72, 22.28],
+              borderColor: '#f59e0b',
+              backgroundColor: 'transparent',
+              borderWidth: 2,
+              borderDash: [4, 4],
+              pointRadius: 2.5,
+              tension: 0.35
+            }
+          ]
+        },
+        options: commonOptions(ch.unitTrln)
+      });
+
+      // 3. Prompt Caching (Dec 2025 vs Nov 2026)
+      charts.c3 = new Chart(document.getElementById('soaiChart3'), {
+        type: 'bar',
+        data: {
+          labels: ch.c3Labels,
+          datasets: [
+            {
+              label: ch.c3Ds1,
+              data: [55, 41, 20],
+              backgroundColor: isDark() ? '#475569' : '#cbd5e1',
+              borderRadius: 8,
+              barPercentage: 0.65
+            },
+            {
+              label: ch.c3Ds2,
+              data: [92, 72, 27],
+              backgroundColor: '#10b981',
+              borderRadius: 8,
+              barPercentage: 0.65
+            }
+          ]
+        },
+        options: commonOptions('%', {
+          scales: {
+            x: { grid: { display: false }, ticks: { color: c.text, font: { family: 'Inter', size: 12, weight: '600' } } },
+            y: {
+              max: 100,
+              grid: { color: c.grid },
+              ticks: { color: c.muted, callback: (v) => v + '%' }
+            }
+          }
+        })
+      });
+
+      // 4. Open-Weight vs Closed Models
+      renderChart4();
+
+      // 5. Top Open-Weight Labs
+      charts.c5 = new Chart(document.getElementById('soaiChart5'), {
+        type: 'bar',
+        data: {
+          labels: [
+            'DeepSeek',
+            'Z.ai (GLM)',
+            'NVIDIA (Nemotron)',
+            'Xiaomi (MiMo)',
+            'MiniMax',
+            'Moonshot AI (Kimi)',
+            'Tencent (Hunyuan)',
+            'Qwen',
+            'OpenAI (gpt-oss)',
+            'Google (Gemma)'
+          ],
+          datasets: [
+            {
+              label: ch.c5Ds1,
+              data: [46.1, 16.5, 7.6, 5.9, 5.6, 4.1, 2.9, 2.3, 1.8, 1.4],
+              backgroundColor: '#06b6d4',
+              borderRadius: 5
+            },
+            {
+              label: ch.c5Ds2,
+              data: [31.3, 30.6, 0.5, 1.5, 2.5, 20.8, 1.3, 5.3, 1.7, 2.0],
+              backgroundColor: '#6366f1',
+              borderRadius: 5
+            }
+          ]
+        },
+        options: {
+          ...commonOptions('%'),
+          indexAxis: 'y',
+          scales: {
+            x: {
+              grid: { color: c.grid },
+              ticks: { color: c.muted, callback: (v) => v + '%' }
+            },
+            y: {
+              grid: { display: false },
+              ticks: { color: c.text, font: { family: 'Inter', size: 11, weight: '500' } }
+            }
+          }
+        }
+      });
+
+      // 6. Closed Frontier Models Race
+      charts.c6 = new Chart(document.getElementById('soaiChart6'), {
+        type: 'bar',
+        data: {
+          labels: ch.months2026,
+          datasets: [
+            {
+              label: 'Anthropic',
+              data: [56, 59, 59, 63, 66, 68, 63, 55, 40, 52, 46],
+              backgroundColor: '#e05a36',
+              borderRadius: 3
+            },
+            {
+              label: 'OpenAI',
+              data: [13, 14, 15, 15, 18, 18, 20, 24, 39, 27, 27],
+              backgroundColor: '#10a37f',
+              borderRadius: 3
+            },
+            {
+              label: 'Google',
+              data: [27, 23, 22, 19, 14, 12, 13, 16, 17, 17, 24],
+              backgroundColor: '#3b82f6',
+              borderRadius: 3
+            },
+            {
+              label: 'xAI',
+              data: [4, 4, 4, 3, 2, 2, 4, 5, 4, 4, 3],
+              backgroundColor: '#64748b',
+              borderRadius: 3
+            }
+          ]
+        },
+        options: {
+          ...commonOptions('%'),
+          scales: {
+            x: { stacked: true, grid: { display: false }, ticks: { color: c.muted } },
+            y: {
+              stacked: true,
+              max: 100,
+              grid: { color: c.grid },
+              ticks: { color: c.muted, callback: (v) => v + '%' }
+            }
+          }
+        }
+      });
+
+      // 7A. Average Price Drop per 1M Tokens
+      charts.c7a = new Chart(document.getElementById('soaiChart7a'), {
+        type: 'line',
+        data: {
+          labels: ch.monthsJanNov,
+          datasets: [
+            {
+              label: ch.c7aDs1,
+              data: [0.88, 0.74, 0.68, 0.65, 0.63, 0.61, 0.52, 0.34, 0.27, 0.19, 0.14],
+              borderColor: '#10b981',
+              backgroundColor: 'rgba(16, 185, 129, 0.14)',
+              borderWidth: 3,
+              pointRadius: 4,
+              tension: 0.3,
+              fill: true
+            }
+          ]
+        },
+        options: {
+          ...commonOptions(''),
+          plugins: {
+            ...commonOptions('').plugins,
+            tooltip: {
+              ...commonOptions('').plugins.tooltip,
+              callbacks: {
+                label: (ctx) => ch.c7aTooltip(ctx.parsed.y)
+              }
+            }
+          },
+          scales: {
+            x: { grid: { color: c.grid }, ticks: { color: c.muted } },
+            y: {
+              min: 0,
+              max: 1.0,
+              grid: { color: c.grid },
+              ticks: { color: c.muted, callback: (v) => '$' + v.toFixed(2) }
+            }
+          }
+        }
+      });
+
+      // 7B. Price Drop Factors
+      charts.c7b = new Chart(document.getElementById('soaiChart7b'), {
+        type: 'bar',
+        data: {
+          labels: ch.c7bLabels,
+          datasets: [
+            {
+              label: ch.c7bDs1,
+              data: [33, 28, 16, 4, 3],
+              backgroundColor: ['#10b981', '#06b6d4', '#6366f1', '#94a3b8', '#f59e0b'],
+              borderRadius: 6,
+              barPercentage: 0.65
+            }
+          ]
+        },
+        options: {
+          ...commonOptions(ch.unitPp),
+          indexAxis: 'y',
+          plugins: {
+            ...commonOptions(ch.unitPp).plugins,
+            legend: { display: false }
+          },
+          scales: {
+            x: {
+              max: 38,
+              grid: { color: c.grid },
+              ticks: { color: c.muted, callback: (v) => v + ch.unitPp }
+            },
+            y: {
+              grid: { display: false },
+              ticks: { color: c.text, font: { family: 'Inter', size: 11, weight: '500' } }
+            }
+          }
+        }
+      });
+
+      // 8. Model Freshness
+      charts.c8 = new Chart(document.getElementById('soaiChart8'), {
+        type: 'bar',
+        data: {
+          labels: ch.c8Labels,
+          datasets: [
+            {
+              label: ch.c8Ds1,
+              data: [52, 84],
+              backgroundColor: '#4f46e5',
+              borderRadius: 4
+            },
+            {
+              label: ch.c8Ds2,
+              data: [29, 10],
+              backgroundColor: '#38bdf8',
+              borderRadius: 4
+            },
+            {
+              label: ch.c8Ds3,
+              data: [19, 6],
+              backgroundColor: isDark() ? '#475569' : '#cbd5e1',
+              borderRadius: 4
+            }
+          ]
+        },
+        options: {
+          ...commonOptions('%'),
+          indexAxis: 'y',
+          scales: {
+            x: {
+              stacked: true,
+              max: 100,
+              grid: { color: c.grid },
+              ticks: { color: c.muted, callback: (v) => v + '%' }
+            },
+            y: {
+              stacked: true,
+              grid: { display: false },
+              ticks: { color: c.text, font: { family: 'Inter', size: 12, weight: '600' } }
+            }
+          }
+        }
+      });
+    }
+
+    function renderChart4() {
+      if (typeof Chart === 'undefined') return;
+      if (charts.c4) charts.c4.destroy();
+      const c = getThemeColors();
+      const ch = t().charts;
+      const isTokens = owMode === 'tokens';
+
+      const owData = isTokens
+        ? [38.7, 38.6, 48.6, 41.7, 45.8, 50.2, 56.8, 67.0, 66.2, 66.3, 70.1, 74.6]
+        : [9.8, 9.1, 11.8, 11.0, 13.1, 14.1, 16.1, 21.1, 27.6, 26.8, 27.4, 29.4];
+
+      const closedData = isTokens
+        ? [61.3, 61.4, 51.4, 58.3, 54.2, 49.8, 43.2, 33.0, 33.8, 33.7, 29.9, 25.4]
+        : [90.2, 90.9, 88.2, 89.0, 86.9, 85.9, 83.9, 78.9, 72.4, 73.2, 72.6, 70.6];
+
+      charts.c4 = new Chart(document.getElementById('soaiChart4'), {
+        type: 'line',
+        data: {
+          labels: ch.monthsYear,
+          datasets: [
+            {
+              label: ch.c4Ds1,
+              data: owData,
+              borderColor: '#06b6d4',
+              backgroundColor: 'rgba(6, 182, 212, 0.25)',
+              borderWidth: 2.5,
+              pointRadius: 3,
+              tension: 0.3,
+              fill: true
+            },
+            {
+              label: ch.c4Ds2,
+              data: closedData,
+              borderColor: '#f97316',
+              backgroundColor: 'rgba(249, 115, 22, 0.16)',
+              borderWidth: 2.5,
+              pointRadius: 3,
+              tension: 0.3,
+              fill: true
+            }
+          ]
+        },
+        options: {
+          ...commonOptions('%'),
+          scales: {
+            x: { grid: { color: c.grid }, ticks: { color: c.muted } },
+            y: {
+              stacked: true,
+              min: 0,
+              max: 100,
+              grid: { color: c.grid },
+              ticks: { color: c.muted, callback: (v) => v + '%' }
+            }
+          }
+        }
+      });
+    }
+
+    // Tab switching for Chart 4
+    const tabOwTokens = document.getElementById('tabOwTokens');
+    const tabOwSpend = document.getElementById('tabOwSpend');
+    const chart4Sub = document.getElementById('chart4Sub');
+
+    function setActiveTab(activeBtn, inactiveBtn) {
+      activeBtn.className = 'px-3 py-1 rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-xs transition cursor-pointer';
+      inactiveBtn.className = 'px-3 py-1 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition cursor-pointer';
+    }
+
+    function updateChart4Sub() {
+      const dict = t();
+      chart4Sub.textContent = owMode === 'tokens' ? dict.c4SubTokens : dict.c4SubSpend;
+    }
+
+    tabOwTokens.addEventListener('click', () => {
+      if (owMode === 'tokens') return;
+      owMode = 'tokens';
+      setActiveTab(tabOwTokens, tabOwSpend);
+      updateChart4Sub();
+      renderChart4();
+    });
+
+    tabOwSpend.addEventListener('click', () => {
+      if (owMode === 'spend') return;
+      owMode = 'spend';
+      setActiveTab(tabOwSpend, tabOwTokens);
+      updateChart4Sub();
+      renderChart4();
+    });
+
+    // Light / Dark theme toggle (scoped to #stateOfAi2026App)
+    const themeToggle = document.getElementById('themeToggle');
+    const themeLabel = document.getElementById('themeLabel');
+
+    function updateThemeLabel() {
+      const dict = t();
+      themeLabel.textContent = isDark() ? dict.themeLight : dict.themeDark;
+    }
+
+    themeToggle.addEventListener('click', () => {
+      appRoot.classList.toggle('dark');
+      localStorage.setItem(THEME_KEY, isDark() ? 'dark' : 'light');
+      updateThemeLabel();
+      buildAllCharts();
+    });
+
+    // Built-in RU / EN language switcher
+    const langRuBtn = document.getElementById('langRu');
+    const langEnBtn = document.getElementById('langEn');
+
+    function updateLangButtons() {
+      const activeCls = 'min-h-[36px] px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-xs transition cursor-pointer';
+      const inactiveCls = 'min-h-[36px] px-2.5 py-1.5 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition cursor-pointer';
+      const isRu = currentLang === 'ru';
+      langRuBtn.className = isRu ? activeCls : inactiveCls;
+      langEnBtn.className = isRu ? inactiveCls : activeCls;
+      langRuBtn.setAttribute('aria-pressed', String(isRu));
+      langEnBtn.setAttribute('aria-pressed', String(!isRu));
+    }
+
+    function applyLanguage(lang, rebuildCharts = true) {
+      currentLang = lang === 'en' ? 'en' : 'ru';
+      localStorage.setItem(LANG_KEY, currentLang);
+
+      const dict = t();
+
+      appRoot.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.textContent = dict[key];
+      });
+
+      appRoot.querySelectorAll('[data-i18n-html]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-html');
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+
+      appRoot.querySelectorAll('[data-i18n-aria]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-aria');
+        if (dict[key] !== undefined) el.setAttribute('aria-label', dict[key]);
+      });
+
+      updateChart4Sub();
+      updateThemeLabel();
+      updateLangButtons();
+      if (rebuildCharts) buildAllCharts();
+    }
+
+    langRuBtn.addEventListener('click', () => {
+      if (currentLang !== 'ru') applyLanguage('ru');
+    });
+
+    langEnBtn.addEventListener('click', () => {
+      if (currentLang !== 'en') applyLanguage('en');
+    });
+
+    // Google Translate widget initialization
+    const resetGtBtn = document.getElementById('resetGoogleTranslate');
+
+    function syncGoogleResetButton() {
+      const hasCookie = /(?:^|;\s*)googtrans=\/[^;]+/.test(document.cookie);
+      const combo = document.querySelector('#google_translate_element .goog-te-combo');
+      const hasSelection = combo && combo.value !== '';
+      resetGtBtn.classList.toggle('hidden', !(hasCookie || hasSelection));
+    }
+
+    resetGtBtn.addEventListener('click', () => {
+      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+      if (location.hostname) {
+        document.cookie = `googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=.${location.hostname};`;
+      }
+      location.reload();
+    });
+
+    window.googleTranslateElementInit = function () {
+      if (typeof google === 'undefined' || !google.translate) return;
+      new google.translate.TranslateElement(
+        {
+          pageLanguage: pageDefaultLang,
+          autoDisplay: false
+        },
+        'google_translate_element'
+      );
+      setTimeout(() => {
+        const combo = document.querySelector('#google_translate_element .goog-te-combo');
+        if (combo) {
+          combo.addEventListener('change', syncGoogleResetButton);
+        }
+        syncGoogleResetButton();
+      }, 600);
+    };
+
+    function init() {
+      applyLanguage(currentLang, true);
+      syncGoogleResetButton();
+    }
+
+    if (document.readyState === 'loading') {
+      window.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" defer></script>
+
+      
+    </div>
+    <footer class="article-footer" data-c="falsestate-of-ai-2026.html">
+      <a data-url="https://safiullin.dev/2026/12/09/ru/state-of-ai-2026/" data-id="cuidRjJdQclB7On7FI6V4lnyn" data-title="State of AI 2026: Интерактивный аналитический дашборд OpenRouter" class="article-share-link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke" style="margin-right: 5px;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><polyline points="16 6 12 2 8 6"></polyline><line x1="12" y1="2" x2="12" y2="15"></line></svg>Поделиться</a>
+      
+      
+  
+  <ul class="article-tag-list" itemprop="keywords">
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/tools/" rel="tag">tools</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/useful/" rel="tag">useful</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/ai/" rel="tag">ai</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/analytics/" rel="tag">analytics</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/openrouter/" rel="tag">openrouter</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/charts/" rel="tag">charts</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/data/" rel="tag">data</a>
+      </li>
+    
+  </ul>
+
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+  
+    <a href="/2026/12/09/state-of-ai-2026/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">Предыдущий</strong>
+      <div class="article-nav-title">State of AI 2026: Interactive OpenRouter Analytics Dashboard</div>
+    </a>
+  
+</nav>
+
+
+  
+</article>
+</section>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+        &copy; 2026 <a href="https://safiullin.com" rel="external nofollow noreferrer" target="_blank">Albert Safiullin</a><br>
+        Telegram-канал: <a href="https://telegram.me/safiullin_ai_dev" rel="external nofollow noreferrer" target="_blank">@safiullin_ai_dev</a><br>
+      Создано с помощью <a href="https://hexo.io/" rel="external nofollow noreferrer" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    
+<nav id="mobile-nav">
+  
+    <a href="/ru/" class="mobile-nav-link">Home</a>
+  
+    <a href="/ru/archives" class="mobile-nav-link">Archives</a>
+  
+  
+    <div style="border-top: 1px solid rgba(255,255,255,0.1); margin: 15px 0 10px; padding: 15px 20px 5px; color: #888; font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Languages</div>
+    <div style="display: flex; flex-wrap: wrap; gap: 6px; padding: 0 20px 20px;">
+      
+        <a href="/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">EN</a>
+      
+        <a href="/ru/" class="mobile-lang-btn active" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #fff; background: rgba(255,255,255,0.22); border-radius: 4px; text-decoration: none;">RU</a>
+      
+        <a href="/es/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">ES</a>
+      
+        <a href="/zh-cn/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">ZH-CN</a>
+      
+        <a href="/hi/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">HI</a>
+      
+        <a href="/th/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">TH</a>
+      
+        <a href="/fr/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">FR</a>
+      
+        <a href="/pt/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">PT</a>
+      
+        <a href="/ar/" class="mobile-lang-btn" style="display: inline-block; padding: 6px 10px; font-size: 12px; font-weight: 600; color: #aaa; background: rgba(255,255,255,0.06); border-radius: 4px; text-decoration: none;">AR</a>
+      
+    </div>
+  
+</nav>
+    <button id="scroll-to-top" class="scroll-to-top-btn" type="button" aria-label="Scroll to top">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke" style="width: 20px; height: 20px;"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    
+  
+<script src="/js/lightbox.js"></script>
+
+    
+
+      <script
+        src="/js/script.js?v=1796811537896"></script>
+
+      
+  </div>
+</body>
+</html>

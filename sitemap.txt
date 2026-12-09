@@ -1,3 +1,5 @@
+https://safiullin.dev/2026/12/09/ru/state-of-ai-2026/
+https://safiullin.dev/2026/12/09/state-of-ai-2026/
 https://safiullin.dev/2026/11/17/ru/english-grammar-test-online/
 https://safiullin.dev/2026/11/17/english-grammar-test-online/
 https://safiullin.dev/data/en-test/catalog.json
@@ -332,3 +334,7 @@ https://safiullin.dev/tags/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B5/
 https://safiullin.dev/tags/english/
 https://safiullin.dev/tags/grammar/
 https://safiullin.dev/tags/test/
+https://safiullin.dev/tags/analytics/
+https://safiullin.dev/tags/openrouter/
+https://safiullin.dev/tags/charts/
+https://safiullin.dev/tags/data/

@@ -83,7 +83,7 @@
 <link rel="shortcut icon" href="/favicon.ico">
 
 
-<link rel="stylesheet" href="/css/style.css?v=1795871213991">
+<link rel="stylesheet" href="/css/style.css?v=1796811537896">
 <link rel="preload" as="image" href="/css/images/banner.jpg" fetchpriority="high">
 
 
@@ -255,6 +255,76 @@
 
       <div class="outer">
         <section id="main" class="">
+  
+    <article id="post-ru/how-i-built-a-live-web-editor-for-rendercv" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/2026/07/15/ru/how-i-built-a-live-web-editor-for-rendercv/" class="article-date">
+  <time class="dt-published" datetime="2026-07-15T14:05:00.000Z" itemprop="datePublished">2026-07-15</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h2 itemprop="name">
+      <a class="p-name article-title" href="/2026/07/15/ru/how-i-built-a-live-web-editor-for-rendercv/">Как я создал веб-редактор реального времени для RenderCV с помощью Gemini<span class="lang-tag" style="font-size: 0.8em; opacity: 0.7;"> - RU VERSION</span></a>
+    </h2>
+  
+
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <h2 id="Резюме-как-код-Элегантность-RenderCV"><a href="#Резюме-как-код-Элегантность-RenderCV" class="headerlink" title="Резюме как код: Элегантность RenderCV"></a>Резюме как код: Элегантность RenderCV</h2><p>Если вы инженер или ученый, написание резюме в MS Word — это кошмар с форматированием, а кастомные шаблоны LaTeX часто слишком сложны в поддержке.</p>
+<p>Недавно я наткнулся на отличный Python-проект под названием <strong><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/rendercv/rendercv">RenderCV</a></strong>. Он позволяет писать содержимое вашего резюме в чистом, структурированном файле YAML и генерирует красиво отформатированный PDF с идеальной типографикой, используя под капотом <strong>Typst</strong>. Он относится к резюме как к коду, а значит, вы можете использовать контроль версий, фокусироваться только на контенте и доверить инструменту настройку полей, выравнивания и стиля.</p>
+<p>Однако RenderCV изначально разрабатывался как CLI-инструмент. Каждый раз при внесении изменений нужно запускать <code>rendercv render John_Doe_CV.yaml</code>, проверять результат и открывать PDF.</p>
+<p>Я хотел исправить это, добавив <strong>веб-редактор реального времени</strong> — локальное веб-приложение на FastAPI с редактором Monaco, живым предпросмотром PDF, мгновенной валидацией схемы и интерактивным переключением разделов.</p>
+<p>С помощью <strong>Gemini</strong> я успешно создал и интегрировал этот веб-интерфейс прямо в RenderCV! Вот как мы это сделали.</p>
+        
+          <p class="article-more-link">
+            <a href="/2026/07/15/ru/how-i-built-a-live-web-editor-for-rendercv/#more" aria-label="Read More: Как я создал веб-редактор реального времени для RenderCV с помощью Gemini">Read More</a>
+          </p>
+        
+      
+    </div>
+    <footer class="article-footer" data-c="NaN">
+      <a data-url="https://safiullin.dev/2026/07/15/ru/how-i-built-a-live-web-editor-for-rendercv/" data-id="cuidylsNeVVHW_fnhqMTnaq4e" data-title="Как я создал веб-редактор реального времени для RenderCV с помощью Gemini" class="article-share-link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke" style="margin-right: 5px;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><polyline points="16 6 12 2 8 6"></polyline><line x1="12" y1="2" x2="12" y2="15"></line></svg>Поделиться</a>
+      
+      
+  
+  <ul class="article-tag-list" itemprop="keywords">
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/web-app/" rel="tag">web-app</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/open-source/" rel="tag">open-source</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/python/" rel="tag">python</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/resume/" rel="tag">resume</a>
+      </li>
+    
+      <li class="article-tag-list-item">
+        <a class="article-tag-list-link" href="/ru/tags/ai/" rel="tag">ai</a>
+      </li>
+    
+  </ul>
+
+    </footer>
+  </div>
+  
+</article>
+
   
     <article id="post-ru/i-built-resume-builder" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
   <div class="article-meta">
@@ -799,63 +869,11 @@
 </article>
 
   
-    <article id="post-ru/pure-reader" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2021/06/20/ru/pure-reader/" class="article-date">
-  <time class="dt-published" datetime="2021-06-20T11:18:55.000Z" itemprop="datePublished">2021-06-20</time>
-</a>
-    
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h2 itemprop="name">
-      <a class="p-name article-title" href="/2021/06/20/ru/pure-reader/">Удобная читалка (epub)<span class="lang-tag" style="font-size: 0.8em; opacity: 0.7;"> - RU VERSION</span></a>
-    </h2>
-  
-
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://read.safiullin.dev/">Ссылка на веб-приложение</a></p>
-<p>Читайте книги прямо в браузере.<br>Система очень удобно запоминает книгу и страницу, на которой вы остановились.</p>
-
-
-      
-    </div>
-    <footer class="article-footer" data-c="NaN">
-      <a data-url="https://safiullin.dev/2021/06/20/ru/pure-reader/" data-id="cuid2g5XbyUTJtxuJyGJOTiYX" data-title="Удобная читалка (epub)" class="article-share-link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="svg-icon icon-stroke" style="margin-right: 5px;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><polyline points="16 6 12 2 8 6"></polyline><line x1="12" y1="2" x2="12" y2="15"></line></svg>Поделиться</a>
-      
-      
-  
-  <ul class="article-tag-list" itemprop="keywords">
-    
-      <li class="article-tag-list-item">
-        <a class="article-tag-list-link" href="/ru/tags/web-app/" rel="tag">web app</a>
-      </li>
-    
-      <li class="article-tag-list-item">
-        <a class="article-tag-list-link" href="/ru/tags/reading/" rel="tag">reading</a>
-      </li>
-    
-  </ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-  
 
 
   <nav id="page-nav">
     
-    <a class="extend prev" rel="prev" href="/ru/">&laquo; Назад</a><a class="page-number" href="/ru/">1</a><span class="page-number current">2</span>
+    <a class="extend prev" rel="prev" href="/ru/">&laquo; Назад</a><a class="page-number" href="/ru/">1</a><span class="page-number current">2</span><a class="page-number" href="/ru/page/3/">3</a><a class="extend next" rel="next" href="/ru/page/3/">Вперед &raquo;</a>
   </nav>
 
 </section>
@@ -878,9 +896,9 @@
       
         <a href="/ru/tags/games/" style="font-size: 10.00px;">games</a>
       
-        <a href="/ru/tags/web-app/" style="font-size: 18.33px;">web app</a>
+        <a href="/ru/tags/web-app/" style="font-size: 17.14px;">web app</a>
       
-        <a href="/ru/tags/bot/" style="font-size: 15.00px;">bot</a>
+        <a href="/ru/tags/bot/" style="font-size: 14.29px;">bot</a>
       
         <a href="/ru/tags/mobile/" style="font-size: 10.00px;">mobile</a>
       
@@ -892,29 +910,29 @@
       
         <a href="/ru/tags/location/" style="font-size: 10.00px;">location</a>
       
-        <a href="/ru/tags/open-source/" style="font-size: 13.33px;">open-source</a>
+        <a href="/ru/tags/open-source/" style="font-size: 12.86px;">open-source</a>
       
         <a href="/ru/tags/python/" style="font-size: 10.00px;">python</a>
       
         <a href="/ru/tags/resume/" style="font-size: 10.00px;">resume</a>
       
-        <a href="/ru/tags/ai/" style="font-size: 11.67px;">ai</a>
+        <a href="/ru/tags/ai/" style="font-size: 12.86px;">ai</a>
       
         <a href="/ru/tags/pdf/" style="font-size: 10.00px;">pdf</a>
       
-        <a href="/ru/tags/education/" style="font-size: 11.67px;">education</a>
+        <a href="/ru/tags/education/" style="font-size: 11.43px;">education</a>
       
-        <a href="/ru/tags/project/" style="font-size: 11.67px;">project</a>
+        <a href="/ru/tags/project/" style="font-size: 11.43px;">project</a>
       
         <a href="/ru/tags/game/" style="font-size: 10.00px;">game</a>
       
         <a href="/ru/tags/tools/" style="font-size: 20.00px;">tools</a>
       
-        <a href="/ru/tags/productivity/" style="font-size: 13.33px;">productivity</a>
+        <a href="/ru/tags/productivity/" style="font-size: 12.86px;">productivity</a>
       
-        <a href="/ru/tags/telegram-bot/" style="font-size: 11.67px;">telegram-bot</a>
+        <a href="/ru/tags/telegram-bot/" style="font-size: 11.43px;">telegram-bot</a>
       
-        <a href="/ru/tags/reading/" style="font-size: 11.67px;">reading</a>
+        <a href="/ru/tags/reading/" style="font-size: 11.43px;">reading</a>
       
         <a href="/ru/tags/learning/" style="font-size: 10.00px;">learning</a>
       
@@ -922,9 +940,9 @@
       
         <a href="/ru/tags/pwa/" style="font-size: 10.00px;">pwa</a>
       
-        <a href="/ru/tags/video/" style="font-size: 13.33px;">video</a>
+        <a href="/ru/tags/video/" style="font-size: 12.86px;">video</a>
       
-        <a href="/ru/tags/useful/" style="font-size: 16.67px;">useful</a>
+        <a href="/ru/tags/useful/" style="font-size: 17.14px;">useful</a>
       
         <a href="/ru/tags/merge/" style="font-size: 10.00px;">merge</a>
       
@@ -946,7 +964,7 @@
       
         <a href="/ru/tags/cut/" style="font-size: 10.00px;">cut</a>
       
-        <a href="/ru/tags/trim/" style="font-size: 11.67px;">trim</a>
+        <a href="/ru/tags/trim/" style="font-size: 11.43px;">trim</a>
       
         <a href="/ru/tags/notes/" style="font-size: 10.00px;">notes</a>
       
@@ -993,6 +1011,14 @@
         <a href="/ru/tags/grammar/" style="font-size: 10.00px;">grammar</a>
       
         <a href="/ru/tags/test/" style="font-size: 10.00px;">test</a>
+      
+        <a href="/ru/tags/analytics/" style="font-size: 10.00px;">analytics</a>
+      
+        <a href="/ru/tags/openrouter/" style="font-size: 10.00px;">openrouter</a>
+      
+        <a href="/ru/tags/charts/" style="font-size: 10.00px;">charts</a>
+      
+        <a href="/ru/tags/data/" style="font-size: 10.00px;">data</a>
       
     </div>
   </div>
@@ -1054,6 +1080,11 @@
         
           <li class="archive-list-item">
             <a class="archive-list-link" href="/ru/archives/2026/11/">ноябрь 2026</a>
+            
+          </li>
+        
+          <li class="archive-list-item">
+            <a class="archive-list-link" href="/ru/archives/2026/12/">декабрь 2026</a>
             
           </li>
         
@@ -1156,7 +1187,7 @@
     
 
       <script
-        src="/js/script.js?v=1795871213991"></script>
+        src="/js/script.js?v=1796811537896"></script>
 
       
   </div>
