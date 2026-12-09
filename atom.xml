@@ -10,7 +10,7 @@
   <rights>All rights reserved 2026, Albert Safiullin</rights>
   <subtitle>Albert Safiullin`s Blog Apps, Games, Bots</subtitle>
   <title>Safiullin.dev Videcode. Ai. Life. Tools</title>
-  <updated>2026-12-09T11:16:17.874Z</updated>
+  <updated>2026-12-09T11:25:06.196Z</updated>
   <entry>
     <author>
       <name>Albert Safiullin</name>
@@ -24,7 +24,7 @@
     <category term="srt" scheme="https://safiullin.dev/tags/srt/"/>
     <category term="vtt" scheme="https://safiullin.dev/tags/vtt/"/>
     <content>
-      <![CDATA[<p>Проверяйте качество озвучки и дубляжа прямо в браузере без загрузки файлов на сервер. Загрузите аудио оригинала и перевода вместе с субтитрами <code>.srt</code> или <code>.vtt</code>, чтобы сравнивать каждую реплику бок о бок и мгновенно переключаться между дорожками.</p><span id="more"></span><h3 id="Основные-возможности"><a href="#Основные-возможности" class="headerlink" title="Основные возможности"></a>Основные возможности</h3><ul><li><strong>100% локально и приватно</strong>: Аудиодорожки и субтитры обрабатываются только на вашем устройстве.</li><li><strong>Автовыравнивание реплик</strong>: Сопоставление субтитров <code>.srt</code> &#x2F; <code>.vtt</code> на двух языках по индексу или ближайшему таймкоду.</li><li><strong>Мгновенное A&#x2F;B-сравнение</strong>: Прослушивайте оригинал, перевод или обе дорожки подряд (<code>Ориг → Перевод</code>) с настройкой скорости (<code>0.75x</code>–<code>1.5x</code>) и запаса в конце реплики.</li><li><strong>Отметки и фильтрация</strong>: Помечайте фразы как <strong>«ОК»</strong> или <strong>«Поправить»</strong>, ищите по тексту и фильтруйте непроверенные реплики — прогресс сохраняется в <code>localStorage</code>.</li><li><strong>Горячие клавиши</strong>: <code>← / →</code> для перелистывания страниц по 10 фраз и <code>Esc</code> для мгновенной остановки звука.</li></ul><blockquote><p>💡 Нужно сначала извлечь аудио из видео? Попробуйте <a href="/2026/09/05/extract-audio-from-video-file-online/">Извлечь аудио из видео онлайн</a>, а для склейки готовой озвучки с видео — <a href="/2026/09/16/merge-audio-and-video-file-online/">Объединить аудио и видео онлайн</a>.</p></blockquote>]]>
+      <![CDATA[<p>Проверяйте качество озвучки и дубляжа прямо в браузере без загрузки файлов на сервер. Загрузите аудио оригинала и перевода вместе с субтитрами <code>.srt</code> или <code>.vtt</code>, чтобы сравнивать каждую реплику бок о бок и мгновенно переключаться между дорожками.</p><span id="more"></span><h3 id="Основные-возможности"><a href="#Основные-возможности" class="headerlink" title="Основные возможности"></a>Основные возможности</h3><ul><li><strong>100% локально и приватно</strong>: Аудиодорожки и субтитры обрабатываются только на вашем устройстве.</li><li><strong>Автовыравнивание реплик</strong>: Сопоставление субтитров <code>.srt</code> &#x2F; <code>.vtt</code> на двух языках по индексу или ближайшему таймкоду.</li><li><strong>Мгновенное A&#x2F;B-сравнение</strong>: Прослушивайте оригинал, перевод или обе дорожки подряд (<code>Ориг → Перевод</code>) с настройкой скорости (<code>0.75x</code>–<code>1.5x</code>) и запаса в конце реплики.</li><li><strong>Отметки, комментарии и экспорт правок</strong>: Помечайте фразы как <strong>«ОК»</strong> или <strong>«Поправить»</strong>, добавляйте заметки к замечаниям, собирайте все правки в один список и сохраняйте только замечания в <code>.txt</code> — прогресс сохраняется в <code>localStorage</code>.</li><li><strong>Горячие клавиши</strong>: <code>← / →</code> для перелистывания страниц по 10 фраз и <code>Esc</code> для мгновенной остановки звука.</li></ul><blockquote><p>💡 Нужно сначала извлечь аудио из видео? Попробуйте <a href="/2026/09/05/extract-audio-from-video-file-online/">Извлечь аудио из видео онлайн</a>, а для склейки готовой озвучки с видео — <a href="/2026/09/16/merge-audio-and-video-file-online/">Объединить аудио и видео онлайн</a>.</p></blockquote>]]>
     </content>
     <id>https://safiullin.dev/2026/12/09/ru/dubbing-review-online/</id>
     <link href="https://safiullin.dev/2026/12/09/ru/dubbing-review-online/"/>
@@ -34,7 +34,7 @@
       <![CDATA[<p>Проверяйте качество озвучки и дубляжа прямо в браузере без загрузки файлов на сервер. Загрузите аудио оригинала и перевода вместе с субтитрами <code>.srt</code> или <code>.vtt</code>, чтобы сравнивать каждую реплику бок о бок и мгновенно переключаться между дорожками.</p>]]>
     </summary>
     <title>Ревью озвучки онлайн — сравнение оригинала и перевода по субтитрам</title>
-    <updated>2026-12-09T11:16:17.874Z</updated>
+    <updated>2026-12-09T11:25:06.196Z</updated>
   </entry>
   <entry>
     <author>
@@ -49,7 +49,7 @@
     <category term="srt" scheme="https://safiullin.dev/tags/srt/"/>
     <category term="vtt" scheme="https://safiullin.dev/tags/vtt/"/>
     <content>
-      <![CDATA[<p>Review and QA voiceover or AI dubbing tracks 100% locally in your browser — no server uploads, complete privacy, and instant A&#x2F;B playback. Load the original and translated audio tracks along with <code>.srt</code> or <code>.vtt</code> subtitles to compare every cue side by side.</p><span id="more"></span><h3 id="Key-Features"><a href="#Key-Features" class="headerlink" title="Key Features"></a>Key Features</h3><ul><li><strong>100% Client-Side &amp; Private</strong>: Your audio files and subtitle scripts never leave your device.</li><li><strong>Side-by-Side Alignment</strong>: Automatically aligns original and translated <code>.srt</code> &#x2F; <code>.vtt</code> cues by index or nearest timestamp.</li><li><strong>Instant A&#x2F;B Playback</strong>: Play the original phrase, the dubbed phrase, or chain them back-to-back (<code>Orig → Dub</code>) with adjustable playback speed (<code>0.75x</code>–<code>1.5x</code>) and tail padding.</li><li><strong>QA Marking &amp; Filtering</strong>: Mark each cue as <strong>OK</strong> or <strong>Fix</strong>, search across both languages, and filter by status — all saved automatically in <code>localStorage</code>.</li><li><strong>Keyboard Shortcuts</strong>: Use <code>← / →</code> to flip through pages (10 cues per page) and <code>Esc</code> to stop playback immediately.</li></ul><blockquote><p>💡 Need to extract audio from a video first? Try our <a href="/2026/09/05/extract-audio-from-video-file-online/">Extract Audio from Video Online</a> tool, or combine your finished dub with video using <a href="/2026/09/16/merge-audio-and-video-file-online/">Merge Audio and Video Online</a>.</p></blockquote>]]>
+      <![CDATA[<p>Review and QA voiceover or AI dubbing tracks 100% locally in your browser — no server uploads, complete privacy, and instant A&#x2F;B playback. Load the original and translated audio tracks along with <code>.srt</code> or <code>.vtt</code> subtitles to compare every cue side by side.</p><span id="more"></span><h3 id="Key-Features"><a href="#Key-Features" class="headerlink" title="Key Features"></a>Key Features</h3><ul><li><strong>100% Client-Side &amp; Private</strong>: Your audio files and subtitle scripts never leave your device.</li><li><strong>Side-by-Side Alignment</strong>: Automatically aligns original and translated <code>.srt</code> &#x2F; <code>.vtt</code> cues by index or nearest timestamp.</li><li><strong>Instant A&#x2F;B Playback</strong>: Play the original phrase, the dubbed phrase, or chain them back-to-back (<code>Orig → Dub</code>) with adjustable playback speed (<code>0.75x</code>–<code>1.5x</code>) and tail padding.</li><li><strong>QA Marking &amp; Fix Export</strong>: Mark each cue as <strong>OK</strong> or <strong>Fix</strong>, add optional fix notes, search&#x2F;filter by status, collect all marked fixes, and save only the remarks to a <code>.txt</code> file — all saved automatically in <code>localStorage</code>.</li><li><strong>Keyboard Shortcuts</strong>: Use <code>← / →</code> to flip through pages (10 cues per page) and <code>Esc</code> to stop playback immediately.</li></ul><blockquote><p>💡 Need to extract audio from a video first? Try our <a href="/2026/09/05/extract-audio-from-video-file-online/">Extract Audio from Video Online</a> tool, or combine your finished dub with video using <a href="/2026/09/16/merge-audio-and-video-file-online/">Merge Audio and Video Online</a>.</p></blockquote>]]>
     </content>
     <id>https://safiullin.dev/2026/12/09/dubbing-review-online/</id>
     <link href="https://safiullin.dev/2026/12/09/dubbing-review-online/"/>
@@ -61,7 +61,7 @@
     <title>
       <![CDATA[Online Dubbing & Voiceover Review Tool — Compare Original and Translation]]>
     </title>
-    <updated>2026-12-09T11:16:17.867Z</updated>
+    <updated>2026-12-09T11:25:06.200Z</updated>
   </entry>
   <entry>
     <author>

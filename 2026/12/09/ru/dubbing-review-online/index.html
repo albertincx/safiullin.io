@@ -47,7 +47,7 @@
 <meta property="og:description" content="Проверяйте качество озвучки и дубляжа прямо в браузере без загрузки файлов на сервер. Загрузите аудио оригинала и перевода вместе с субтитрами .srt...">
 <meta property="og:locale" content="ru_RU">
 <meta property="article:published_time" content="2026-12-09T11:16:17.874Z">
-<meta property="article:modified_time" content="2026-12-09T11:16:17.874Z">
+<meta property="article:modified_time" content="2026-12-09T11:25:06.196Z">
 <meta property="article:author" content="Albert Safiullin">
 <meta property="article:tag" content="audio">
 <meta property="article:tag" content="dubbing">
@@ -65,7 +65,7 @@
 <link rel="shortcut icon" href="/favicon.ico">
 
 
-<link rel="stylesheet" href="/css/style.css?v=1796815023213">
+<link rel="stylesheet" href="/css/style.css?v=1796817602917">
 <link rel="preload" as="image" href="/css/images/banner.jpg" fetchpriority="high">
 
 
@@ -100,7 +100,7 @@
   "@type": "BlogPosting",
   "headline": "Ревью озвучки онлайн — сравнение оригинала и перевода по субтитрам",
   "datePublished": "2026-12-09T11:16:17.874Z",
-  "dateModified": "2026-12-09T11:16:17.874Z",
+  "dateModified": "2026-12-09T11:25:06.196Z",
   "author": {
     "@type": "Person",
     "name": "Albert Safiullin"
@@ -281,7 +281,7 @@
 <li><strong>100% локально и приватно</strong>: Аудиодорожки и субтитры обрабатываются только на вашем устройстве.</li>
 <li><strong>Автовыравнивание реплик</strong>: Сопоставление субтитров <code>.srt</code> &#x2F; <code>.vtt</code> на двух языках по индексу или ближайшему таймкоду.</li>
 <li><strong>Мгновенное A&#x2F;B-сравнение</strong>: Прослушивайте оригинал, перевод или обе дорожки подряд (<code>Ориг → Перевод</code>) с настройкой скорости (<code>0.75x</code>–<code>1.5x</code>) и запаса в конце реплики.</li>
-<li><strong>Отметки и фильтрация</strong>: Помечайте фразы как <strong>«ОК»</strong> или <strong>«Поправить»</strong>, ищите по тексту и фильтруйте непроверенные реплики — прогресс сохраняется в <code>localStorage</code>.</li>
+<li><strong>Отметки, комментарии и экспорт правок</strong>: Помечайте фразы как <strong>«ОК»</strong> или <strong>«Поправить»</strong>, добавляйте заметки к замечаниям, собирайте все правки в один список и сохраняйте только замечания в <code>.txt</code> — прогресс сохраняется в <code>localStorage</code>.</li>
 <li><strong>Горячие клавиши</strong>: <code>← / →</code> для перелистывания страниц по 10 фраз и <code>Esc</code> для мгновенной остановки звука.</li>
 </ul>
 <blockquote>
@@ -760,6 +760,207 @@
     color: var(--muted);
     margin-top: 8px;
   }
+
+  #dubReviewApp .dr-fix-note-wrap {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(245, 158, 11, 0.35);
+  }
+
+  #dubReviewApp .dr-fix-note-input {
+    width: 100%;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid rgba(245, 158, 11, 0.45);
+    border-radius: 8px;
+    padding: 7px 10px;
+    min-height: 36px;
+    font-size: 0.86rem;
+  }
+
+  #dubReviewApp .dr-fix-note-input:focus {
+    outline: none;
+    border-color: var(--warn);
+    box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+  }
+
+  #dubReviewApp .dr-fixes-panel {
+    margin-top: 18px;
+    margin-bottom: 0;
+    border-color: var(--border);
+  }
+
+  #dubReviewApp .dr-fixes-panel.has-fixes {
+    border-color: rgba(245, 158, 11, 0.55);
+  }
+
+  #dubReviewApp .dr-fixes-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  #dubReviewApp .dr-fixes-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #dubReviewApp .dr-fixes-count {
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: rgba(245, 158, 11, 0.18);
+    color: #fcd34d;
+  }
+
+  #dubReviewApp .dr-fixes-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #dubReviewApp .dr-btn-warn {
+    background: rgba(245, 158, 11, 0.18);
+    border-color: rgba(245, 158, 11, 0.55);
+    color: #fcd34d;
+  }
+
+  #dubReviewApp .dr-btn-warn:hover:not(:disabled) {
+    background: rgba(245, 158, 11, 0.3);
+    border-color: var(--warn);
+  }
+
+  #dubReviewApp .dr-fixes-output-wrap {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #dubReviewApp .dr-fixes-output-wrap[hidden] {
+    display: none;
+  }
+
+  #dubReviewApp .dr-fixes-output {
+    min-height: 180px;
+    line-height: 1.45;
+  }
+
+  #dubReviewApp .dr-fixes-output-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  #dubReviewApp .dr-fixes-hint {
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+
+  #dubReviewApp .dr-btn[hidden] {
+    display: none;
+  }
+
+  #dubReviewApp .dr-srt-file-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #dubReviewApp .dr-srt-file-row input[type="file"] {
+    flex: 1 1 140px;
+    min-width: 0;
+  }
+
+  #dubReviewApp .dr-srt-file-row .dr-btn {
+    flex-shrink: 0;
+  }
+
+  #dubReviewApp dialog.dr-modal {
+    width: min(860px, 94vw);
+    max-width: 94vw;
+    max-height: 88vh;
+    padding: 0;
+    margin: auto;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    overflow: hidden;
+  }
+
+  #dubReviewApp dialog.dr-modal[open] {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #dubReviewApp dialog.dr-modal::backdrop {
+    background: rgba(2, 6, 23, 0.72);
+    backdrop-filter: blur(4px);
+  }
+
+  #dubReviewApp .dr-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface-2);
+  }
+
+  #dubReviewApp .dr-modal-title {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  #dubReviewApp .dr-modal-body {
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+
+  #dubReviewApp .dr-modal-textarea {
+    width: 100%;
+    flex: 1 1 auto;
+    min-height: 320px;
+    height: 52vh;
+    resize: vertical;
+    font-size: 0.84rem;
+    line-height: 1.5;
+  }
+
+  #dubReviewApp .dr-modal-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 18px;
+    border-top: 1px solid var(--border);
+    background: var(--surface-2);
+  }
+
+  #dubReviewApp .dr-modal-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
 </style>
 
 <div id="dubReviewApp">
@@ -800,7 +1001,10 @@
             <span data-dr-i18n="origSrtLabel">📝 Субтитры оригинала (.srt / .vtt)</span>
             <span id="drOrigSrtBadge" class="dr-badge">Пусто</span>
           </label>
-          <input id="drOrigSrtInput" type="file" accept=".srt,.vtt,.txt">
+          <div class="dr-srt-file-row">
+            <input id="drOrigSrtInput" type="file" accept=".srt,.vtt,.txt">
+            <button id="drEditOrigSrtBtn" class="dr-btn dr-btn-sm dr-btn-orig" type="button" data-dr-i18n="editSrtBtn" hidden>✏️ Редактировать</button>
+          </div>
           <details>
             <summary data-dr-i18n="origSrtSummary">Показать / вставить текст субтитров оригинала</summary>
             <textarea id="drOrigSrtText" placeholder="Вставьте SRT/VTT оригинала или загрузите файл выше..."></textarea>
@@ -812,7 +1016,10 @@
             <span data-dr-i18n="dubSrtLabel">🌐 Субтитры перевода (.srt / .vtt)</span>
             <span id="drDubSrtBadge" class="dr-badge">Пусто</span>
           </label>
-          <input id="drDubSrtInput" type="file" accept=".srt,.vtt,.txt">
+          <div class="dr-srt-file-row">
+            <input id="drDubSrtInput" type="file" accept=".srt,.vtt,.txt">
+            <button id="drEditDubSrtBtn" class="dr-btn dr-btn-sm dr-btn-dub" type="button" data-dr-i18n="editSrtBtn" hidden>✏️ Редактировать</button>
+          </div>
           <details>
             <summary data-dr-i18n="dubSrtSummary">Показать / вставить текст субтитров перевода</summary>
             <textarea id="drDubSrtText" placeholder="Вставьте SRT/VTT перевода или загрузите файл выше..."></textarea>
@@ -854,7 +1061,44 @@
       <div class="dr-empty-state" data-dr-i18n-html="emptyInitial">Нажмите <b>«👁️ Показать»</b>, чтобы отобразить фразы по 10 на страницу.</div>
     </div>
     <div id="drBottomPagination" class="dr-pagination" hidden></div>
+
+    <section id="drFixesPanel" class="dr-panel dr-fixes-panel" aria-label="Fixes export" hidden>
+      <div class="dr-fixes-bar">
+        <div class="dr-fixes-title">
+          <span data-dr-i18n="fixesPanelTitle">⚠️ Отмеченные замечания</span>
+          <span id="drFixesCountBadge" class="dr-fixes-count">0</span>
+        </div>
+        <div class="dr-fixes-actions">
+          <button id="drCollectFixesBtn" class="dr-btn dr-btn-warn" type="button" data-dr-i18n="collectFixesBtn">📋 Собрать все фиксы</button>
+          <button id="drDownloadFixesBtn" class="dr-btn dr-btn-primary dr-btn-sm" type="button" data-dr-i18n="downloadFixesBtn">💾 Сохранить как .txt</button>
+        </div>
+      </div>
+      <div id="drFixesOutputWrap" class="dr-fixes-output-wrap" hidden>
+        <textarea id="drFixesOutput" class="dr-fixes-output" readonly></textarea>
+        <div class="dr-fixes-output-footer">
+          <span id="drFixesHint" class="dr-fixes-hint"></span>
+          <button id="drCopyFixesBtn" class="dr-btn dr-btn-sm" type="button" data-dr-i18n="copyFixesBtn">📋 Копировать</button>
+        </div>
+      </div>
+    </section>
   </div>
+
+  <dialog id="drSrtModal" class="dr-modal" aria-labelledby="drSrtModalTitle">
+    <div class="dr-modal-header">
+      <h3 id="drSrtModalTitle" class="dr-modal-title">✏️ Редактировать субтитры</h3>
+      <button id="drSrtModalCloseBtn" class="dr-btn dr-btn-sm" type="button" aria-label="Close">✕</button>
+    </div>
+    <div class="dr-modal-body">
+      <textarea id="drSrtModalTextarea" class="dr-modal-textarea" spellcheck="false"></textarea>
+    </div>
+    <div class="dr-modal-footer">
+      <span id="drSrtModalInfo" class="dr-fixes-hint"></span>
+      <div class="dr-modal-actions">
+        <button id="drSrtModalCancelBtn" class="dr-btn dr-btn-sm" type="button" data-dr-i18n="modalCancelBtn">Отмена</button>
+        <button id="drSrtModalApplyBtn" class="dr-btn dr-btn-primary dr-btn-sm" type="button" data-dr-i18n="modalApplyBtn">✅ Применить</button>
+      </div>
+    </div>
+  </dialog>
 </div>
 
 <script>
@@ -864,6 +1108,7 @@
 
   const PAGE_SIZE = 10;
   const REVIEW_STORAGE_KEY = "dub_review_online_marks_v1";
+  const NOTES_STORAGE_KEY = "dub_review_online_notes_v1";
   const LANG_STORAGE_KEY = "dub_review_online_lang_v1";
 
   const i18n = {
@@ -911,7 +1156,24 @@
       noDubText: "(нет текста перевода для этой реплики)",
       secSuffix: "с",
       cuesCount: (n) => `${n} фраз`,
-      stats: (s, e, t, p, tp, ok, fix) => `Показано ${s}–${e} из ${t} фраз (Стр. ${p} / ${tp}) · ✅ ${ok} · ⚠️ ${fix}`
+      stats: (s, e, t, p, tp, ok, fix) => `Показано ${s}–${e} из ${t} фраз (Стр. ${p} / ${tp}) · ✅ ${ok} · ⚠️ ${fix}`,
+      fixNotePlaceholder: "💬 Комментарий к правке (необязательно)...",
+      fixesPanelTitle: "⚠️ Отмеченные замечания",
+      collectFixesBtn: "📋 Собрать все фиксы",
+      downloadFixesBtn: "💾 Сохранить как .txt",
+      copyFixesBtn: "📋 Копировать",
+      copiedFixesBtn: "✅ Скопировано",
+      noFixesAlert: "Нет реплик, отмеченных как «⚠️ Поправить».",
+      fixesOrigPrefix: "Оригинал:",
+      fixesDubPrefix: "Перевод:",
+      fixesNotePrefix: "Замечание:",
+      fixesCollectedHint: (n) => `Собрано замечаний: ${n}`,
+      editSrtBtn: "✏️ Редактировать",
+      modalTitleOrig: "📝 Редактировать субтитры оригинала",
+      modalTitleDub: "🌐 Редактировать субтитры перевода",
+      modalCancelBtn: "Отмена",
+      modalApplyBtn: "✅ Применить",
+      modalCuesInfo: (n) => `Распознано реплик: ${n}`
     },
     en: {
       title: "🔍 Dubbing Review — Original & Translation",
@@ -957,7 +1219,24 @@
       noDubText: "(no translated text for this cue)",
       secSuffix: "s",
       cuesCount: (n) => `${n} cues`,
-      stats: (s, e, t, p, tp, ok, fix) => `Showing ${s}–${e} of ${t} cues (Page ${p} / ${tp}) · ✅ ${ok} · ⚠️ ${fix}`
+      stats: (s, e, t, p, tp, ok, fix) => `Showing ${s}–${e} of ${t} cues (Page ${p} / ${tp}) · ✅ ${ok} · ⚠️ ${fix}`,
+      fixNotePlaceholder: "💬 Fix note / comment (optional)...",
+      fixesPanelTitle: "⚠️ Marked Fixes",
+      collectFixesBtn: "📋 Collect all fixes",
+      downloadFixesBtn: "💾 Save as .txt",
+      copyFixesBtn: "📋 Copy",
+      copiedFixesBtn: "✅ Copied",
+      noFixesAlert: "No cues are marked as \"⚠️ Fix\" yet.",
+      fixesOrigPrefix: "Original:",
+      fixesDubPrefix: "Translation:",
+      fixesNotePrefix: "Note:",
+      fixesCollectedHint: (n) => `Collected fixes: ${n}`,
+      editSrtBtn: "✏️ Edit",
+      modalTitleOrig: "📝 Edit Original Subtitles",
+      modalTitleDub: "🌐 Edit Translated Subtitles",
+      modalCancelBtn: "Cancel",
+      modalApplyBtn: "✅ Apply",
+      modalCuesInfo: (n) => `Parsed cues: ${n}`
     }
   };
 
@@ -980,6 +1259,16 @@
   const dubSrtText = document.getElementById("drDubSrtText");
   const origSrtBadge = document.getElementById("drOrigSrtBadge");
   const dubSrtBadge = document.getElementById("drDubSrtBadge");
+  const editOrigSrtBtn = document.getElementById("drEditOrigSrtBtn");
+  const editDubSrtBtn = document.getElementById("drEditDubSrtBtn");
+
+  const srtModal = document.getElementById("drSrtModal");
+  const srtModalTitle = document.getElementById("drSrtModalTitle");
+  const srtModalTextarea = document.getElementById("drSrtModalTextarea");
+  const srtModalInfo = document.getElementById("drSrtModalInfo");
+  const srtModalCloseBtn = document.getElementById("drSrtModalCloseBtn");
+  const srtModalCancelBtn = document.getElementById("drSrtModalCancelBtn");
+  const srtModalApplyBtn = document.getElementById("drSrtModalApplyBtn");
 
   const showBtn = document.getElementById("drShowBtn");
   const stopAllBtn = document.getElementById("drStopAllBtn");
@@ -993,15 +1282,27 @@
   const phraseList = document.getElementById("drPhraseList");
   const topPagination = document.getElementById("drTopPagination");
   const bottomPagination = document.getElementById("drBottomPagination");
+  const fixesPanel = document.getElementById("drFixesPanel");
+  const fixesCountBadge = document.getElementById("drFixesCountBadge");
+  const collectFixesBtn = document.getElementById("drCollectFixesBtn");
+  const downloadFixesBtn = document.getElementById("drDownloadFixesBtn");
+  const fixesOutputWrap = document.getElementById("drFixesOutputWrap");
+  const fixesOutput = document.getElementById("drFixesOutput");
+  const fixesHint = document.getElementById("drFixesHint");
+  const copyFixesBtn = document.getElementById("drCopyFixesBtn");
 
   let allItems = [];
   let filteredItems = [];
   let currentPage = 1;
   let activePlay = null;
   let marks = {};
+  let notes = {};
   let origBlobUrl = null;
   let dubBlobUrl = null;
   let hasRendered = false;
+  let origSrtFileName = "";
+  let dubSrtFileName = "";
+  let editingSrtTarget = null;
 
   try {
     marks = JSON.parse(localStorage.getItem(REVIEW_STORAGE_KEY) || "{}") || {};
@@ -1009,10 +1310,89 @@
     marks = {};
   }
 
+  try {
+    notes = JSON.parse(localStorage.getItem(NOTES_STORAGE_KEY) || "{}") || {};
+  } catch (_) {
+    notes = {};
+  }
+
   function saveMarks() {
     try {
       localStorage.setItem(REVIEW_STORAGE_KEY, JSON.stringify(marks));
     } catch (_) {}
+  }
+
+  function saveNotes() {
+    try {
+      localStorage.setItem(NOTES_STORAGE_KEY, JSON.stringify(notes));
+    } catch (_) {}
+  }
+
+  function getFixItems() {
+    return allItems.filter(item => marks[item.num] === "fix");
+  }
+
+  function buildFixesText() {
+    const dict = t();
+    const fixItems = getFixItems();
+    return fixItems.map(item => {
+      const lines = [`#${item.num} [${formatTime(item.dubStart)} --> ${formatTime(item.dubEnd)}]`];
+      if (item.origText) lines.push(`${dict.fixesOrigPrefix} ${item.origText.replace(/\n+/g, " ")}`);
+      if (item.dubText) lines.push(`${dict.fixesDubPrefix} ${item.dubText.replace(/\n+/g, " ")}`);
+      const note = (notes[item.num] || "").trim();
+      if (note) lines.push(`${dict.fixesNotePrefix} ${note}`);
+      return lines.join("\n");
+    }).join("\n\n");
+  }
+
+  function updateFixesPanel() {
+    const fixItems = getFixItems();
+    const count = fixItems.length;
+    fixesPanel.hidden = !(hasRendered && allItems.length > 0);
+    fixesPanel.classList.toggle("has-fixes", count > 0);
+    fixesCountBadge.textContent = String(count);
+    collectFixesBtn.disabled = count === 0;
+    downloadFixesBtn.disabled = count === 0;
+
+    if (!fixesOutputWrap.hidden) {
+      if (count === 0) {
+        fixesOutputWrap.hidden = true;
+        fixesOutput.value = "";
+      } else {
+        fixesOutput.value = buildFixesText();
+        fixesHint.textContent = t().fixesCollectedHint(count);
+      }
+    }
+  }
+
+  function collectAllFixes() {
+    const fixItems = getFixItems();
+    if (!fixItems.length) {
+      alert(t().noFixesAlert);
+      return;
+    }
+    fixesOutput.value = buildFixesText();
+    fixesHint.textContent = t().fixesCollectedHint(fixItems.length);
+    fixesOutputWrap.hidden = false;
+    fixesPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
+  function downloadFixesTxt() {
+    const fixItems = getFixItems();
+    if (!fixItems.length) {
+      alert(t().noFixesAlert);
+      return;
+    }
+    const text = buildFixesText() + "\n";
+    const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "dubbing-fixes.txt";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
   function applyLanguage() {
@@ -1335,6 +1715,7 @@
     stopPlayback();
     buildPaginationEl(topPagination);
     buildPaginationEl(bottomPagination);
+    updateFixesPanel();
     phraseList.innerHTML = "";
     const dict = t();
 
@@ -1442,6 +1823,26 @@
 
       body.append(origBox, dubBox);
       card.append(head, body);
+
+      if (st === "fix") {
+        const noteWrap = document.createElement("div");
+        noteWrap.className = "dr-fix-note-wrap";
+        const noteInput = document.createElement("input");
+        noteInput.type = "text";
+        noteInput.className = "dr-fix-note-input";
+        noteInput.placeholder = dict.fixNotePlaceholder;
+        noteInput.value = notes[item.num] || "";
+        noteInput.addEventListener("input", () => {
+          notes[item.num] = noteInput.value;
+          saveNotes();
+          if (!fixesOutputWrap.hidden) {
+            fixesOutput.value = buildFixesText();
+          }
+        });
+        noteWrap.appendChild(noteInput);
+        card.appendChild(noteWrap);
+      }
+
       phraseList.appendChild(card);
     }
   }
@@ -1451,12 +1852,75 @@
     el.classList.toggle("loaded", Boolean(loaded));
   }
 
+  function syncEditButtons() {
+    editOrigSrtBtn.hidden = !origSrtText.value.trim();
+    editDubSrtBtn.hidden = !dubSrtText.value.trim();
+  }
+
+  function updateModalCuesInfo() {
+    const n = parseSrtOrVtt(srtModalTextarea.value).length;
+    srtModalInfo.textContent = t().modalCuesInfo(n);
+  }
+
+  function openSrtModal(target) {
+    editingSrtTarget = target;
+    const dict = t();
+    srtModalTitle.textContent = target === "orig" ? dict.modalTitleOrig : dict.modalTitleDub;
+    srtModalTextarea.value = target === "orig" ? origSrtText.value : dubSrtText.value;
+    updateModalCuesInfo();
+    if (typeof srtModal.showModal === "function") {
+      srtModal.showModal();
+    } else {
+      srtModal.setAttribute("open", "");
+    }
+    srtModalTextarea.focus();
+  }
+
+  function closeSrtModal() {
+    if (typeof srtModal.close === "function") {
+      srtModal.close();
+    } else {
+      srtModal.removeAttribute("open");
+    }
+    editingSrtTarget = null;
+  }
+
+  function applySrtModalChanges() {
+    if (!editingSrtTarget) return;
+    const dict = t();
+    const newVal = srtModalTextarea.value;
+    const count = parseSrtOrVtt(newVal).length;
+    if (editingSrtTarget === "orig") {
+      origSrtText.value = newVal;
+      const badgeText = origSrtFileName
+        ? `${origSrtFileName} (${count})`
+        : (count ? dict.cuesCount(count) : dict.empty);
+      setBadge(origSrtBadge, badgeText, count > 0);
+    } else {
+      dubSrtText.value = newVal;
+      const badgeText = dubSrtFileName
+        ? `${dubSrtFileName} (${count})`
+        : (count ? dict.cuesCount(count) : dict.empty);
+      setBadge(dubSrtBadge, badgeText, count > 0);
+    }
+    syncEditButtons();
+    closeSrtModal();
+
+    if (hasRendered) {
+      const origCues = parseSrtOrVtt(origSrtText.value);
+      const dubCues = parseSrtOrVtt(dubSrtText.value);
+      allItems = alignCues(origCues, dubCues);
+      applyFilterAndRender(false);
+    }
+  }
+
   function loadAndShow() {
     const dict = t();
     const origCues = parseSrtOrVtt(origSrtText.value);
     const dubCues = parseSrtOrVtt(dubSrtText.value);
-    setBadge(origSrtBadge, origCues.length ? dict.cuesCount(origCues.length) : dict.empty, origCues.length > 0);
-    setBadge(dubSrtBadge, dubCues.length ? dict.cuesCount(dubCues.length) : dict.empty, dubCues.length > 0);
+    setBadge(origSrtBadge, origSrtFileName ? `${origSrtFileName} (${origCues.length})` : (origCues.length ? dict.cuesCount(origCues.length) : dict.empty), origCues.length > 0);
+    setBadge(dubSrtBadge, dubSrtFileName ? `${dubSrtFileName} (${dubCues.length})` : (dubCues.length ? dict.cuesCount(dubCues.length) : dict.empty), dubCues.length > 0);
+    syncEditButtons();
     allItems = alignCues(origCues, dubCues);
     applyFilterAndRender(true);
   }
@@ -1484,23 +1948,59 @@
   origSrtInput.addEventListener("change", async () => {
     const f = origSrtInput.files && origSrtInput.files[0];
     if (!f) return;
+    origSrtFileName = f.name;
     origSrtText.value = await f.text();
     const n = parseSrtOrVtt(origSrtText.value).length;
     setBadge(origSrtBadge, `${f.name} (${n})`, n > 0);
+    syncEditButtons();
   });
 
   dubSrtInput.addEventListener("change", async () => {
     const f = dubSrtInput.files && dubSrtInput.files[0];
     if (!f) return;
+    dubSrtFileName = f.name;
     dubSrtText.value = await f.text();
     const n = parseSrtOrVtt(dubSrtText.value).length;
     setBadge(dubSrtBadge, `${f.name} (${n})`, n > 0);
+    syncEditButtons();
+  });
+
+  origSrtText.addEventListener("input", syncEditButtons);
+  dubSrtText.addEventListener("input", syncEditButtons);
+
+  editOrigSrtBtn.addEventListener("click", () => openSrtModal("orig"));
+  editDubSrtBtn.addEventListener("click", () => openSrtModal("dub"));
+  srtModalCloseBtn.addEventListener("click", closeSrtModal);
+  srtModalCancelBtn.addEventListener("click", closeSrtModal);
+  srtModalApplyBtn.addEventListener("click", applySrtModalChanges);
+  srtModalTextarea.addEventListener("input", updateModalCuesInfo);
+  srtModalTextarea.addEventListener("keydown", (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key === "Enter") {
+      e.preventDefault();
+      applySrtModalChanges();
+    }
+  });
+  srtModal.addEventListener("click", (e) => {
+    if (e.target === srtModal) closeSrtModal();
   });
 
   showBtn.addEventListener("click", loadAndShow);
   stopAllBtn.addEventListener("click", stopPlayback);
   searchInput.addEventListener("input", () => applyFilterAndRender(true));
   filterSelect.addEventListener("change", () => applyFilterAndRender(true));
+  collectFixesBtn.addEventListener("click", collectAllFixes);
+  downloadFixesBtn.addEventListener("click", downloadFixesTxt);
+  copyFixesBtn.addEventListener("click", async () => {
+    if (!fixesOutput.value) return;
+    try {
+      await navigator.clipboard.writeText(fixesOutput.value);
+      copyFixesBtn.textContent = t().copiedFixesBtn;
+      setTimeout(() => { copyFixesBtn.textContent = t().copyFixesBtn; }, 1500);
+    } catch (_) {
+      fixesOutput.select();
+      document.execCommand("copy");
+    }
+  });
 
   langToggleBtn.addEventListener("click", () => {
     currentLang = currentLang === "ru" ? "en" : "ru";
@@ -1509,6 +2009,7 @@
   });
 
   document.addEventListener("keydown", (e) => {
+    if (srtModal.open) return;
     const tag = (e.target && e.target.tagName || "").toLowerCase();
     if (e.key === "Escape") {
       stopPlayback();
@@ -1649,7 +2150,7 @@
     
 
       <script
-        src="/js/script.js?v=1796815023213"></script>
+        src="/js/script.js?v=1796817602917"></script>
 
       
   </div>
