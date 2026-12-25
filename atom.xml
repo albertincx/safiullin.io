@@ -10,7 +10,82 @@
   <rights>All rights reserved 2026, Albert Safiullin</rights>
   <subtitle>Albert Safiullin`s Blog Apps, Games, Bots</subtitle>
   <title>Safiullin.dev Videcode. Ai. Life. Tools</title>
-  <updated>2026-12-09T11:25:06.196Z</updated>
+  <updated>2026-12-25T04:13:19.862Z</updated>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="web app" scheme="https://safiullin.dev/tags/web-app/"/>
+    <category term="ai" scheme="https://safiullin.dev/tags/ai/"/>
+    <category term="game" scheme="https://safiullin.dev/tags/game/"/>
+    <category term="boxing" scheme="https://safiullin.dev/tags/boxing/"/>
+    <category term="fitness" scheme="https://safiullin.dev/tags/fitness/"/>
+    <category term="webcam" scheme="https://safiullin.dev/tags/webcam/"/>
+    <category term="mediapipe" scheme="https://safiullin.dev/tags/mediapipe/"/>
+    <content>
+      <![CDATA[<p><strong>PunchCam (Ring Vision)</strong> is a full-body webcam shadowboxing arcade game powered by real-time 3D pose tracking right in your browser. No downloads, no VR headset, and no controllers required—just step in front of your camera and enter the ring.</p><span id="more"></span><p>Built with <strong>MediaPipe PoseLandmarker</strong> and <strong>Web Audio</strong>, PunchCam turns any laptop or desktop webcam into an interactive boxing workout and arcade bout:</p><ul><li><strong>Real-Time 3D Pose Tracking</strong>: Tracks your head, shoulders, elbows, and fists locally in the browser with zero video uploads.</li><li><strong>Full Boxing Mechanics</strong>:<ul><li><strong>Jab &#x2F; Cross</strong>: Punch straight toward the camera.</li><li><strong>Hook &#x2F; Uppercut</strong>: Throw fast lateral or upward arcs.</li><li><strong>Guard &amp; Slip</strong>: Raise both fists near your face to block (-80% damage) or slip your head left and right to dodge incoming strikes.</li></ul></li><li><strong>Quick Calibration &amp; Auto-Pause</strong>: Align your stance in seconds; the bout automatically pauses if you step out of frame and resumes when you return.</li><li><strong>Arcade Bouts &amp; Combos</strong>: Face off against AI opponent <em>Iron Viper</em>, chain combos, land headshots, and earn XP to level up.</li><li><strong>Global Top 20 Leaderboard</strong>: Optionally sign in with Google to save your high scores, track total punches, and climb the rankings.</li></ul><p>👉 <strong>Play now:</strong> <a href="https://punchcam.safiullin.dev/">https://punchcam.safiullin.dev/</a></p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/25/punchcam-webcam-pose-boxing/</id>
+    <link href="https://safiullin.dev/2026/12/25/punchcam-webcam-pose-boxing/"/>
+    <link href="https://safiullin.dev/images/covers/punchcam-webcam-pose-boxing.jpg" rel="enclosure"/>
+    <published>2026-12-25T11:15:00.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>PunchCam (Ring Vision)</strong> is a full-body webcam shadowboxing arcade game powered by real-time 3D pose tracking right in your browser. No downloads, no VR headset, and no controllers required—just step in front of your camera and enter the ring.</p>]]>
+    </summary>
+    <title>PunchCam (Ring Vision) – Webcam Pose Boxing Game in Your Browser</title>
+    <updated>2026-12-25T04:13:19.862Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="web app" scheme="https://safiullin.dev/tags/web-app/"/>
+    <category term="ai" scheme="https://safiullin.dev/tags/ai/"/>
+    <category term="game" scheme="https://safiullin.dev/tags/game/"/>
+    <category term="boxing" scheme="https://safiullin.dev/tags/boxing/"/>
+    <category term="fitness" scheme="https://safiullin.dev/tags/fitness/"/>
+    <category term="webcam" scheme="https://safiullin.dev/tags/webcam/"/>
+    <category term="mediapipe" scheme="https://safiullin.dev/tags/mediapipe/"/>
+    <content>
+      <![CDATA[<p><strong>PunchCam (Ring Vision)</strong> 是一款直接在浏览器中运行的全身摄像头体感拳击街机游戏，采用实时 3D 姿态追踪技术。无需下载安装，无需 VR 头显或手柄，只需站在摄像头前即可立刻进入拳击擂台。</p><span id="more"></span><p>基于 <strong>MediaPipe PoseLandmarker</strong> 和 <strong>Web Audio</strong> 构建，PunchCam 可将普通电脑摄像头变成互动拳击训练与对战体验：</p><ul><li><strong>实时 3D 姿态追踪</strong>：在浏览器本地实时追踪头部、双肩、手肘和拳头动作，视频画面不上传服务器，保护隐私。</li><li><strong>完整拳击动作机制</strong>：<ul><li><strong>刺拳 &#x2F; 直拳（Jab &#x2F; Cross）</strong>：朝向摄像头快速直拳出击。</li><li><strong>勾拳 &#x2F; 上勾拳（Hook &#x2F; Uppercut）</strong>：快速横向或向上挥拳连击。</li><li><strong>防守与闪避（Guard &amp; Slip）</strong>：双手举至面部附近格挡（减免 80% 伤害），或左右晃动头部躲避对手进攻。</li></ul></li><li><strong>快速校准与自动暂停</strong>：数秒完成站姿校准；如果离开摄像头画面，比赛会自动暂停，回到画面后自动继续。</li><li><strong>街机回合与连击系统</strong>：挑战 AI 对手 <em>Iron Viper</em>，打出连击、爆头得分并获取经验值升级。</li><li><strong>全球 Top 20 排行榜</strong>：支持可选 Google 登录，保存最高分与累计出拳数，与全球玩家同台竞技。</li></ul><p>👉 <strong>立即在线体验：</strong> <a href="https://punchcam.safiullin.dev/">https://punchcam.safiullin.dev/</a></p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/25/zh-cn/punchcam-webcam-pose-boxing/</id>
+    <link href="https://safiullin.dev/2026/12/25/zh-cn/punchcam-webcam-pose-boxing/"/>
+    <link href="https://safiullin.dev/images/covers/punchcam-webcam-pose-boxing.jpg" rel="enclosure"/>
+    <published>2026-12-25T11:15:00.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>PunchCam (Ring Vision)</strong> 是一款直接在浏览器中运行的全身摄像头体感拳击街机游戏，采用实时 3D 姿态追踪技术。无需下载安装，无需 VR 头显或手柄，只需站在摄像头前即可立刻进入拳击擂台。</p>]]>
+    </summary>
+    <title>PunchCam (Ring Vision) – 基于摄像头的浏览器 3D 体感拳击游戏</title>
+    <updated>2026-12-25T04:13:19.869Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="web app" scheme="https://safiullin.dev/tags/web-app/"/>
+    <category term="ai" scheme="https://safiullin.dev/tags/ai/"/>
+    <category term="game" scheme="https://safiullin.dev/tags/game/"/>
+    <category term="boxing" scheme="https://safiullin.dev/tags/boxing/"/>
+    <category term="fitness" scheme="https://safiullin.dev/tags/fitness/"/>
+    <category term="webcam" scheme="https://safiullin.dev/tags/webcam/"/>
+    <category term="mediapipe" scheme="https://safiullin.dev/tags/mediapipe/"/>
+    <content>
+      <![CDATA[<p><strong>PunchCam (Ring Vision)</strong> — это аркадная игра в бой с тенью через веб-камеру с 3D-отслеживанием позы в реальном времени прямо в браузере. Без установки программ, VR-шлемов и контроллеров — просто встаньте перед камерой и выходите на ринг.</p><span id="more"></span><p>Работающий на базе <strong>MediaPipe PoseLandmarker</strong> и <strong>Web Audio</strong>, PunchCam превращает обычную веб-камеру в интерактивную боксёрскую тренировку и аркадный поединок:</p><ul><li><strong>3D-трекинг позы в реальном времени</strong>: отслеживает голову, плечи, локти и кулаки локально в браузере без отправки видео на сервер.</li><li><strong>Полноценная механика бокса</strong>:<ul><li><strong>Джеб &#x2F; Кросс</strong>: прямые удары в сторону камеры.</li><li><strong>Хук &#x2F; Апперкот</strong>: быстрые боковые и восходящие удары.</li><li><strong>Блок и уклоны</strong>: держите кулаки у лица для защиты (-80% урона) или уклоняйтесь головой влево&#x2F;вправо от атак соперника.</li></ul></li><li><strong>Быстрая калибровка и автопауза</strong>: настройка стойки занимает пару секунд; если вы выйдете из кадра, бой автоматически встанет на паузу и продолжится при возвращении.</li><li><strong>Аркадные раунды и комбо</strong>: сражайтесь против ИИ-соперника <em>Iron Viper</em>, собирайте серии ударов, набирайте очки и повышайте уровень.</li><li><strong>Таблица лидеров (Топ 20)</strong>: по желанию войдите через Google, чтобы сохранить рекорд, учитывать общее количество ударов и соревноваться с другими игроками.</li></ul><p>👉 <strong>Попробовать онлайн:</strong> <a href="https://punchcam.safiullin.dev/">https://punchcam.safiullin.dev/</a></p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/25/ru/punchcam-webcam-pose-boxing/</id>
+    <link href="https://safiullin.dev/2026/12/25/ru/punchcam-webcam-pose-boxing/"/>
+    <link href="https://safiullin.dev/images/covers/punchcam-webcam-pose-boxing.jpg" rel="enclosure"/>
+    <published>2026-12-25T11:15:00.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>PunchCam (Ring Vision)</strong> — это аркадная игра в бой с тенью через веб-камеру с 3D-отслеживанием позы в реальном времени прямо в браузере. Без установки программ, VR-шлемов и контроллеров — просто встаньте перед камерой и выходите на ринг.</p>]]>
+    </summary>
+    <title>PunchCam (Ring Vision) – Бокс через веб-камеру с 3D-трекингом в браузере</title>
+    <updated>2026-12-25T04:13:19.866Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Albert Safiullin</name>
@@ -438,72 +513,5 @@
     </summary>
     <title>Merge Video Files Online Instantly without Server</title>
     <updated>2026-10-26T11:53:04.740Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="video" scheme="https://safiullin.dev/tags/video/"/>
-    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
-    <category term="split" scheme="https://safiullin.dev/tags/split/"/>
-    <category term="cut" scheme="https://safiullin.dev/tags/cut/"/>
-    <category term="trim" scheme="https://safiullin.dev/tags/trim/"/>
-    <content>
-      <![CDATA[<p>Разрезайте и обрезайте видео прямо в браузере — полностью локально, <strong>без загрузки на сервер и без бэкенда</strong>.</p><span id="more"></span><p>Инструмент работает на базе WebAssembly и FFmpeg прямо на вашем смартфоне или компьютере. Вырезайте нужные фрагменты, делите видео на части по 15, 30 или 60 секунд для историй WhatsApp, Instagram Stories, Reels или TikTok, либо делите на равные части. В режиме прямого копирования (Stream Copy) обработка занимает доли секунды без потери качества. Быстро, конфиденциально и оптимизировано для работы на мобильных устройствах!</p><blockquote><p>💡 Нужно объединить несколько видео в один файл вместо нарезки? Попробуйте наш локальный инструмент <a href="/2026/10/26/ru/merge-video-files-online/">Объединить видео онлайн (Video Merge)</a>.</p></blockquote>]]>
-    </content>
-    <id>https://safiullin.dev/2026/10/26/ru/split-video-file-online/</id>
-    <link href="https://safiullin.dev/2026/10/26/ru/split-video-file-online/"/>
-    <published>2026-10-26T03:47:52.601Z</published>
-    <summary>
-      <![CDATA[<p>Разрезайте и обрезайте видео прямо в браузере — полностью локально, <strong>без загрузки на сервер и без бэкенда</strong>.</p>]]>
-    </summary>
-    <title>Разрезать видео онлайн без сервера (Video Split)</title>
-    <updated>2026-10-26T04:43:44.988Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="video" scheme="https://safiullin.dev/tags/video/"/>
-    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
-    <category term="split" scheme="https://safiullin.dev/tags/split/"/>
-    <category term="cut" scheme="https://safiullin.dev/tags/cut/"/>
-    <category term="trim" scheme="https://safiullin.dev/tags/trim/"/>
-    <content>
-      <![CDATA[<p>Split, trim, and cut your video files instantly right inside your browser — completely client-side with <strong>no backend or server uploads required</strong>.</p><span id="more"></span><p>Powered by WebAssembly and FFmpeg, this tool processes files locally on your device in mere seconds. It supports all popular video formats (MP4, WebM, MOV, MKV, and more) and lets you trim single clips, divide long videos into 15s&#x2F;30s&#x2F;60s chunks for WhatsApp, Instagram Stories, TikTok, or YouTube Shorts, or split into equal parts. With zero-transcoding copy mode, your video stream is sliced losslessly at lightning speed without any degradation in quality. Safe, private, and works smoothly on both mobile phones and desktop computers!</p><blockquote><p>💡 Need to merge multiple videos together instead of splitting? Use our client-side <a href="/2026/10/26/merge-video-files-online/">Merge Video Files Online</a> tool.</p></blockquote>]]>
-    </content>
-    <id>https://safiullin.dev/2026/10/26/split-video-file-online/</id>
-    <link href="https://safiullin.dev/2026/10/26/split-video-file-online/"/>
-    <link href="https://safiullin.dev/images/covers/split-video-file-online.jpg" rel="enclosure"/>
-    <published>2026-10-26T03:47:26.019Z</published>
-    <summary>
-      <![CDATA[<p>Split, trim, and cut your video files instantly right inside your browser — completely client-side with <strong>no backend or server uploads required</strong>.</p>]]>
-    </summary>
-    <title>Split Video Online Instantly without Server</title>
-    <updated>2026-10-26T11:53:04.740Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="audio" scheme="https://safiullin.dev/tags/audio/"/>
-    <category term="video" scheme="https://safiullin.dev/tags/video/"/>
-    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
-    <category term="merge" scheme="https://safiullin.dev/tags/merge/"/>
-    <content>
-      <![CDATA[<p>Combine any video with a separate audio track into a single MP4 file instantly, right inside your browser — completely client-side with <strong>zero backend or server uploads required</strong>.</p><span id="more"></span><p>Often you have a clean video recording without sound (or with background noise) and a separate high-quality voiceover, music track, or podcast audio that you need to merge into a single MP4 video file. Opening a heavy video editor just to replace or attach an audio track is slow and often forces hours of video re-encoding, ruining the original visual quality.</p><p><strong>Instant Audio &amp; Video Muxer</strong> solves this by performing stream-copy multiplexing directly on your computer or phone using WebAssembly and FFmpeg:</p><ul><li><strong>Zero Video Re-encoding (Lossless &amp; Blazing Fast)</strong>: The video stream is copied bit-for-bit directly into the new MP4 container in milliseconds. There is zero compression degradation and zero quality loss.</li><li><strong>Automatic MP3 to M4A (AAC) Conversion</strong>: MP4 video containers standardly require AAC audio (<code>.m4a</code>) for smooth, universal playback. If you upload an <code>.mp3</code> audio track, the tool automatically detects it and suggests converting it on-the-fly to high-quality M4A (AAC 192 kbps) right on the frontend before muxing. You can also download the converted <code>.m4a</code> file independently!</li><li><strong>100% Client-Side &amp; Private</strong>: Your videos and audio files are never uploaded to any remote server or cloud. All processing happens entirely inside your local browser memory via FFmpeg WASM.</li><li><strong>Supports Popular Media Formats</strong>: Works seamlessly with MP4, MOV, WebM, and MKV video files, and M4A, AAC, MP3, WAV, and OGG audio tracks.</li><li><strong>Instant Preview &amp; Download</strong>: Watch your combined video right in the browser player and download it with a single click.</li></ul><p>Choose your video and audio track below to merge them instantly!</p>]]>
-    </content>
-    <id>https://safiullin.dev/2026/09/16/merge-audio-and-video-file-online/</id>
-    <link href="https://safiullin.dev/2026/09/16/merge-audio-and-video-file-online/"/>
-    <link href="https://safiullin.dev/images/covers/merge-audio-and-video-file-online.jpg" rel="enclosure"/>
-    <published>2026-09-16T08:27:18.724Z</published>
-    <summary>
-      <![CDATA[<p>Combine any video with a separate audio track into a single MP4 file instantly, right inside your browser — completely client-side with <strong>zero backend or server uploads required</strong>.</p>]]>
-    </summary>
-    <title>Merge Audio and Video Online to MP4 – Fast Client-Side Muxer</title>
-    <updated>2026-10-31T11:50:57.937Z</updated>
   </entry>
 </feed>

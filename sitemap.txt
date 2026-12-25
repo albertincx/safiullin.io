@@ -1,3 +1,6 @@
+https://safiullin.dev/2026/12/25/zh-cn/punchcam-webcam-pose-boxing/
+https://safiullin.dev/2026/12/25/ru/punchcam-webcam-pose-boxing/
+https://safiullin.dev/2026/12/25/punchcam-webcam-pose-boxing/
 https://safiullin.dev/2026/12/09/dubbing-review-online/
 https://safiullin.dev/2026/12/09/ru/dubbing-review-online/
 https://safiullin.dev/2026/12/09/ru/state-of-ai-2026/
@@ -345,3 +348,7 @@ https://safiullin.dev/tags/subtitles/
 https://safiullin.dev/tags/dubbing/
 https://safiullin.dev/tags/srt/
 https://safiullin.dev/tags/vtt/
+https://safiullin.dev/tags/boxing/
+https://safiullin.dev/tags/fitness/
+https://safiullin.dev/tags/webcam/
+https://safiullin.dev/tags/mediapipe/
