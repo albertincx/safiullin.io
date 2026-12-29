@@ -1,3 +1,6 @@
+https://safiullin.dev/2026/12/29/zh-cn/klip-minimalist-video-creator/
+https://safiullin.dev/2026/12/29/ru/klip-minimalist-video-creator/
+https://safiullin.dev/2026/12/29/klip-minimalist-video-creator/
 https://safiullin.dev/2026/12/25/zh-cn/punchcam-webcam-pose-boxing/
 https://safiullin.dev/2026/12/25/ru/punchcam-webcam-pose-boxing/
 https://safiullin.dev/2026/12/25/punchcam-webcam-pose-boxing/
@@ -352,3 +355,5 @@ https://safiullin.dev/tags/boxing/
 https://safiullin.dev/tags/fitness/
 https://safiullin.dev/tags/webcam/
 https://safiullin.dev/tags/mediapipe/
+https://safiullin.dev/tags/gif/
+https://safiullin.dev/tags/ffmpeg/

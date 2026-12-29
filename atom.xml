@@ -10,7 +10,84 @@
   <rights>All rights reserved 2026, Albert Safiullin</rights>
   <subtitle>Albert Safiullin`s Blog Apps, Games, Bots</subtitle>
   <title>Safiullin.dev Videcode. Ai. Life. Tools</title>
-  <updated>2026-12-25T04:13:19.862Z</updated>
+  <updated>2026-12-29T06:22:12.387Z</updated>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="web app" scheme="https://safiullin.dev/tags/web-app/"/>
+    <category term="editor" scheme="https://safiullin.dev/tags/editor/"/>
+    <category term="video" scheme="https://safiullin.dev/tags/video/"/>
+    <category term="subtitles" scheme="https://safiullin.dev/tags/subtitles/"/>
+    <category term="srt" scheme="https://safiullin.dev/tags/srt/"/>
+    <category term="gif" scheme="https://safiullin.dev/tags/gif/"/>
+    <category term="ffmpeg" scheme="https://safiullin.dev/tags/ffmpeg/"/>
+    <content>
+      <![CDATA[<p><strong>Klip</strong> is a fast, minimalist multi-track video creator that runs 100% locally in your browser. Cut clips, add overlays or screenshots, sync audio, style <code>.srt</code> captions, and export real MP4s or looping GIFs—with zero server uploads and no sign-up required.</p><span id="more"></span><p>Designed for quick social clips, demos, and short-form edits, Klip packs a clean studio workflow into a single browser tab:</p><ul><li><strong>Instant Aspect Ratios</strong>: Switch between <strong>9:16</strong> (Reels, Shorts, TikTok), <strong>1:1</strong> (Square), and <strong>16:9</strong> (YouTube &amp; widescreen) with one click.</li><li><strong>4-Track Multi-Track Timeline</strong>: Arrange <strong>Captions</strong>, <strong>Overlay &#x2F; Screenshots</strong> (supports pasting directly from clipboard with <code>Ctrl/Cmd+V</code>), <strong>Main Video&#x2F;GIF</strong>, and <strong>Audio</strong> (<code>MP3</code>, <code>WAV</code>, <code>M4A</code>, <code>OGG</code>) with timeline zoom, magnetic snapping, and full Undo&#x2F;Redo (<code>Ctrl/Cmd+Z</code>).</li><li><strong>Fast Splitting &amp; Speed Control</strong>: Split main video (<code>V</code>) and audio (<code>S</code>) right at the playhead, adjust clip speed, trim offsets, mute tracks, and toggle <code>cover</code>&#x2F;<code>contain</code> framing.</li><li><strong>Captions &amp; <code>.SRT</code> Workflow</strong>: Add customizable text overlays directly on the canvas, import <code>.srt</code> subtitle files, adjust timings visually on the timeline, and export edited captions back to <code>.srt</code>.</li><li><strong>Auto-Cache &amp; Portable Project Backup</strong>: Automatically saves your media in IndexedDB and edits in <code>localStorage</code>, plus lets you export and re-import your entire project (media, captions, and edits) as a single <code>.json</code> bundle.</li><li><strong>3 Client-Side Export Modes</strong>:<ul><li><strong>Real MP4 (FFmpeg WASM)</strong>: Frame-accurate H.264 + AAC <code>.mp4</code> playable everywhere.</li><li><strong>Fast Video</strong>: Quick browser-recorded video export.</li><li><strong>Animated GIF</strong>: Built-in pure-JS GIF89a encoder with dithering and looping, plus selectable FPS (<code>10</code>–<code>30</code>) and resolution (<code>360p</code> &#x2F; <code>480p</code> &#x2F; <code>720p</code>).</li></ul></li><li><strong>One-Click Demo</strong>: Click <strong>Load Demo</strong> to test the timeline and export pipeline immediately.</li></ul><p>👉 <strong>Try Klip online:</strong> <a href="https://safiullin.dev/klip.html">https://safiullin.dev/klip.html</a></p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/29/klip-minimalist-video-creator/</id>
+    <link href="https://safiullin.dev/2026/12/29/klip-minimalist-video-creator/"/>
+    <link href="https://safiullin.dev/images/covers/klip-minimalist-video-creator.jpg" rel="enclosure"/>
+    <published>2026-12-29T13:20:00.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>Klip</strong> is a fast, minimalist multi-track video creator that runs 100% locally in your browser. Cut clips, add overlays or screenshots, sync audio, style <code>.srt</code> captions, and export real MP4s or looping GIFs—with zero server uploads and no sign-up required.</p>]]>
+    </summary>
+    <title>
+      <![CDATA[Klip – Minimalist Browser Video Creator for Reels, Shorts & GIFs]]>
+    </title>
+    <updated>2026-12-29T06:22:12.387Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="web app" scheme="https://safiullin.dev/tags/web-app/"/>
+    <category term="editor" scheme="https://safiullin.dev/tags/editor/"/>
+    <category term="video" scheme="https://safiullin.dev/tags/video/"/>
+    <category term="subtitles" scheme="https://safiullin.dev/tags/subtitles/"/>
+    <category term="srt" scheme="https://safiullin.dev/tags/srt/"/>
+    <category term="gif" scheme="https://safiullin.dev/tags/gif/"/>
+    <category term="ffmpeg" scheme="https://safiullin.dev/tags/ffmpeg/"/>
+    <content>
+      <![CDATA[<p><strong>Klip</strong> — это быстрый и минималистичный многодорожечный видеоредактор, который работает полностью локально в браузере. Нарезайте видео, добавляйте оверлеи и скриншоты, сводите аудио, редактируйте субтитры <code>.srt</code> и экспортируйте полноценные MP4 или зацикленные GIF — без загрузки файлов на сервер и регистрации.</p><span id="more"></span><p>Созданный для быстрого монтажа коротких роликов, демо и клипов для соцсетей, Klip объединяет всё необходимое в одной вкладке:</p><ul><li><strong>Готовые форматы кадра</strong>: мгновенное переключение между <strong>9:16</strong> (Reels, Shorts, TikTok), <strong>1:1</strong> (квадрат) и <strong>16:9</strong> (YouTube и горизонтальное видео).</li><li><strong>4-дорожечный таймлайн</strong>: отдельные треки для <strong>субтитров</strong>, <strong>оверлеев и скриншотов</strong> (можно вставлять прямо из буфера обмена через <code>Ctrl/Cmd+V</code>), <strong>основного видео&#x2F;GIF</strong> и <strong>аудио</strong> (<code>MP3</code>, <code>WAV</code>, <code>M4A</code>, <code>OGG</code>) с масштабированием таймлайна, магнитной привязкой и историей Undo&#x2F;Redo (<code>Ctrl/Cmd+Z</code>).</li><li><strong>Нарезка и скорость</strong>: разрезайте видео (<code>V</code>) и аудио (<code>S</code>) прямо по положению ползунка, меняйте скорость воспроизведения, громкость и режим заполнения кадра (<code>cover</code>&#x2F;<code>contain</code>).</li><li><strong>Субтитры и работа с <code>.SRT</code></strong>: добавляйте и стилизуйте подписи прямо на холсте, импортируйте файлы <code>.srt</code>, правьте тайминги на таймлайне и сохраняйте обновлённый <code>.srt</code>.</li><li><strong>Локальное автосохранение и перенос проекта</strong>: медиафайлы кэшируются в IndexedDB, а изменения — в <code>localStorage</code>. Весь проект целиком (включая видео, аудио, субтитры и правки) можно экспортировать и импортировать одним <code>.json</code>-файлом.</li><li><strong>3 режима экспорта на стороне клиента</strong>:<ul><li><strong>Real MP4 (FFmpeg WASM)</strong>: покадровый H.264 + AAC <code>.mp4</code>, совместимый со всеми устройствами.</li><li><strong>Fast Video</strong>: быстрая запись видео средствами браузера.</li><li><strong>Animated GIF</strong>: встроенный чистый JS-кодировщик GIF89a с дизерингом и зацикливанием, настройкой FPS (<code>10</code>–<code>30</code>) и разрешения (<code>360p</code> &#x2F; <code>480p</code> &#x2F; <code>720p</code>).</li></ul></li><li><strong>Демо в один клик</strong>: нажмите <strong>Load Demo</strong>, чтобы сразу опробовать монтаж и экспорт на готовом примере.</li></ul><p>👉 <strong>Попробовать Klip онлайн:</strong> <a href="https://safiullin.dev/klip.html">https://safiullin.dev/klip.html</a></p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/29/ru/klip-minimalist-video-creator/</id>
+    <link href="https://safiullin.dev/2026/12/29/ru/klip-minimalist-video-creator/"/>
+    <link href="https://safiullin.dev/images/covers/klip-minimalist-video-creator.jpg" rel="enclosure"/>
+    <published>2026-12-29T13:20:00.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>Klip</strong> — это быстрый и минималистичный многодорожечный видеоредактор, который работает полностью локально в браузере. Нарезайте видео, добавляйте оверлеи и скриншоты, сводите аудио, редактируйте субтитры <code>.srt</code> и экспортируйте полноценные MP4 или зацикленные GIF — без загрузки файлов на сервер и регистрации.</p>]]>
+    </summary>
+    <title>Klip – Минималистичный онлайн-видеоредактор для Reels, Shorts и GIF в браузере</title>
+    <updated>2026-12-29T06:22:12.391Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="web app" scheme="https://safiullin.dev/tags/web-app/"/>
+    <category term="editor" scheme="https://safiullin.dev/tags/editor/"/>
+    <category term="video" scheme="https://safiullin.dev/tags/video/"/>
+    <category term="subtitles" scheme="https://safiullin.dev/tags/subtitles/"/>
+    <category term="srt" scheme="https://safiullin.dev/tags/srt/"/>
+    <category term="gif" scheme="https://safiullin.dev/tags/gif/"/>
+    <category term="ffmpeg" scheme="https://safiullin.dev/tags/ffmpeg/"/>
+    <content>
+      <![CDATA[<p><strong>Klip</strong> 是一款轻量、极简的多轨道在线视频创作工具，100% 在浏览器本地运行。无需上传服务器、无需注册账号，即可完成视频剪辑、叠加图片或截图、音频同步、<code>.srt</code> 字幕编辑，并直接导出标准 MP4 视频或循环 GIF 动图。</p><span id="more"></span><p>Klip 专为短视频、产品演示和社交媒体内容快速剪辑而设计，在一个浏览器标签页内提供完整的轻量化工作流：</p><ul><li><strong>一键切换画面比例</strong>：支持 <strong>9:16</strong>（Reels、Shorts、抖音&#x2F;TikTok）、<strong>1:1</strong>（方形）和 <strong>16:9</strong>（横屏 &#x2F; YouTube）快速切换。</li><li><strong>四轨道多轨时间轴</strong>：独立管理 <strong>字幕（Captions）</strong>、<strong>叠加层&#x2F;截图（Overlay，支持 <code>Ctrl/Cmd+V</code> 直接粘贴剪贴板截图）</strong>、<strong>主视频&#x2F;GIF（Main）</strong> 与 <strong>音频（MP3&#x2F;WAV&#x2F;M4A&#x2F;OGG）</strong>，支持时间轴缩放、磁吸对齐以及撤销&#x2F;重做（<code>Ctrl/Cmd+Z</code>）。</li><li><strong>精准分割与变速控制</strong>：在播放头位置一键分割视频（<code>V</code>）或音频（<code>S</code>），自由调节播放速度、裁剪偏移、音量静音以及 <code>cover</code>&#x2F;<code>contain</code> 画面适配模式。</li><li><strong>字幕与 <code>.SRT</code> 工作流</strong>：可在画布上直接添加并拖拽自定义字幕样式，支持导入 <code>.srt</code> 字幕文件、在时间轴上直观调整时间轴，并将编辑后的字幕重新导出为 <code>.srt</code>。</li><li><strong>本地自动缓存与便携项目备份</strong>：媒体文件自动缓存在 IndexedDB，编辑记录与字幕保存在 <code>localStorage</code>；支持将完整项目（含音视频、字幕与修改记录）导出或导入为单个 <code>.json</code> 缓存文件。</li><li><strong>三种纯本地导出模式</strong>：<ul><li><strong>Real MP4（FFmpeg WASM）</strong>：逐帧编码的标准 H.264 + AAC <code>.mp4</code> 文件，全平台兼容。</li><li><strong>Fast Video</strong>：基于浏览器录制能力的快速视频导出。</li><li><strong>Animated GIF</strong>：内置纯 JS GIF89a 编码器，支持抖动优化与循环播放，可自选帧率（<code>10</code>–<code>30 FPS</code>）与分辨率（<code>360p</code> &#x2F; <code>480p</code> &#x2F; <code>720p</code>）。</li></ul></li><li><strong>一键体验示例</strong>：点击顶部 <strong>Load Demo</strong> 即可加载内置演示项目，立即体验剪辑与导出流程。</li></ul><p>👉 <strong>立即在线体验 Klip：</strong> <a href="https://safiullin.dev/klip.html">https://safiullin.dev/klip.html</a></p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/29/zh-cn/klip-minimalist-video-creator/</id>
+    <link href="https://safiullin.dev/2026/12/29/zh-cn/klip-minimalist-video-creator/"/>
+    <link href="https://safiullin.dev/images/covers/klip-minimalist-video-creator.jpg" rel="enclosure"/>
+    <published>2026-12-29T13:20:00.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>Klip</strong> 是一款轻量、极简的多轨道在线视频创作工具，100% 在浏览器本地运行。无需上传服务器、无需注册账号，即可完成视频剪辑、叠加图片或截图、音频同步、<code>.srt</code> 字幕编辑，并直接导出标准 MP4 视频或循环 GIF 动图。</p>]]>
+    </summary>
+    <title>Klip – 极简浏览器在线视频剪辑工具（支持 Reels、Shorts 与 GIF 导出）</title>
+    <updated>2026-12-29T06:22:12.395Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Albert Safiullin</name>
@@ -445,73 +522,5 @@
     </summary>
     <title>Copy Notes – Manage Your Notes Fast (Client-Side Local Notepad)</title>
     <updated>2026-10-26T14:25:31.412Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
-    <category term="productivity" scheme="https://safiullin.dev/tags/productivity/"/>
-    <category term="notes" scheme="https://safiullin.dev/tags/notes/"/>
-    <category term="notepad" scheme="https://safiullin.dev/tags/notepad/"/>
-    <category term="localstorage" scheme="https://safiullin.dev/tags/localstorage/"/>
-    <content>
-      <![CDATA[<p>Быстрый и конфиденциальный личный блокнот прямо в браузере с функцией мгновенного копирования любой заметки в буфер обмена в один клик. Данные хранятся исключительно в LocalStorage вашего устройства.</p><span id="more"></span><p>Для сохранения быстрых заметок, сниппетов кода, шаблонов для нейросетей и часто используемых фраз не нужны тяжелые сервисы с регистрацией.</p><p><strong>Copy Notes</strong> — это удобный локальный блокнот, созданный для максимальной скорости и приватности:</p><ul><li><strong>Мгновенное копирование в 1 клик</strong>: Нажмите кнопку «Скопировать», и текст заметки сразу же окажется в буфере обмена с наглядным подтверждением.</li><li><strong>100% приватно и локально</strong>: Все записи хранятся только в браузере (<code>LocalStorage</code>). Никаких серверов, трекеров или отправки данных в сеть.</li><li><strong>Быстрый поиск и теги</strong>: Мгновенно фильтруйте записи по тексту и тегам (<code>#работа</code>, <code>#промпты</code>, <code>#код</code>, <code>#идеи</code>).</li><li><strong>Закрепление и цветовые метки</strong>: Закрепляйте самые важные заметки вверху списка и выделяйте карточки цветом.</li><li><strong>Экспорт и импорт бэкапа</strong>: Скачивайте резервную копию всех заметок в формате JSON и восстанавливайте на любых других устройствах.</li><li><strong>Работает офлайн</strong>: Доступен даже при отсутствии интернет-соединения.</li></ul><p>Используйте блокнот как персональную шпаргалку и базу сниппетов прямо на странице!</p>]]>
-    </content>
-    <id>https://safiullin.dev/2026/10/27/ru/copy-notes-manage-your-notes-fast/</id>
-    <link href="https://safiullin.dev/2026/10/27/ru/copy-notes-manage-your-notes-fast/"/>
-    <link href="https://safiullin.dev/images/covers/copy-notes-manage-your-notes-fast.jpg" rel="enclosure"/>
-    <published>2026-10-26T18:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>Быстрый и конфиденциальный личный блокнот прямо в браузере с функцией мгновенного копирования любой заметки в буфер обмена в один клик. Данные хранятся исключительно в LocalStorage вашего устройства.</p>]]>
-    </summary>
-    <title>Copy Notes – Быстрый личный блокнот с мгновенным копированием</title>
-    <updated>2026-10-26T14:25:42.516Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="video" scheme="https://safiullin.dev/tags/video/"/>
-    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
-    <category term="merge" scheme="https://safiullin.dev/tags/merge/"/>
-    <category term="join" scheme="https://safiullin.dev/tags/join/"/>
-    <category term="combine" scheme="https://safiullin.dev/tags/combine/"/>
-    <content>
-      <![CDATA[<p>Объединяйте и склеивайте несколько видео файлов в один прямо в браузере — полностью локально, <strong>без загрузки на сервер и без бэкенда</strong>.</p><span id="more"></span><p>Инструмент работает на базе WebAssembly и FFmpeg прямо на вашем смартфоне или компьютере за считанные секунды. Добавляйте видео, меняйте их порядок и объединяйте в единый ролик. В режиме прямого копирования потоков (Stream Copy) файлы склеиваются моментально без потери качества и без перекодирования. Конфиденциально, быстро и удобно с мобильного телефона!</p><blockquote><p>💡 Нужно нарезать или обрезать видео вместо объединения? Попробуйте наш локальный инструмент <a href="/2026/10/26/ru/split-video-file-online/">Разрезать видео онлайн (Video Split)</a>.</p></blockquote>]]>
-    </content>
-    <id>https://safiullin.dev/2026/10/26/ru/merge-video-files-online/</id>
-    <link href="https://safiullin.dev/2026/10/26/ru/merge-video-files-online/"/>
-    <published>2026-10-26T04:40:44.674Z</published>
-    <summary>
-      <![CDATA[<p>Объединяйте и склеивайте несколько видео файлов в один прямо в браузере — полностью локально, <strong>без загрузки на сервер и без бэкенда</strong>.</p>]]>
-    </summary>
-    <title>Объединить видео онлайн без сервера (Video Merge)</title>
-    <updated>2026-10-26T04:40:44.675Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="video" scheme="https://safiullin.dev/tags/video/"/>
-    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
-    <category term="merge" scheme="https://safiullin.dev/tags/merge/"/>
-    <category term="join" scheme="https://safiullin.dev/tags/join/"/>
-    <category term="combine" scheme="https://safiullin.dev/tags/combine/"/>
-    <content>
-      <![CDATA[<p>Merge and join multiple video files together instantly right inside your browser — completely client-side with <strong>no backend or server uploads required</strong>.</p><span id="more"></span><p>Powered by WebAssembly and FFmpeg, this tool connects your video clips locally on your device in mere seconds. Add multiple videos, re-order them, and combine them into a single seamless video file. With zero-transcoding stream copy mode, clips with matching formats are joined losslessly at lightning speed without any loss of quality. Safe, private, and works smoothly on both mobile devices and desktop computers!</p><blockquote><p>💡 Need to split or trim a video instead? Check out our <a href="/2026/10/26/split-video-file-online/">Split Video Online (Video Split)</a> tool.</p></blockquote>]]>
-    </content>
-    <id>https://safiullin.dev/2026/10/26/merge-video-files-online/</id>
-    <link href="https://safiullin.dev/2026/10/26/merge-video-files-online/"/>
-    <link href="https://safiullin.dev/images/covers/merge-video-files-online.jpg" rel="enclosure"/>
-    <published>2026-10-26T04:40:09.785Z</published>
-    <summary>
-      <![CDATA[<p>Merge and join multiple video files together instantly right inside your browser — completely client-side with <strong>no backend or server uploads required</strong>.</p>]]>
-    </summary>
-    <title>Merge Video Files Online Instantly without Server</title>
-    <updated>2026-10-26T11:53:04.740Z</updated>
   </entry>
 </feed>
