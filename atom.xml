@@ -10,7 +10,90 @@
   <rights>All rights reserved 2026, Albert Safiullin</rights>
   <subtitle>Albert Safiullin`s Blog Apps, Games, Bots</subtitle>
   <title>Safiullin.dev Videcode. Ai. Life. Tools</title>
-  <updated>2026-12-29T06:22:12.387Z</updated>
+  <updated>2026-12-29T06:37:52.707Z</updated>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="telegram bot" scheme="https://safiullin.dev/tags/telegram-bot/"/>
+    <category term="social media" scheme="https://safiullin.dev/tags/social-media/"/>
+    <category term="threads" scheme="https://safiullin.dev/tags/threads/"/>
+    <category term="instagram" scheme="https://safiullin.dev/tags/instagram/"/>
+    <category term="bluesky" scheme="https://safiullin.dev/tags/bluesky/"/>
+    <category term="mastodon" scheme="https://safiullin.dev/tags/mastodon/"/>
+    <category term="twitter" scheme="https://safiullin.dev/tags/twitter/"/>
+    <category term="cross-posting" scheme="https://safiullin.dev/tags/cross-posting/"/>
+    <category term="automation" scheme="https://safiullin.dev/tags/automation/"/>
+    <content>
+      <![CDATA[<p><strong>PostsGramBot</strong> is a Telegram bot for effortlessly posting, cross-posting, translating, scheduling, and managing your content across <strong>Threads</strong>, <strong>Instagram</strong>, <strong>Bluesky</strong>, <strong>Mastodon</strong>, <strong>Telegram Channels</strong>, and <strong>Twitter (X)</strong> — all from a single chat.</p><span id="more"></span><p>Built for creators, indie makers, and multi-language publishers, PostsGramBot turns Telegram into a lightweight command center for your social media presence:</p><ul><li><strong>Multi-Network Cross-Posting &amp; Reposting</strong>: Send text, photos, or videos once and publish or repost to <strong>Threads</strong>, <strong>Instagram</strong> (Feed, Reels, and Stories in Light or Dark mode), <strong>Bluesky</strong>, <strong>Mastodon</strong>, <strong>Telegram Channels</strong>, and <strong>Twitter (X)</strong> — individually or all at once.</li><li><strong>Multilingual Auto-Translation (<code>/global</code>)</strong>: Automatically translate a single post into <strong>12+ languages</strong> (<code>EN</code>, <code>RU</code>, <code>ES</code>, <code>PT</code>, <code>JA</code>, <code>HI</code>, <code>TH</code>, <code>ZH-CN</code>, <code>ZH-TW</code>, <code>ZH-HK</code>, <code>YUE</code>, <code>KO</code>, <code>ID</code>), toggle target languages via <code>/settings</code> or inline checkboxes, route translations to per-language Telegram channels, and edit any draft (<code>/edit</code>, <code>/editall</code>, or batch edit) before it goes live.</li><li><strong>Native Threads Polls &amp; Auto-Reply Comments</strong>: Create <strong>Threads Polls</strong> (<code>/poll</code>) right from Telegram, and attach automatic first-comment replies with links and calls to action (<code>replink:</code> and <code>repltext:</code>) that are also auto-translated for every language in <code>/global</code>.</li><li><strong>Smart Scheduling &amp; Safe FIFO Queue</strong>: Schedule single or multilingual posts with one-tap delay buttons (<code>1h</code>, <code>3h</code>, <code>6h</code>), custom delays (<code>/delay 30m</code>, <code>/delay 2h</code>, <code>/delay 1d</code>), and timezone support (<code>/tz</code>). A persistent FIFO queue spaces out posts automatically to protect your accounts from rate limits and spam filters.</li><li><strong>Full Queue, History &amp; Analytics Control</strong>: Inspect your publishing queue (<code>/queue</code>), edit queued post text before it publishes (<code>/editText</code>), cancel queued or scheduled posts (<code>/delq</code>, <code>/delscheduled</code>), browse post history (<code>/posts</code>, <code>/history</code>), check post views and engagement (<code>/views</code>), and delete published Threads posts (<code>/delpost</code>) directly from Telegram.</li><li><strong>Power-User Flags &amp; Flexible Setup</strong>: Skip confirmation menus with inline flags (<code>-ig</code>, <code>-dark</code>, <code>-noig</code>, <code>-x</code>, <code>-xonly</code>, <code>/delay</code>), connect your own Meta App (<code>/setapp</code>), and switch the bot interface between English and Russian (<code>/lang</code>).</li></ul><p>👉 <strong>Launch PostsGramBot on Telegram:</strong> <a href="https://t.me/PostsGramBot?start=_tgr__VMMRds3MDli">https://t.me/PostsGramBot</a></p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/29/postsgrambot-social-media-posting-bot/</id>
+    <link href="https://safiullin.dev/2026/12/29/postsgrambot-social-media-posting-bot/"/>
+    <link href="https://safiullin.dev/images/covers/postsgrambot-social-media-posting-bot.jpg" rel="enclosure"/>
+    <published>2026-12-29T13:35:00.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>PostsGramBot</strong> is a Telegram bot for effortlessly posting, cross-posting, translating, scheduling, and managing your content across <strong>Threads</strong>, <strong>Instagram</strong>, <strong>Bluesky</strong>, <strong>Mastodon</strong>, <strong>Telegram Channels</strong>, and <strong>Twitter (X)</strong> — all from a single chat.</p>]]>
+    </summary>
+    <title>
+      <![CDATA[PostsGramBot – Easily Post, Manage & Control Your Social Networks from Telegram]]>
+    </title>
+    <updated>2026-12-29T06:37:52.707Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="telegram bot" scheme="https://safiullin.dev/tags/telegram-bot/"/>
+    <category term="social media" scheme="https://safiullin.dev/tags/social-media/"/>
+    <category term="threads" scheme="https://safiullin.dev/tags/threads/"/>
+    <category term="instagram" scheme="https://safiullin.dev/tags/instagram/"/>
+    <category term="bluesky" scheme="https://safiullin.dev/tags/bluesky/"/>
+    <category term="mastodon" scheme="https://safiullin.dev/tags/mastodon/"/>
+    <category term="twitter" scheme="https://safiullin.dev/tags/twitter/"/>
+    <category term="cross-posting" scheme="https://safiullin.dev/tags/cross-posting/"/>
+    <category term="automation" scheme="https://safiullin.dev/tags/automation/"/>
+    <content>
+      <![CDATA[<p><strong>PostsGramBot</strong> — это Telegram-бот для удобной публикации, кросспостинга, автоперевода, отложенного постинга и управления контентом в <strong>Threads</strong>, <strong>Instagram</strong>, <strong>Bluesky</strong>, <strong>Mastodon</strong>, <strong>Telegram-каналах</strong> и <strong>Twitter (X)</strong> — всё из одного чата.</p><span id="more"></span><p>Созданный для авторов, инди-разработчиков и мультиязычных блогов, PostsGramBot превращает Telegram в полноценный пульт управления вашими соцсетями:</p><ul><li><strong>Кросспостинг и репостинг в разные соцсети</strong>: отправляйте текст, фото или видео один раз и публикуйте или репостите в <strong>Threads</strong>, <strong>Instagram</strong> (лента, Reels и Stories в светлой или тёмной теме), <strong>Bluesky</strong>, <strong>Mastodon</strong>, <strong>Telegram-каналы</strong> и <strong>Twitter (X)</strong> — по отдельности или одновременно.</li><li><strong>Мультиязычный автоперевод (<code>/global</code>)</strong>: переводите один пост сразу на <strong>12+ языков</strong> (<code>EN</code>, <code>RU</code>, <code>ES</code>, <code>PT</code>, <code>JA</code>, <code>HI</code>, <code>TH</code>, <code>ZH-CN</code>, <code>ZH-TW</code>, <code>ZH-HK</code>, <code>YUE</code>, <code>KO</code>, <code>ID</code>), выбирайте нужные языки в <code>/settings</code> или интерактивными чекбоксами, привязывайте отдельные Telegram-каналы под каждый язык и редактируйте переводы до публикации (<code>/edit</code>, <code>/editall</code> или пакетное редактирование).</li><li><strong>Опросы в Threads и автореплаи со ссылками</strong>: создавайте нативные опросы в Threads (<code>/poll</code>) и добавляйте автоматический первый комментарий под постом со ссылкой и текстом (<code>replink:</code> и <code>repltext:</code>) — при использовании <code>/global</code> текст комментария также переводится на каждый язык.</li><li><strong>Отложенный постинг и безопасная FIFO-очередь</strong>: планируйте одиночные и мультиязычные посты кнопками (<code>1ч</code>, <code>3ч</code>, <code>6ч</code>) или флагами (<code>/delay 30m</code>, <code>/delay 2h</code>, <code>/delay 1d</code>) с учётом вашего часового пояса (<code>/tz</code>). Персистентная FIFO-очередь автоматически выдерживает безопасные паузы и контролирует суточные лимиты.</li><li><strong>Полный контроль очереди, истории и статистики</strong>: проверяйте состояние очереди (<code>/queue</code>), редактируйте текст ещё не вышедших постов (<code>/editText</code>), отменяйте задачи и отложенные публикации (<code>/delq</code>, <code>/delscheduled</code>), просматривайте историю (<code>/posts</code>, <code>/history</code>), проверяйте просмотры и статистику (<code>/views</code>) и удаляйте опубликованные посты в Threads (<code>/delpost</code>) прямо из Telegram.</li><li><strong>Быстрые флаги и гибкая настройка</strong>: публикуйте без лишних меню с помощью встроенных флагов (<code>-ig</code>, <code>-dark</code>, <code>-noig</code>, <code>-x</code>, <code>-xonly</code>, <code>/delay</code>), подключайте собственное приложение Meta App (<code>/setapp</code>) и переключайте язык интерфейса бота (<code>/lang</code>).</li></ul><p>👉 <strong>Запустить PostsGramBot в Telegram:</strong> <a href="https://t.me/PostsGramBot?start=_tgr__VMMRds3MDli">https://t.me/PostsGramBot</a></p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/29/ru/postsgrambot-social-media-posting-bot/</id>
+    <link href="https://safiullin.dev/2026/12/29/ru/postsgrambot-social-media-posting-bot/"/>
+    <link href="https://safiullin.dev/images/covers/postsgrambot-social-media-posting-bot.jpg" rel="enclosure"/>
+    <published>2026-12-29T13:35:00.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>PostsGramBot</strong> — это Telegram-бот для удобной публикации, кросспостинга, автоперевода, отложенного постинга и управления контентом в <strong>Threads</strong>, <strong>Instagram</strong>, <strong>Bluesky</strong>, <strong>Mastodon</strong>, <strong>Telegram-каналах</strong> и <strong>Twitter (X)</strong> — всё из одного чата.</p>]]>
+    </summary>
+    <title>PostsGramBot – Удобный постинг, управление и контроль соцсетей прямо из Telegram</title>
+    <updated>2026-12-29T06:37:52.710Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Albert Safiullin</name>
+    </author>
+    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
+    <category term="telegram bot" scheme="https://safiullin.dev/tags/telegram-bot/"/>
+    <category term="social media" scheme="https://safiullin.dev/tags/social-media/"/>
+    <category term="threads" scheme="https://safiullin.dev/tags/threads/"/>
+    <category term="instagram" scheme="https://safiullin.dev/tags/instagram/"/>
+    <category term="bluesky" scheme="https://safiullin.dev/tags/bluesky/"/>
+    <category term="mastodon" scheme="https://safiullin.dev/tags/mastodon/"/>
+    <category term="twitter" scheme="https://safiullin.dev/tags/twitter/"/>
+    <category term="cross-posting" scheme="https://safiullin.dev/tags/cross-posting/"/>
+    <category term="automation" scheme="https://safiullin.dev/tags/automation/"/>
+    <content>
+      <![CDATA[<p><strong>PostsGramBot</strong> 是一款一站式 Telegram 机器人，帮助你直接在聊天窗口中轻松完成 <strong>Threads</strong>、<strong>Instagram</strong>、<strong>Bluesky</strong>、<strong>Mastodon</strong>、<strong>Telegram 频道</strong> 与 <strong>Twitter (X)</strong> 的内容发布、跨平台同步、多语言翻译、定时排期与运营管理。</p><span id="more"></span><p>面向创作者、独立开发者与多语言内容运营者打造，PostsGramBot 让 Telegram 成为高效轻量的社交媒体控制中心：</p><ul><li><strong>多平台一键跨发与转发</strong>：只需发送一次文字、图片或视频，即可单发或同步发布&#x2F;转发至 <strong>Threads</strong>、<strong>Instagram</strong>（动态、Reels 以及亮色&#x2F;暗色主题 Stories）、<strong>Bluesky</strong>、<strong>Mastodon</strong>、<strong>Telegram 频道</strong> 和 <strong>Twitter (X)</strong>。</li><li><strong>多语言自动翻译（<code>/global</code>）</strong>：一键将帖子翻译为 <strong>12+ 种语言</strong>（<code>EN</code>、<code>RU</code>、<code>ES</code>、<code>PT</code>、<code>JA</code>、<code>HI</code>、<code>TH</code>、<code>ZH-CN</code>、<code>ZH-TW</code>、<code>ZH-HK</code>、<code>YUE</code>、<code>KO</code>、<code>ID</code>），支持通过 <code>/settings</code> 或交互式复选框自定义目标语言、按语言绑定不同 Telegram 频道，并在发布前逐条或批量修改译文（<code>/edit</code>、<code>/editall</code>）。</li><li><strong>Threads 投票与自动首评回复</strong>：直接在 Telegram 中发布 <strong>Threads 投票（<code>/poll</code>）</strong>，并支持通过 <code>replink:</code> 与 <code>repltext:</code> 在主帖下方自动追加带链接和引导语的首条回复（在 <code>/global</code> 模式下各语言版本也会自动翻译回复内容）。</li><li><strong>智能定时发布与安全 FIFO 队列</strong>：支持一键延时按钮（<code>1h</code>、<code>3h</code>、<code>6h</code>）、自定义延时（<code>/delay 30m</code>、<code>/delay 2h</code>、<code>/delay 1d</code>）及时区设置（<code>/tz</code>）；持久化 FIFO 发布队列自动控制发布间隔与每日额度，有效避免触发平台限流。</li><li><strong>队列、历史记录与数据全面可控</strong>：随时查看发布队列状态（<code>/queue</code>）、修改待发布内容（<code>/editText</code>）、取消队列或定时任务（<code>/delq</code>、<code>/delscheduled</code>）、浏览历史发布记录（<code>/posts</code>、<code>/history</code>）、查询浏览量与互动数据（<code>/views</code>），甚至直接删除已发布的 Threads 帖子（<code>/delpost</code>）。</li><li><strong>快捷参数与灵活配置</strong>：支持行内快捷指令（<code>-ig</code>、<code>-dark</code>、<code>-noig</code>、<code>-x</code>、<code>-xonly</code>、<code>/delay</code>）跳过菜单直接发布，支持绑定自定义 Meta App（<code>/setapp</code>），并可自由切换英&#x2F;俄双语界面（<code>/lang</code>）。</li></ul><p>👉 <strong>立即在 Telegram 中使用 PostsGramBot：</strong> <a href="https://t.me/PostsGramBot?start=_tgr__VMMRds3MDli">https://t.me/PostsGramBot</a></p>]]>
+    </content>
+    <id>https://safiullin.dev/2026/12/29/zh-cn/postsgrambot-social-media-posting-bot/</id>
+    <link href="https://safiullin.dev/2026/12/29/zh-cn/postsgrambot-social-media-posting-bot/"/>
+    <link href="https://safiullin.dev/images/covers/postsgrambot-social-media-posting-bot.jpg" rel="enclosure"/>
+    <published>2026-12-29T13:35:00.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>PostsGramBot</strong> 是一款一站式 Telegram 机器人，帮助你直接在聊天窗口中轻松完成 <strong>Threads</strong>、<strong>Instagram</strong>、<strong>Bluesky</strong>、<strong>Mastodon</strong>、<strong>Telegram 频道</strong> 与 <strong>Twitter (X)</strong> 的内容发布、跨平台同步、多语言翻译、定时排期与运营管理。</p>]]>
+    </summary>
+    <title>PostsGramBot – 通过 Telegram 轻松发布、管理与掌控多平台社交媒体</title>
+    <updated>2026-12-29T06:37:59.149Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Albert Safiullin</name>
@@ -449,78 +532,5 @@
     </summary>
     <title>Как я создал супер-быстрый Git-интерфейс в стиле WebStorm и зачем он мне понадобился</title>
     <updated>2026-10-31T12:15:45.318Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
-    <category term="productivity" scheme="https://safiullin.dev/tags/productivity/"/>
-    <category term="code" scheme="https://safiullin.dev/tags/code/"/>
-    <category term="files" scheme="https://safiullin.dev/tags/files/"/>
-    <category term="developer" scheme="https://safiullin.dev/tags/developer/"/>
-    <category term="offline" scheme="https://safiullin.dev/tags/offline/"/>
-    <content>
-      <![CDATA[<p>A fast, free, and private online tool to write or paste code, text, markdown, or data and instantly download it as any file type (.txt, .js, .py, .html, .json, .css, and more) with a full local history stored directly in your browser.</p><span id="more"></span><p>Often you need to quickly save a code snippet, API response, configuration snippet, or generated text directly as a file without opening a heavy IDE or creating a project folder. </p><p><strong>Text &amp; Code to File Saver</strong> gives you an instant, distraction-free playground to edit, format, and download files right in your browser:</p><ul><li><strong>Universal File Formats</strong>: Save as <code>.txt</code>, <code>.js</code>, <code>.ts</code>, <code>.html</code>, <code>.css</code>, <code>.py</code>, <code>.json</code>, <code>.csv</code>, <code>.md</code>, <code>.sh</code>, <code>.sql</code>, <code>.yaml</code>, and dozens more with automatic extension handling.</li><li><strong>Built-in IndexedDB History</strong>: Every downloaded file is saved locally in your browser’s private database. You can re-open, inspect, copy, or re-download previous files at any time.</li><li><strong>100% Free &amp; Client-Side</strong>: No accounts, no paywalls, and no uploads to any remote server. Your text and code never leave your computer or phone.</li><li><strong>Developer-Friendly Editor</strong>: Includes Tab indentation support, character&#x2F;line&#x2F;word&#x2F;byte counters, drag-and-drop file loading, and instant <code>Ctrl+S</code> &#x2F; <code>Cmd+S</code> quick save.</li><li><strong>Works Offline</strong>: Once loaded, use it anywhere without an internet connection.</li></ul><p>Type or paste your text below, select your desired file format, and click <strong>Download &amp; Save</strong>!</p>]]>
-    </content>
-    <id>https://safiullin.dev/2026/10/28/save-text-as-file-online/</id>
-    <link href="https://safiullin.dev/2026/10/28/save-text-as-file-online/"/>
-    <link href="https://safiullin.dev/images/covers/save-text-as-file-online.jpg" rel="enclosure"/>
-    <published>2026-10-28T10:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>A fast, free, and private online tool to write or paste code, text, markdown, or data and instantly download it as any file type (.txt, .js, .py, .html, .json, .css, and more) with a full local history stored directly in your browser.</p>]]>
-    </summary>
-    <title>
-      <![CDATA[Save Text as File Online – Quick Code & File Saver with History]]>
-    </title>
-    <updated>2026-10-28T03:03:34.174Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
-    <category term="productivity" scheme="https://safiullin.dev/tags/productivity/"/>
-    <category term="code" scheme="https://safiullin.dev/tags/code/"/>
-    <category term="files" scheme="https://safiullin.dev/tags/files/"/>
-    <category term="developer" scheme="https://safiullin.dev/tags/developer/"/>
-    <category term="offline" scheme="https://safiullin.dev/tags/offline/"/>
-    <content>
-      <![CDATA[<p>Быстрый, бесплатный и конфиденциальный онлайн-инструмент для сохранения любого текста или кода в файл нужного формата (.txt, .js, .py, .html, .json, .css и др.) с удобной локальной историей прямо в браузере.</p><span id="more"></span><p>Бывает нужно срочно сохранить фрагмент кода, ответ API, JSON-конфиг или заметку в виде файла на диск без открытия тяжелых IDE и текстовых редакторов.</p><p><strong>Quick Text &amp; Code Saver</strong> предоставляет мгновенную рабочую среду прямо в браузере:</p><ul><li><strong>Любые форматы файлов</strong>: Быстрое скачивание в <code>.txt</code>, <code>.js</code>, <code>.ts</code>, <code>.html</code>, <code>.css</code>, <code>.py</code>, <code>.json</code>, <code>.csv</code>, <code>.md</code>, <code>.sh</code>, <code>.sql</code> и многие другие форматы.</li><li><strong>Встроенная история (IndexedDB)</strong>: Каждый сохраненный файл автоматически записывается в локальную базу данных браузера. Вы можете в любой момент открыть старую запись, скопировать текст или скачать файл повторно.</li><li><strong>100% бесплатно и локально</strong>: Никаких серверов, регистраций или отправки данных по сети. Все операции происходят исключительно на вашем устройстве.</li><li><strong>Удобный редактор кода</strong>: Поддержка клавиши Tab (вставка пробелов), подсчет строк, слов, символов и размера файла, загрузка файлов перетаскиванием (drag &amp; drop) и горячая клавиша <code>Ctrl+S</code> &#x2F; <code>Cmd+S</code>.</li><li><strong>Работает офлайн</strong>: Доступен даже без доступа к интернету.</li></ul><p>Вставьте или напишите текст в поле ниже, выберите расширение и нажмите <strong>«Скачать и сохранить»</strong>!</p>]]>
-    </content>
-    <id>https://safiullin.dev/2026/10/28/ru/save-text-as-file-online/</id>
-    <link href="https://safiullin.dev/2026/10/28/ru/save-text-as-file-online/"/>
-    <link href="https://safiullin.dev/images/covers/save-text-as-file-online.jpg" rel="enclosure"/>
-    <published>2026-10-28T10:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>Быстрый, бесплатный и конфиденциальный онлайн-инструмент для сохранения любого текста или кода в файл нужного формата (.txt, .js, .py, .html, .json, .css и др.) с удобной локальной историей прямо в браузере.</p>]]>
-    </summary>
-    <title>Сохранить текст в файл онлайн – Быстрое сохранение кода с историей</title>
-    <updated>2026-10-28T03:03:34.160Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Albert Safiullin</name>
-    </author>
-    <category term="tools" scheme="https://safiullin.dev/tags/tools/"/>
-    <category term="useful" scheme="https://safiullin.dev/tags/useful/"/>
-    <category term="productivity" scheme="https://safiullin.dev/tags/productivity/"/>
-    <category term="notes" scheme="https://safiullin.dev/tags/notes/"/>
-    <category term="notepad" scheme="https://safiullin.dev/tags/notepad/"/>
-    <category term="localstorage" scheme="https://safiullin.dev/tags/localstorage/"/>
-    <content>
-      <![CDATA[<p>A fast, private, client-side personal notepad with instant 1-click copy to clipboard. All your notes, snippets, prompts, and ideas are stored locally in your browser’s LocalStorage with zero server uploads.</p><span id="more"></span><p>Managing quick notes, code snippets, prompt templates, and frequently used text snippets shouldn’t require complex cloud apps, account logins, or sluggish interfaces. </p><p><strong>Copy Notes</strong> is an instant client-side notepad built for speed, privacy, and convenience:</p><ul><li><strong>Instant 1-Click Copy</strong>: Copy any note’s text or markdown directly to your clipboard in a single click with instant visual confirmation.</li><li><strong>100% Private &amp; Local</strong>: Your data lives purely in your browser’s <code>LocalStorage</code>. No servers, no tracking, and no external requests.</li><li><strong>Fast Search &amp; Filter</strong>: Find snippets instantly by keyword or tag (<code>#work</code>, <code>#code</code>, <code>#prompts</code>, etc.).</li><li><strong>Organize &amp; Pin</strong>: Pin key notes to the top and color-code cards for quick visual scanning.</li><li><strong>Backup &amp; Restore</strong>: Export all your notes to a JSON file at any time, or restore from a backup across devices.</li><li><strong>Works Offline</strong>: Accessible anytime, even without an active internet connection.</li></ul><p>Enjoy a clean, distraction-free notepad designed to keep your most important snippets always at your fingertips!</p>]]>
-    </content>
-    <id>https://safiullin.dev/2026/10/27/copy-notes-manage-your-notes-fast/</id>
-    <link href="https://safiullin.dev/2026/10/27/copy-notes-manage-your-notes-fast/"/>
-    <link href="https://safiullin.dev/images/covers/copy-notes-manage-your-notes-fast.jpg" rel="enclosure"/>
-    <published>2026-10-26T18:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>A fast, private, client-side personal notepad with instant 1-click copy to clipboard. All your notes, snippets, prompts, and ideas are stored locally in your browser’s LocalStorage with zero server uploads.</p>]]>
-    </summary>
-    <title>Copy Notes – Manage Your Notes Fast (Client-Side Local Notepad)</title>
-    <updated>2026-10-26T14:25:31.412Z</updated>
   </entry>
 </feed>

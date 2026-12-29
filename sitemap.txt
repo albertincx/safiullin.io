@@ -1,3 +1,6 @@
+https://safiullin.dev/2026/12/29/zh-cn/postsgrambot-social-media-posting-bot/
+https://safiullin.dev/2026/12/29/ru/postsgrambot-social-media-posting-bot/
+https://safiullin.dev/2026/12/29/postsgrambot-social-media-posting-bot/
 https://safiullin.dev/2026/12/29/zh-cn/klip-minimalist-video-creator/
 https://safiullin.dev/2026/12/29/ru/klip-minimalist-video-creator/
 https://safiullin.dev/2026/12/29/klip-minimalist-video-creator/
@@ -357,3 +360,11 @@ https://safiullin.dev/tags/webcam/
 https://safiullin.dev/tags/mediapipe/
 https://safiullin.dev/tags/gif/
 https://safiullin.dev/tags/ffmpeg/
+https://safiullin.dev/tags/social-media/
+https://safiullin.dev/tags/threads/
+https://safiullin.dev/tags/instagram/
+https://safiullin.dev/tags/bluesky/
+https://safiullin.dev/tags/mastodon/
+https://safiullin.dev/tags/twitter/
+https://safiullin.dev/tags/cross-posting/
+https://safiullin.dev/tags/automation/
